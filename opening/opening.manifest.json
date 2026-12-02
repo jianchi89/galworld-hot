@@ -2,9 +2,9 @@
   "schema": 1,
   "script": "opening.js",
   "abi": 1,
-  "version": "3.50.0",
+  "version": "3.51.0",
   "sha256": "cbdd0675617f267c5dab6ed711f7440dbc751b27f04ea52bca62b51ed27172d0",
   "size": 1008913,
-  "note": "GALWORLD 开局前端 v3.50.0（本地版内嵌同一份代码）",
+  "note": "GALWORLD 开局前端 v3.51.0（本地版内嵌同一份代码）",
   "updatedAt": "2026-12-02T09:40:16Z"
 }
