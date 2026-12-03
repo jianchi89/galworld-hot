@@ -1370,6 +1370,31 @@
 }
 .krs-plot-empty-box b { font-family: var(--font-display); font-size: 13.5px; color: var(--paper); }
 .krs-plot-empty-box span { font-size: 11px; color: var(--muted); line-height: 1.5; }
+.krs-plot-aux-warn {
+  display: flex; align-items: flex-start; gap: 12px;
+  padding: 14px 16px; border-radius: 13px;
+  border: 1.5px solid rgba(196, 86, 108, .45);
+  background: linear-gradient(135deg, rgba(255, 243, 245, .95), rgba(252, 236, 232, .92));
+  color: #5c2231; margin-bottom: 10px;
+}
+.krs-plot-dark .krs-plot-aux-warn {
+  background: linear-gradient(135deg, rgba(64, 28, 38, .88), rgba(44, 24, 34, .92));
+  border-color: rgba(235, 130, 152, .45); color: #f6dce2;
+}
+.krs-plot-aux-icon { font-size: 22px; line-height: 1.2; flex-shrink: 0; }
+.krs-plot-aux-copy { display: flex; flex-direction: column; gap: 4px; min-width: 0; flex: 1; }
+.krs-plot-aux-copy b { font-family: var(--font-display); font-size: 13.5px; color: #8c233c; }
+.krs-plot-dark .krs-plot-aux-copy b { color: #ff9cb2; }
+.krs-plot-aux-copy span { font-size: 11.5px; line-height: 1.55; opacity: .92; }
+.krs-plot-aux-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+.krs-plot-aux-bind {
+  appearance: none; border: 1px solid rgba(166, 79, 104, .55);
+  background: #a64f68; color: #fff; border-radius: 999px;
+  padding: 5px 12px; font-size: 11px; font-weight: 600; cursor: pointer;
+}
+.krs-plot-aux-bind:hover { filter: brightness(1.08); }
+.krs-plot-aux-bind:disabled { opacity: .6; cursor: wait; }
+
 .krs-plot-active-wrap { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 10px; }
 .krs-plot-active-wrap.is-single .krs-plot-card { flex: 1 1 100%; }
 
@@ -1834,7 +1859,21 @@
     haison: "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/covers-24/feicunshaonv.webp",
     haison2: "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/covers-24/feicunshaonv2.webp",
     hanaten: "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/covers-24/huanotianshi.webp",
-    tasogare: "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/covers-24/huanghun.webp"
+    tasogare: "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/covers-24/huanghun.webp",
+    renxing: "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/covers-14/renxing.webp",
+    tianshixiaoxiao: "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/covers-14/tianshixiaoxiao.webp",
+    xiongxin: "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/covers-14/xiongxin.webp",
+    gegezaoqi: "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/covers-14/gegezaoqi.webp",
+    jiejieqingren: "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/covers-14/jiejieqingren.webp",
+    jinyue2: "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/covers-14/jinyue2.webp",
+    pengyoulianren: "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/covers-14/pengyoulianren.webp",
+    qingniao: "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/covers-14/qingniao.webp",
+    shijiantingzhi: "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/covers-14/shijiantingzhi.webp",
+    tiannv1: "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/covers-14/tiannv1.webp",
+    tiannv2plus: "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/covers-14/tiannv2plus.webp",
+    tiantangrelian: "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/covers-14/tiantangrelian.webp",
+    xingguang: "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/covers-14/xingguang.webp",
+    yuxiangweilai: "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/covers-14/yuxiangweilai.webp"
   };
 
   /* 图源：GitHub 图库（galworld-assets），下面所有地址都是 jsDelivr 直链 */
@@ -1857,7 +1896,8 @@
     "景之海的艾佩莉娅", "向日葵的教会与长长的暑假", "少女爱上姐姐2", "花与乙女的祝福",
     "少女世界的生存之道", "不要践踏天使的羽毛", "放课后的灰姑娘", "我的恋天使太废柴了好可怕",
     "树莓立方体", "她们的流仪", "智以类聚", "废村少女",
-    "废村少女2 幽秘蛊惑的姬之匣", "花之天使的夏日恋歌", "黄昏的禁忌之药"
+    "废村少女2 幽秘蛊惑的姬之匣", "花之天使的夏日恋歌", "黄昏的禁忌之药",
+    "任性High Spec", "天使☆嚣嚣 RE-BOOT!", "Ambitious Mission", "哥哥，早起前要一直抱紧我哦！", "姐姐情人", "近月少女的礼仪2", "朋友恋人", "青鸟", "时间停止不可避", "甜蜜女友", "甜蜜女友2+", "甜糖热恋", "星光咖啡馆与死神之蝶", "玉响未来"
   ];
 
     const _CAST_ROWS = [
@@ -2436,6 +2476,141 @@
     ["稻垣美里", 44, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/huanghun/daoyuanmeili/normal.webp", {}],
     ["银子", 44, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/huanghun/yinzi/normal.webp", {"衣装①和服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/huanghun/yinzi/outfit1.webp", "衣装②泳装": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/huanghun/yinzi/outfit2.webp", "衣装③常服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/huanghun/yinzi/outfit3.webp"}],
     ["高见沙智子", 44, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/huanghun/gaojianshazhizi/normal.webp", {"衣装①制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/huanghun/gaojianshazhizi/outfit1.webp", "衣装②制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/huanghun/gaojianshazhizi/outfit2.webp"}],
+    /* 45 · 任性High Spec */
+    ["佐藤虎太郎", 45, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/renxing/zuotenghutailang/normal.webp", {}],
+    ["四月一日奏恋", 45, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/renxing/siyueyirizoulian/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/renxing/siyueyirizoulian/outfit1.webp", "衣装②": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/renxing/siyueyirizoulian/outfit2.webp"}],
+    ["宫濑未寻", 45, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/renxing/gonglaiweixun/normal.webp", {"校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/renxing/gonglaiweixun/uniform.webp"}],
+    ["岩隈缘", 45, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/renxing/yanweiyuan/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/renxing/yanweiyuan/outfit1.webp"}],
+    ["樱木·R·亚瑟", 45, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/renxing/yingmu-r-yase/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/renxing/yingmu-r-yase/outfit1.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/renxing/yingmu-r-yase/uniform.webp"}],
+    ["沙流川金次郎", 45, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/renxing/shaliuchuanjincilang/normal.webp", {}],
+    ["猪狩雅人", 45, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/renxing/zhushouyaren/normal.webp", {}],
+    ["鸣海兔亚", 45, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/renxing/minghaituya/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/renxing/minghaituya/outfit1.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/renxing/minghaituya/uniform.webp"}],
+    ["鹰司千岁", 45, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/renxing/yingsiqiansui/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/renxing/yingsiqiansui/outfit1.webp"}],
+    ["鹿苑寺薰子", 45, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/renxing/luyuansixunzi/normal.webp", {"衣装②": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/renxing/luyuansixunzi/outfit2.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/renxing/luyuansixunzi/uniform.webp"}],
+
+    /* 46 · 天使☆嚣嚣 RE-BOOT! */
+    ["三国彩里", 46, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tianshixiaoxiao/sanguocaili/normal.webp", {}],
+    ["奥莉叶·卢瓦克", 46, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tianshixiaoxiao/aoliye-luwake/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tianshixiaoxiao/aoliye-luwake/outfit1.webp", "衣装②执事": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tianshixiaoxiao/aoliye-luwake/outfit2-butler.webp", "衣装③泳装": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tianshixiaoxiao/aoliye-luwake/outfit3-swim.webp", "衣装④私服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tianshixiaoxiao/aoliye-luwake/outfit4-casual.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tianshixiaoxiao/aoliye-luwake/uniform.webp"}],
+    ["小云雀来海", 46, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tianshixiaoxiao/xiaoyunquelaihai/normal.webp", {"衣装①过往": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tianshixiaoxiao/xiaoyunquelaihai/outfit1-past.webp", "衣装②泳装": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tianshixiaoxiao/xiaoyunquelaihai/outfit2-swim.webp", "衣装③私服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tianshixiaoxiao/xiaoyunquelaihai/outfit3-casual.webp", "衣装④居家": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tianshixiaoxiao/xiaoyunquelaihai/outfit4-home.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tianshixiaoxiao/xiaoyunquelaihai/uniform.webp"}],
+    ["库拉比", 46, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tianshixiaoxiao/kulabi/normal.webp", {}],
+    ["星河辉耶", 46, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tianshixiaoxiao/xinghehuiye/normal.webp", {"衣装①过往": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tianshixiaoxiao/xinghehuiye/outfit1-past.webp", "衣装②泳装": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tianshixiaoxiao/xinghehuiye/outfit2-swim.webp", "衣装③私服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tianshixiaoxiao/xinghehuiye/outfit3-casual.webp", "衣装④兽耳制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tianshixiaoxiao/xinghehuiye/outfit4-ear-uniform.webp", "衣装⑤兽耳过往": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tianshixiaoxiao/xinghehuiye/outfit5-ear-past.webp", "衣装⑥兽耳私服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tianshixiaoxiao/xinghehuiye/outfit6-ear-casual.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tianshixiaoxiao/xinghehuiye/uniform.webp"}],
+    ["木下枫", 46, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tianshixiaoxiao/muxiafeng/normal.webp", {"衣装①私服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tianshixiaoxiao/muxiafeng/outfit1-casual.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tianshixiaoxiao/muxiafeng/uniform.webp"}],
+    ["白石千花", 46, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tianshixiaoxiao/baishiqianhua/normal.webp", {}],
+    ["白雪乃爱", 46, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tianshixiaoxiao/baixuenaiai/normal.webp", {"衣装①制服翼": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tianshixiaoxiao/baixuenaiai/outfit1-uniform-wing.webp", "衣装②天使": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tianshixiaoxiao/baixuenaiai/outfit2-angel.webp", "衣装③天使翼": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tianshixiaoxiao/baixuenaiai/outfit3-angel-wing.webp", "衣装④私服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tianshixiaoxiao/baixuenaiai/outfit4-casual.webp", "衣装⑤居家": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tianshixiaoxiao/baixuenaiai/outfit5-home.webp", "衣装⑥堕天使": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tianshixiaoxiao/baixuenaiai/outfit6-darkangel.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tianshixiaoxiao/baixuenaiai/uniform.webp"}],
+    ["百里风实花", 46, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tianshixiaoxiao/bailifengshihua/normal.webp", {"衣装①教师服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tianshixiaoxiao/bailifengshihua/outfit1-shishifu.webp", "衣装②私服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tianshixiaoxiao/bailifengshihua/outfit2-casual.webp", "衣装③使者服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tianshixiaoxiao/bailifengshihua/outfit3-shizhe.webp", "衣装④居家": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tianshixiaoxiao/bailifengshihua/outfit4-home.webp"}],
+    ["维嘉", 46, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tianshixiaoxiao/weijia/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tianshixiaoxiao/weijia/outfit1.webp"}],
+    ["谷风天音", 46, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tianshixiaoxiao/gufengtianyin/normal.webp", {"衣装①YES服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tianshixiaoxiao/gufengtianyin/outfit1-yesfu.webp", "衣装②过往": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tianshixiaoxiao/gufengtianyin/outfit2-past.webp", "衣装③泳装": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tianshixiaoxiao/gufengtianyin/outfit3-swim.webp", "衣装④私服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tianshixiaoxiao/gufengtianyin/outfit4-casual.webp", "衣装⑤居家": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tianshixiaoxiao/gufengtianyin/outfit5-home.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tianshixiaoxiao/gufengtianyin/uniform.webp"}],
+    ["谷风由月", 46, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tianshixiaoxiao/gufengyouyue/normal.webp", {}],
+
+    /* 47 · Ambitious Mission */
+    ["不破灵元", 47, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xiongxin/bupolingyuan/normal.webp", {}],
+    ["卡莉斯托·米德维奇", 47, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xiongxin/kalisituo-mideweiqi/normal.webp", {}],
+    ["夏洛特·耶兹", 47, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xiongxin/xialuote-yezi/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xiongxin/xialuote-yezi/outfit1.webp", "衣装②": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xiongxin/xialuote-yezi/outfit2.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xiongxin/xialuote-yezi/uniform.webp"}],
+    ["小林燕", 47, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xiongxin/xiaolinyan/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xiongxin/xiaolinyan/outfit1.webp", "衣装②": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xiongxin/xiaolinyan/outfit2.webp", "衣装③": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xiongxin/xiaolinyan/outfit3.webp"}],
+    ["明智小十郎", 47, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xiongxin/mingzhixiaoshilang/normal.webp", {}],
+    ["有濑幌子", 47, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xiongxin/youlaihuangzi/normal.webp", {}],
+    ["有濑辉夜", 47, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xiongxin/youlaihuiye/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xiongxin/youlaihuiye/outfit1.webp", "衣装②": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xiongxin/youlaihuiye/outfit2.webp", "衣装③": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xiongxin/youlaihuiye/outfit3.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xiongxin/youlaihuiye/uniform.webp"}],
+    ["有濑雅典娜", 47, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xiongxin/youlaiyadianna/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xiongxin/youlaiyadianna/outfit1.webp", "衣装②": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xiongxin/youlaiyadianna/outfit2.webp", "衣装③": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xiongxin/youlaiyadianna/outfit3.webp"}],
+    ["本乡虹梦", 47, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xiongxin/benxianghongmeng/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xiongxin/benxianghongmeng/outfit1.webp", "衣装②": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xiongxin/benxianghongmeng/outfit2.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xiongxin/benxianghongmeng/uniform.webp"}],
+    ["根津与吉", 47, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xiongxin/genjinyuji/normal.webp", {}],
+    ["石川弥荣", 47, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xiongxin/shichuanmirong/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xiongxin/shichuanmirong/outfit1.webp", "衣装②": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xiongxin/shichuanmirong/outfit2.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xiongxin/shichuanmirong/uniform.webp"}],
+    ["石川蜜子", 47, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xiongxin/shichuanmizi/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xiongxin/shichuanmizi/outfit1.webp"}],
+    ["根津美春", 47, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xiongxin/meichun/normal.webp", {}],
+
+    /* 48 · 哥哥，早起前要一直抱紧我哦！ */
+    ["女未澄", 48, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/gegezaoqi/nvweicheng/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/gegezaoqi/nvweicheng/outfit1.webp", "衣装②": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/gegezaoqi/nvweicheng/outfit2.webp", "衣装③": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/gegezaoqi/nvweicheng/outfit3.webp", "衣装④": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/gegezaoqi/nvweicheng/outfit4.webp"}],
+    ["女未琥珀", 48, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/gegezaoqi/nvweihupo/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/gegezaoqi/nvweihupo/outfit1.webp", "衣装②": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/gegezaoqi/nvweihupo/outfit2.webp", "衣装③": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/gegezaoqi/nvweihupo/outfit3.webp", "衣装④": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/gegezaoqi/nvweihupo/outfit4.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/gegezaoqi/nvweihupo/uniform.webp"}],
+    ["女未空", 48, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/gegezaoqi/nvweikong/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/gegezaoqi/nvweikong/outfit1.webp", "衣装②": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/gegezaoqi/nvweikong/outfit2.webp", "衣装③": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/gegezaoqi/nvweikong/outfit3.webp", "衣装④": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/gegezaoqi/nvweikong/outfit4.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/gegezaoqi/nvweikong/uniform.webp"}],
+    ["女未茜", 48, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/gegezaoqi/nvweiqian/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/gegezaoqi/nvweiqian/outfit1.webp", "衣装②": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/gegezaoqi/nvweiqian/outfit2.webp", "衣装③": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/gegezaoqi/nvweiqian/outfit3.webp", "衣装④": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/gegezaoqi/nvweiqian/outfit4.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/gegezaoqi/nvweiqian/uniform.webp"}],
+
+    /* 49 · 姐姐情人 */
+    ["浅海小鹿", 49, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jiejieqingren/qianhaixiaolu/normal.webp", {"校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jiejieqingren/qianhaixiaolu/uniform.webp"}],
+    ["野山大吾", 49, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jiejieqingren/yeshandawu/normal.webp", {}],
+    ["野山枫", 49, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jiejieqingren/yeshanfeng/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jiejieqingren/yeshanfeng/outfit1.webp", "衣装②": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jiejieqingren/yeshanfeng/outfit2.webp", "衣装③": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jiejieqingren/yeshanfeng/outfit3.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jiejieqingren/yeshanfeng/uniform.webp"}],
+    ["野山椿", 49, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jiejieqingren/yeshanchun/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jiejieqingren/yeshanchun/outfit1.webp", "衣装②": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jiejieqingren/yeshanchun/outfit2.webp", "衣装③": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jiejieqingren/yeshanchun/outfit3.webp", "衣装④": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jiejieqingren/yeshanchun/outfit4.webp", "衣装⑤": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jiejieqingren/yeshanchun/outfit5.webp"}],
+    ["野山樱", 49, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jiejieqingren/yeshanying/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jiejieqingren/yeshanying/outfit1.webp", "衣装②": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jiejieqingren/yeshanying/outfit2.webp", "衣装③": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jiejieqingren/yeshanying/outfit3.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jiejieqingren/yeshanying/uniform.webp"}],
+    ["野山藤花", 49, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jiejieqingren/yeshantenghua/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jiejieqingren/yeshantenghua/outfit1.webp"}],
+
+    /* 50 · 近月少女的礼仪2 */
+    ["一丸弓", 50, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/yiwangong/normal.webp", {}],
+    ["八日堂朔莉", 50, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/baritangshuoli/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/baritangshuoli/outfit1.webp", "衣装②": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/baritangshuoli/outfit2.webp", "衣装③": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/baritangshuoli/outfit3.webp", "衣装④": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/baritangshuoli/outfit4.webp", "衣装⑤": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/baritangshuoli/outfit5.webp", "衣装⑥": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/baritangshuoli/outfit6.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/baritangshuoli/uniform.webp"}],
+    ["凯瑟琳·克莱特", 50, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/kaiselin-kelaite/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/kaiselin-kelaite/outfit1.webp", "衣装②": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/kaiselin-kelaite/outfit2.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/kaiselin-kelaite/uniform.webp"}],
+    ["大津贺辉夜", 50, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/dajinhehuiye/normal.webp", {}],
+    ["大藏瑠美音", 50, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/dazangliumeiyin/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/dazangliumeiyin/outfit1.webp", "衣装②": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/dazangliumeiyin/outfit2.webp", "衣装③": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/dazangliumeiyin/outfit3.webp", "衣装④": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/dazangliumeiyin/outfit4.webp", "衣装⑤": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/dazangliumeiyin/outfit5.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/dazangliumeiyin/uniform.webp"}],
+    ["山县大瑛", 50, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/shanxiandaying/normal.webp", {}],
+    ["山吹九千代", 50, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/shanchuijiuqiandai/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/shanchuijiuqiandai/outfit1.webp", "衣装②": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/shanchuijiuqiandai/outfit2.webp", "衣装③": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/shanchuijiuqiandai/outfit3.webp", "衣装④": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/shanchuijiuqiandai/outfit4.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/shanchuijiuqiandai/uniform.webp"}],
+    ["梅宫伊濑也", 50, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/meigongyilaiye/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/meigongyilaiye/outfit1.webp", "衣装②": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/meigongyilaiye/outfit2.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/meigongyilaiye/uniform.webp"}],
+    ["樱小路亚十礼", 50, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/yingxiaoluyashili/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/yingxiaoluyashili/outfit1.webp", "衣装②": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/yingxiaoluyashili/outfit2.webp", "衣装③": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/yingxiaoluyashili/outfit3.webp", "衣装④": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/yingxiaoluyashili/outfit4.webp", "衣装⑤": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/yingxiaoluyashili/outfit5.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/yingxiaoluyashili/uniform.webp"}],
+    ["樱小路才华", 50, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/yingxiaolucaihua/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/yingxiaolucaihua/outfit1.webp", "衣装①礼服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/yingxiaolucaihua/outfit1-⑩.webp", "衣装②": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/yingxiaolucaihua/outfit2.webp", "衣装③": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/yingxiaolucaihua/outfit3.webp", "衣装④": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/yingxiaolucaihua/outfit4.webp", "衣装⑤": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/yingxiaolucaihua/outfit5.webp", "衣装⑥": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/yingxiaolucaihua/outfit6.webp", "衣装⑦": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/yingxiaolucaihua/outfit7.webp", "衣装⑧": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/yingxiaolucaihua/outfit8.webp", "衣装⑨": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/yingxiaolucaihua/outfit9.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/yingxiaolucaihua/uniform.webp"}],
+    ["艾斯特·格拉赫·雅勒斯", 50, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/aisite-gelahe-yaleisi/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/aisite-gelahe-yaleisi/outfit1.webp", "衣装②": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/aisite-gelahe-yaleisi/outfit2.webp", "衣装③": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/aisite-gelahe-yaleisi/outfit3.webp", "衣装④": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/aisite-gelahe-yaleisi/outfit4.webp", "衣装⑤": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/aisite-gelahe-yaleisi/outfit5.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/aisite-gelahe-yaleisi/uniform.webp"}],
+    ["贾斯汀·艾米莉·拉格朗杰", 50, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/jiasiting-aimili-lagelan-2474/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/jiasiting-aimili-lagelan-2474/outfit1.webp", "衣装②": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/jiasiting-aimili-lagelan-2474/outfit2.webp", "衣装③": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/jiasiting-aimili-lagelan-2474/outfit3.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/jiasiting-aimili-lagelan-2474/uniform.webp"}],
+    ["银条春心", 50, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/yintiaochunxin/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/yintiaochunxin/outfit1.webp", "衣装②": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/yintiaochunxin/outfit2.webp", "衣装③": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/yintiaochunxin/outfit3.webp", "衣装④": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/yintiaochunxin/outfit4.webp", "衣装⑤": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/yintiaochunxin/outfit5.webp", "衣装⑥": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/yintiaochunxin/outfit6.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue2/yintiaochunxin/uniform.webp"}],
+
+    /* 51 · 朋友恋人 */
+    ["望月理奈", 51, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/pengyoulianren/wangyuelinai/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/pengyoulianren/wangyuelinai/outfit1.webp", "衣装②": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/pengyoulianren/wangyuelinai/outfit2.webp", "衣装③": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/pengyoulianren/wangyuelinai/outfit3.webp", "衣装④": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/pengyoulianren/wangyuelinai/outfit4.webp", "衣装⑤": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/pengyoulianren/wangyuelinai/outfit5.webp", "衣装⑥": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/pengyoulianren/wangyuelinai/outfit6.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/pengyoulianren/wangyuelinai/uniform.webp"}],
+    ["柊柚夕", 51, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/pengyoulianren/zhongyouxi/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/pengyoulianren/zhongyouxi/outfit1.webp", "衣装②": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/pengyoulianren/zhongyouxi/outfit2.webp", "衣装③": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/pengyoulianren/zhongyouxi/outfit3.webp", "衣装④": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/pengyoulianren/zhongyouxi/outfit4.webp", "衣装⑤": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/pengyoulianren/zhongyouxi/outfit5.webp", "衣装⑥": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/pengyoulianren/zhongyouxi/outfit6.webp", "衣装⑦": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/pengyoulianren/zhongyouxi/outfit7.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/pengyoulianren/zhongyouxi/uniform.webp"}],
+    ["水澄真子", 51, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/pengyoulianren/shuichengzhenzi/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/pengyoulianren/shuichengzhenzi/outfit1.webp", "衣装②": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/pengyoulianren/shuichengzhenzi/outfit2.webp", "衣装③": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/pengyoulianren/shuichengzhenzi/outfit3.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/pengyoulianren/shuichengzhenzi/uniform.webp"}],
+    ["泽渡岬", 51, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/pengyoulianren/zedujia/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/pengyoulianren/zedujia/outfit1.webp", "衣装②": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/pengyoulianren/zedujia/outfit2.webp", "衣装③": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/pengyoulianren/zedujia/outfit3.webp", "衣装④": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/pengyoulianren/zedujia/outfit4.webp", "衣装⑤": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/pengyoulianren/zedujia/outfit5.webp", "衣装⑥": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/pengyoulianren/zedujia/outfit6.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/pengyoulianren/zedujia/uniform.webp"}],
+    ["濑野元气", 51, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/pengyoulianren/laiyeyuanqi/normal.webp", {}],
+    ["皆原阳茉莉", 51, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/pengyoulianren/jieyuanyangmoli/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/pengyoulianren/jieyuanyangmoli/outfit1.webp", "衣装②": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/pengyoulianren/jieyuanyangmoli/outfit2.webp", "衣装③": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/pengyoulianren/jieyuanyangmoli/outfit3.webp", "衣装④": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/pengyoulianren/jieyuanyangmoli/outfit4.webp", "衣装⑤": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/pengyoulianren/jieyuanyangmoli/outfit5.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/pengyoulianren/jieyuanyangmoli/uniform.webp"}],
+    ["绫部真寻", 51, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/pengyoulianren/lingbuzhenxun/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/pengyoulianren/lingbuzhenxun/outfit1.webp", "衣装②": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/pengyoulianren/lingbuzhenxun/outfit2.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/pengyoulianren/lingbuzhenxun/uniform.webp"}],
+    ["近藤正义", 51, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/pengyoulianren/jintengzhengyi/normal.webp", {}],
+    ["野野村智美", 51, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/pengyoulianren/yeyecunzhimei/normal.webp", {}],
+    ["须贺崎桃", 51, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/pengyoulianren/xuheqitao/normal.webp", {}],
+
+    /* 52 · 青鸟 */
+    ["柴田雪", 52, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/qingniao/chaitianxue/normal.webp", {"校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/qingniao/chaitianxue/uniform.webp"}],
+    ["海野明理", 52, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/qingniao/haiyemingli/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/qingniao/haiyemingli/outfit1.webp", "衣装②": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/qingniao/haiyemingli/outfit2.webp", "衣装③": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/qingniao/haiyemingli/outfit3.webp", "衣装④": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/qingniao/haiyemingli/outfit4.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/qingniao/haiyemingli/uniform.webp"}],
+    ["玛丽·哈卡", 52, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/qingniao/mali-haka/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/qingniao/mali-haka/outfit1.webp", "衣装②": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/qingniao/mali-haka/outfit2.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/qingniao/mali-haka/uniform.webp"}],
+    ["赤锖理沙", 52, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/qingniao/chiqianglisha/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/qingniao/chiqianglisha/outfit1.webp", "衣装②": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/qingniao/chiqianglisha/outfit2.webp", "衣装③": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/qingniao/chiqianglisha/outfit3.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/qingniao/chiqianglisha/uniform.webp"}],
+    ["赤锖美果子", 52, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/qingniao/chiqiangmeiguozi/normal.webp", {"校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/qingniao/chiqiangmeiguozi/uniform.webp"}],
+    ["黑崎小夜", 52, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/qingniao/heiqixiaoye/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/qingniao/heiqixiaoye/outfit1.webp", "衣装②": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/qingniao/heiqixiaoye/outfit2.webp", "衣装③": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/qingniao/heiqixiaoye/outfit3.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/qingniao/heiqixiaoye/uniform.webp"}],
+
+    /* 53 · 时间停止不可避 */
+    ["东云梓", 53, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/shijiantingzhi/dongyunzi/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/shijiantingzhi/dongyunzi/outfit1-costume-a.webp", "衣装②": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/shijiantingzhi/dongyunzi/outfit2-costume-a.webp", "衣装③": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/shijiantingzhi/dongyunzi/outfit3-costume-a.webp"}],
+    ["光井瑠璃", 53, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/shijiantingzhi/guangjingliuli/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/shijiantingzhi/guangjingliuli/outfit1-costume-a.webp", "衣装②": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/shijiantingzhi/guangjingliuli/outfit2-costume-b.webp", "衣装③": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/shijiantingzhi/guangjingliuli/outfit3-costume-a.webp", "衣装④": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/shijiantingzhi/guangjingliuli/outfit4-costume-a.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/shijiantingzhi/guangjingliuli/uniform.webp"}],
+    ["安部胡桃", 53, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/shijiantingzhi/anbuhutao/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/shijiantingzhi/anbuhutao/outfit1-costume-a.webp", "衣装②": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/shijiantingzhi/anbuhutao/outfit2-costume-a.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/shijiantingzhi/anbuhutao/uniform.webp"}],
+    ["山吹诺亚", 53, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/shijiantingzhi/shanchuinuoya/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/shijiantingzhi/shanchuinuoya/outfit1-costume-a.webp", "衣装②": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/shijiantingzhi/shanchuinuoya/outfit2-costume-a.webp", "衣装③": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/shijiantingzhi/shanchuinuoya/outfit3-costume-a.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/shijiantingzhi/shanchuinuoya/uniform.webp"}],
+    ["柊白亚", 53, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/shijiantingzhi/zhongbaiya/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/shijiantingzhi/zhongbaiya/outfit1-costume-a.webp", "衣装②": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/shijiantingzhi/zhongbaiya/outfit2-costume-a.webp", "衣装③": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/shijiantingzhi/zhongbaiya/outfit3-costume-a.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/shijiantingzhi/zhongbaiya/uniform.webp"}],
+    ["红林花音", 53, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/shijiantingzhi/honglinhuayin/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/shijiantingzhi/honglinhuayin/outfit1-costume-a.webp", "衣装②": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/shijiantingzhi/honglinhuayin/outfit2-costume-a.webp", "衣装③": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/shijiantingzhi/honglinhuayin/outfit3-costume-a.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/shijiantingzhi/honglinhuayin/uniform.webp"}],
+    ["黑濑樱良", 53, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/shijiantingzhi/heilaiyingliang/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/shijiantingzhi/heilaiyingliang/outfit1-costume-a.webp", "衣装②": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/shijiantingzhi/heilaiyingliang/outfit2-costume-a.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/shijiantingzhi/heilaiyingliang/uniform.webp"}],
+
+    /* 54 · 甜蜜女友 */
+    ["上林圣", 54, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiannv1/shanglinsheng/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiannv1/shanglinsheng/outfit1.webp", "衣装②": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiannv1/shanglinsheng/outfit2.webp", "衣装③": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiannv1/shanglinsheng/outfit3.webp", "衣装④": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiannv1/shanglinsheng/outfit4.webp", "衣装⑤": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiannv1/shanglinsheng/outfit5.webp", "衣装⑥": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiannv1/shanglinsheng/outfit6.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiannv1/shanglinsheng/uniform.webp"}],
+    ["星川小春", 54, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiannv1/xingchuanxiaochun/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiannv1/xingchuanxiaochun/outfit1.webp", "衣装②": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiannv1/xingchuanxiaochun/outfit2.webp", "衣装③": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiannv1/xingchuanxiaochun/outfit3.webp", "衣装④": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiannv1/xingchuanxiaochun/outfit4.webp", "衣装⑤": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiannv1/xingchuanxiaochun/outfit5.webp", "衣装⑥": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiannv1/xingchuanxiaochun/outfit6.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiannv1/xingchuanxiaochun/uniform.webp"}],
+    ["高社纱雪", 54, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiannv1/gaosheshaxue/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiannv1/gaosheshaxue/outfit1.webp", "衣装②": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiannv1/gaosheshaxue/outfit2.webp", "衣装③": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiannv1/gaosheshaxue/outfit3.webp", "衣装④": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiannv1/gaosheshaxue/outfit4.webp", "衣装⑤": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiannv1/gaosheshaxue/outfit5.webp", "衣装⑥": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiannv1/gaosheshaxue/outfit6.webp", "衣装⑦": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiannv1/gaosheshaxue/outfit7.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiannv1/gaosheshaxue/uniform.webp"}],
+
+    /* 55 · 甜蜜女友2+ */
+    ["地狱谷咲来", 55, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiannv2plus/diyuguxiaolai/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiannv2plus/diyuguxiaolai/outfit1.webp", "衣装②": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiannv2plus/diyuguxiaolai/outfit2.webp", "衣装③": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiannv2plus/diyuguxiaolai/outfit3.webp", "衣装④": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiannv2plus/diyuguxiaolai/outfit4.webp", "衣装⑤": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiannv2plus/diyuguxiaolai/outfit5.webp", "衣装⑥": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiannv2plus/diyuguxiaolai/outfit6.webp", "衣装⑦": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiannv2plus/diyuguxiaolai/outfit7.webp", "衣装⑧": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiannv2plus/diyuguxiaolai/outfit8.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiannv2plus/diyuguxiaolai/uniform.webp"}],
+
+    /* 56 · 甜糖热恋 */
+    ["卡托·白雪", 56, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiantangrelian/katuo-baixue/normal.webp", {}],
+    ["古仓芽瑠", 56, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiantangrelian/gucangyaliu/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiantangrelian/gucangyaliu/outfit1.webp", "衣装②": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiantangrelian/gucangyaliu/outfit2.webp", "衣装③": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiantangrelian/gucangyaliu/outfit3.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiantangrelian/gucangyaliu/uniform.webp"}],
+    ["圣代桥冰织", 56, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiantangrelian/shengdaiqiaobingzhi/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiantangrelian/shengdaiqiaobingzhi/outfit1.webp", "衣装②": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiantangrelian/shengdaiqiaobingzhi/outfit2.webp", "衣装③": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiantangrelian/shengdaiqiaobingzhi/outfit3.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiantangrelian/shengdaiqiaobingzhi/uniform.webp"}],
+    ["巧可拉·白雪", 56, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiantangrelian/qiaokela-baixue/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiantangrelian/qiaokela-baixue/outfit1.webp", "衣装②": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiantangrelian/qiaokela-baixue/outfit2.webp", "衣装③": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiantangrelian/qiaokela-baixue/outfit3.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiantangrelian/qiaokela-baixue/uniform.webp"}],
+    ["村崎小町", 56, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiantangrelian/cunqixiaoting/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiantangrelian/cunqixiaoting/outfit1.webp"}],
+    ["森都相良", 56, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiantangrelian/sendouxiangliang/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiantangrelian/sendouxiangliang/outfit1.webp"}],
+    ["裾野御园", 56, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiantangrelian/juyeyuyuan/normal.webp", {}],
+
+    /* 57 · 星光咖啡馆与死神之蝶 */
+    ["四季夏目", 57, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xingguang/sijixiamu/normal.webp", {"衣装①外套": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xingguang/sijixiamu/outfit1-outer.webp", "衣装②女仆侍应": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xingguang/sijixiamu/outfit2-waitress.webp", "衣装③旗袍": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xingguang/sijixiamu/outfit3-チャイナfu.webp", "衣装④女仆装": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xingguang/sijixiamu/outfit4-メイドfu.webp", "衣装⑤私服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xingguang/sijixiamu/outfit5-casual.webp"}],
+    ["墨染希", 57, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xingguang/moranxi/normal.webp", {"衣装①外套": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xingguang/moranxi/outfit1-outer.webp", "衣装②女仆侍应": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xingguang/moranxi/outfit2-waitress.webp", "衣装③巫女服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xingguang/moranxi/outfit3-wunvfu.webp", "衣装④私服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xingguang/moranxi/outfit4-casual.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xingguang/moranxi/uniform.webp"}],
+    ["明月栞那", 57, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xingguang/mingyuekanna/normal.webp", {"衣装①外套": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xingguang/mingyuekanna/outfit1-outer.webp", "衣装②女仆侍应": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xingguang/mingyuekanna/outfit2-waitress.webp", "衣装③披风": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xingguang/mingyuekanna/outfit3-マントwu.webp", "衣装④qinjianzhe": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xingguang/mingyuekanna/outfit4-qinjianzhe.webp", "衣装⑤sishen": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xingguang/mingyuekanna/outfit5-sishen.webp", "衣装⑥私服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xingguang/mingyuekanna/outfit6-casual.webp"}],
+    ["汐山凉音", 57, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xingguang/xishanliangyin/normal.webp", {"衣装①外套": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xingguang/xishanliangyin/outfit1-outer.webp", "衣装②西点师": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xingguang/xishanliangyin/outfit2-パティシエ.webp", "衣装③私服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xingguang/xishanliangyin/outfit3-casual.webp", "衣装④居家": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xingguang/xishanliangyin/outfit4-home.webp"}],
+    ["汐山宏人", 57, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xingguang/xishanhongren/normal.webp", {}],
+    ["火打谷爱衣", 57, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xingguang/huodaguaiyi/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xingguang/huodaguaiyi/outfit1.webp", "衣装②女仆侍应": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xingguang/huodaguaiyi/outfit2-waitress.webp", "衣装③泳装": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xingguang/huodaguaiyi/outfit3-swim.webp", "衣装④眼镜": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xingguang/huodaguaiyi/outfit4-yanjing.webp", "衣装⑤私服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xingguang/huodaguaiyi/outfit5-casual.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xingguang/huodaguaiyi/uniform.webp"}],
+    ["米咖多", 57, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xingguang/mikaduo/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xingguang/mikaduo/outfit1.webp", "衣装②": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xingguang/mikaduo/outfit2.webp"}],
+    ["高峰和史", 57, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/xingguang/gaofengheshi/normal.webp", {}],
+
+    /* 58 · 玉响未来 */
+    ["小伯白", 58, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/yuxiangweilai/xiaobobai/normal.webp", {"衣装①泳装": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/yuxiangweilai/xiaobobai/outfit1-swim.webp", "衣装②私服帽子": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/yuxiangweilai/xiaobobai/outfit2-sifu-maozi.webp", "衣装③私服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/yuxiangweilai/xiaobobai/outfit3-casual.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/yuxiangweilai/xiaobobai/uniform.webp"}],
+    ["小伯睦季", 58, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/yuxiangweilai/xiaobomuji/normal.webp", {}],
+    ["小伯红", 58, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/yuxiangweilai/xiaobohong/normal.webp", {"校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/yuxiangweilai/xiaobohong/uniform.webp"}],
+    ["水晶石美陀璃", 58, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/yuxiangweilai/shuijingshimeituoli/normal.webp", {"衣装①制服伞": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/yuxiangweilai/shuijingshimeituoli/outfit1-zhifusan.webp", "衣装②泳装": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/yuxiangweilai/shuijingshimeituoli/outfit2-swim.webp", "衣装③私服伞": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/yuxiangweilai/shuijingshimeituoli/outfit3-sifusan.webp", "衣装④私服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/yuxiangweilai/shuijingshimeituoli/outfit4-casual.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/yuxiangweilai/shuijingshimeituoli/uniform.webp"}],
+    ["猫天宫花子", 58, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/yuxiangweilai/maotiangonghuazi/normal.webp", {"衣装①": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/yuxiangweilai/maotiangonghuazi/outfit1-メイドfuなし.webp", "衣装②泳装": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/yuxiangweilai/maotiangonghuazi/outfit2-swim.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/yuxiangweilai/maotiangonghuazi/uniform.webp"}],
+    ["神挂由岐奈", 58, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/yuxiangweilai/shenguayouqinai/normal.webp", {"衣装①泳装": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/yuxiangweilai/shenguayouqinai/outfit1-swim.webp", "衣装②私服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/yuxiangweilai/shenguayouqinai/outfit2-casual.webp", "衣装③魔法服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/yuxiangweilai/shenguayouqinai/outfit3-mofafu.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/yuxiangweilai/shenguayouqinai/uniform.webp"}],
+    ["神挂莳奈", 58, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/yuxiangweilai/shenguashinai/normal.webp", {"衣装①私服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/yuxiangweilai/shenguashinai/outfit1-casual.webp", "校园制服": "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/yuxiangweilai/shenguashinai/uniform.webp"}],
+    ["菲列斯", 58, "https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/yuxiangweilai/feiliesi/normal.webp", {}],
   ];
 
   const WORK_COVERS = {
@@ -2483,7 +2658,21 @@
     "废村少女": GAL_COVERS.haison,
     "废村少女2 幽秘蛊惑的姬之匣": GAL_COVERS.haison2,
     "花之天使的夏日恋歌": GAL_COVERS.hanaten,
-    "黄昏的禁忌之药": GAL_COVERS.tasogare
+    "黄昏的禁忌之药": GAL_COVERS.tasogare,
+    "任性High Spec": GAL_COVERS.renxing,
+    "天使☆嚣嚣 RE-BOOT!": GAL_COVERS.tianshixiaoxiao,
+    "Ambitious Mission": GAL_COVERS.xiongxin,
+    "哥哥，早起前要一直抱紧我哦！": GAL_COVERS.gegezaoqi,
+    "姐姐情人": GAL_COVERS.jiejieqingren,
+    "近月少女的礼仪2": GAL_COVERS.jinyue2,
+    "朋友恋人": GAL_COVERS.pengyoulianren,
+    "青鸟": GAL_COVERS.qingniao,
+    "时间停止不可避": GAL_COVERS.shijiantingzhi,
+    "甜蜜女友": GAL_COVERS.tiannv1,
+    "甜蜜女友2+": GAL_COVERS.tiannv2plus,
+    "甜糖热恋": GAL_COVERS.tiantangrelian,
+    "星光咖啡馆与死神之蝶": GAL_COVERS.xingguang,
+    "玉响未来": GAL_COVERS.yuxiangweilai
   };
 
   /* 角色专属 CG 库（支持短文件名自动拼 _CG_BASE，也支持直接填完整 https:// 链接） */
@@ -2733,7 +2922,98 @@
     "花城花鸡": ["https://origin.picgo.net/2026/11/27/--CG017989a6b8a4d363e8.webp","https://origin.picgo.net/2026/11/27/--CG023087ff54d21dff31.webp","https://origin.picgo.net/2026/11/27/--CG036bd17d78ecea348d.webp","https://origin.picgo.net/2026/11/27/--CG047b80be4d449d9b0c.webp","https://origin.picgo.net/2026/11/27/--CG05b40a44290a6eb6e7.webp","https://origin.picgo.net/2026/11/27/--CG06cd0e6ae03d449f29.webp","https://origin.picgo.net/2026/11/27/--CG07cf5db503daac5c0a.webp","https://origin.picgo.net/2026/11/27/--CG08c001643a04331bce.webp","https://origin.picgo.net/2026/11/27/--CG09964560b803fbfec4.webp"],
     "皆元瑠衣": ["https://origin.picgo.net/2026/11/27/--CG018f533335c15ec9ed.webp","https://origin.picgo.net/2026/11/27/--CG02e8fec69cffb4d003.webp","https://origin.picgo.net/2026/11/27/--CG03d1057714f3d3f1e8.webp","https://origin.picgo.net/2026/11/27/--CG04d5f66a65a5ecaa84.webp","https://origin.picgo.net/2026/11/27/--CG058f006b7a267137d9.webp","https://origin.picgo.net/2026/11/27/--CG06fce4826c51bb5415.webp","https://origin.picgo.net/2026/11/27/--CG07f5140729bcabd8f9.webp","https://origin.picgo.net/2026/11/27/--CG0849adf5a2508a028c.webp","https://origin.picgo.net/2026/11/27/--CG095859a9701f8fbd4c.webp","https://origin.picgo.net/2026/11/27/--CG10dd95740c7aabe117.webp"],
     "茅场茜子": ["https://origin.picgo.net/2026/11/27/--CG017eed136c7b113646.webp","https://origin.picgo.net/2026/11/27/--CG02f61c05eaaa08c457.webp","https://origin.picgo.net/2026/11/27/--CG03c85f200d0b8ee511.webp","https://origin.picgo.net/2026/11/27/--CG0462ce2ab308a4c28c.webp","https://origin.picgo.net/2026/11/27/--CG050d73a653f4f05e4c.webp","https://origin.picgo.net/2026/11/27/--CG065ab3d9ad4f4d49a3.webp","https://origin.picgo.net/2026/11/27/--CG0751464bbd6f7cc3f5.webp","https://origin.picgo.net/2026/11/27/--CG08e669b007e18bac0e.webp"],
-    "鸣泷心和": ["https://origin.picgo.net/2026/11/27/--CG01a7576c1712d11dde.webp","https://origin.picgo.net/2026/11/27/--CG02627329e04ea0264c.webp","https://origin.picgo.net/2026/11/27/--CG03093bc63b73c301e9.webp","https://origin.picgo.net/2026/11/27/--CG042015e4bf3bdaab68.webp","https://origin.picgo.net/2026/11/27/--CG05d16494d34cc67901.webp","https://origin.picgo.net/2026/11/27/--CG061e47c3a90ca6bc1f.webp","https://origin.picgo.net/2026/11/27/--CG07b068284823f9afa5.webp","https://origin.picgo.net/2026/11/27/--CG08fbc7d2618dd90c30.webp"]
+    "鸣泷心和": ["https://origin.picgo.net/2026/11/27/--CG01a7576c1712d11dde.webp","https://origin.picgo.net/2026/11/27/--CG02627329e04ea0264c.webp","https://origin.picgo.net/2026/11/27/--CG03093bc63b73c301e9.webp","https://origin.picgo.net/2026/11/27/--CG042015e4bf3bdaab68.webp","https://origin.picgo.net/2026/11/27/--CG05d16494d34cc67901.webp","https://origin.picgo.net/2026/11/27/--CG061e47c3a90ca6bc1f.webp","https://origin.picgo.net/2026/11/27/--CG07b068284823f9afa5.webp","https://origin.picgo.net/2026/11/27/--CG08fbc7d2618dd90c30.webp"],
+
+    /* 哥哥，早起前要一直抱紧我哦！ */
+    "女未澄": ["https://origin.picgo.net/2026/12/03/--CG01962ad69e98349d94.webp", "https://origin.picgo.net/2026/12/03/--CG020b5c914c64d646f4.webp", "https://origin.picgo.net/2026/12/03/--CG03851d4484a5aed537.webp", "https://origin.picgo.net/2026/12/03/--CG047b79b74f296099ef.webp", "https://origin.picgo.net/2026/12/03/--CG05311a69f1c24af41e.webp", "https://origin.picgo.net/2026/12/03/--CG0697dc7e5a0ca060ea.webp", "https://origin.picgo.net/2026/12/03/--CG07ffcd72558fb6d35f.webp", "https://origin.picgo.net/2026/12/03/--CG08a8d6c40c7be7b993.webp", "https://origin.picgo.net/2026/12/03/--CG09a3d7f74e901200da.webp", "https://origin.picgo.net/2026/12/03/--CG1001f86208a0b0c757.webp", "https://origin.picgo.net/2026/12/03/--CG1108b7b0aaed9482fe.webp", "https://origin.picgo.net/2026/12/03/--CG12f95f8ea55c98ab74.webp", "https://origin.picgo.net/2026/12/03/--CG136107b951d2aa125f.webp", "https://origin.picgo.net/2026/12/03/--CG14c7e29ab92cabec65.webp"],
+    "女未琥珀": ["https://origin.picgo.net/2026/12/03/--CG01af935776f3908966.webp", "https://origin.picgo.net/2026/12/03/--CG0284a13f0f12a8b481.webp", "https://origin.picgo.net/2026/12/03/--CG032b623c1d7e136461.webp", "https://origin.picgo.net/2026/12/03/--CG041e8079f7c6c32648.webp", "https://origin.picgo.net/2026/12/03/--CG0594b8a3122d68c246.webp", "https://origin.picgo.net/2026/12/03/--CG06628a35d57444f6df.webp", "https://origin.picgo.net/2026/12/03/--CG07865cec310a10048e.webp", "https://origin.picgo.net/2026/12/03/--CG0817a2c1bbb4fb0a78.webp", "https://origin.picgo.net/2026/12/03/--CG09082b1738a938c707.webp"],
+    "女未空": ["https://origin.picgo.net/2026/12/03/--CG01d4820b5047594036.webp", "https://origin.picgo.net/2026/12/03/--CG02eadfbe297817c5af.webp", "https://origin.picgo.net/2026/12/03/--CG0321581617a8351d50.webp", "https://origin.picgo.net/2026/12/03/--CG04fbd89cdf4d601d1a.webp", "https://origin.picgo.net/2026/12/03/--CG05d7d5993df5372250.webp", "https://origin.picgo.net/2026/12/03/--CG06cf198a113a6b27d4.webp", "https://origin.picgo.net/2026/12/03/--CG07db6caa6625c9f702.webp", "https://origin.picgo.net/2026/12/03/--CG08f30d243c68156ce4.webp", "https://origin.picgo.net/2026/12/03/--CG09328f4c4ebfac71db.webp", "https://origin.picgo.net/2026/12/03/--CG103bfe9233842cc0f8.webp", "https://origin.picgo.net/2026/12/03/--CG116e190e5bda0016b1.webp"],
+    "女未茜": ["https://origin.picgo.net/2026/12/03/--CG01a956fc578a14c8f9.webp", "https://origin.picgo.net/2026/12/03/--CG02709ab68149f3ef66.webp", "https://origin.picgo.net/2026/12/03/--CG03345320809741fe68.webp", "https://origin.picgo.net/2026/12/03/--CG04683788a6ef4cc6a9.webp", "https://origin.picgo.net/2026/12/03/--CG05093a0f134ca152f0.webp", "https://origin.picgo.net/2026/12/03/--CG06557e755fec72c6ee.webp", "https://origin.picgo.net/2026/12/03/--CG07ee12d214bd8d464e.webp", "https://origin.picgo.net/2026/12/03/--CG0833335d2f9d50023f.webp", "https://origin.picgo.net/2026/12/03/--CG097817e95894f3964e.webp", "https://origin.picgo.net/2026/12/03/--CG10aadc445727d21c77.webp", "https://origin.picgo.net/2026/12/03/--CG1102f7f42ebaaf5d4c.webp", "https://origin.picgo.net/2026/12/03/--CG127eb75e1dfccc0cf7.webp"],
+
+    /* 姐姐情人 */
+    "浅海小鹿": ["https://origin.picgo.net/2026/12/03/--CG0185510175a70c22d7.webp", "https://origin.picgo.net/2026/12/03/--CG0268f9cbefb4e3cb65.webp", "https://origin.picgo.net/2026/12/03/--CG03a3751f96c178ecd3.webp", "https://origin.picgo.net/2026/12/03/--CG041154f9334f2f3d6f.webp"],
+    "野山椿": ["https://origin.picgo.net/2026/12/03/--CG01517f33eecb6bfd34.webp", "https://origin.picgo.net/2026/12/03/--CG02c3c632d9739a9c07.webp", "https://origin.picgo.net/2026/12/03/--CG037a707c25ffaffb36.webp", "https://origin.picgo.net/2026/12/03/--CG04d2f498c300b4eb54.webp", "https://origin.picgo.net/2026/12/03/--CG05c9944a1aeef9c6a5.webp", "https://origin.picgo.net/2026/12/03/--CG0601f234d193e5f824.webp", "https://origin.picgo.net/2026/12/03/--CG078be79e8aaea516ca.webp", "https://origin.picgo.net/2026/12/03/--CG0826d39872d8546e70.webp", "https://origin.picgo.net/2026/12/03/--CG092a95f1996df75c01.webp", "https://origin.picgo.net/2026/12/03/--CG10e79382d788a86a8f.webp", "https://origin.picgo.net/2026/12/03/--CG118ed488b5b2f7c50a.webp", "https://origin.picgo.net/2026/12/03/--CG12e31a8f18fcbd9fdb.webp", "https://origin.picgo.net/2026/12/03/--CG13559c93b29afe3ab1.webp", "https://origin.picgo.net/2026/12/03/--CG149578fb69c587f5f0.webp", "https://origin.picgo.net/2026/12/03/--CG15cc643ef7e824f763.webp"],
+    "野山枫": ["https://origin.picgo.net/2026/12/03/--CG0139bddcc192a6bfbd.webp", "https://origin.picgo.net/2026/12/03/--CG0272e005701a067bfd.webp", "https://origin.picgo.net/2026/12/03/--CG0397b62e90fce1eff3.webp", "https://origin.picgo.net/2026/12/03/--CG0441a7be07bc28d073.webp", "https://origin.picgo.net/2026/12/03/--CG05f2c56b82608a73d4.webp", "https://origin.picgo.net/2026/12/03/--CG063eff9e68e5125fa3.webp", "https://origin.picgo.net/2026/12/03/--CG0703a877ae2ace6939.webp", "https://origin.picgo.net/2026/12/03/--CG0872dc19cd2c5dbc5f.webp", "https://origin.picgo.net/2026/12/03/--CG0976eeb056f4553516.webp", "https://origin.picgo.net/2026/12/03/--CG10e1b0d695690cce70.webp", "https://origin.picgo.net/2026/12/03/--CG11593eeb266db40209.webp", "https://origin.picgo.net/2026/12/03/--CG12be9e7b9c65ed52a4.webp", "https://origin.picgo.net/2026/12/03/--CG1310627a98460247aa.webp", "https://origin.picgo.net/2026/12/03/--CG141a7da17af8b050a7.webp"],
+    "野山樱": ["https://origin.picgo.net/2026/12/03/--CG01ead6106d087846b3.webp", "https://origin.picgo.net/2026/12/03/--CG02f6cf980107b5a0a9.webp", "https://origin.picgo.net/2026/12/03/--CG03da4b05681063b914.webp", "https://origin.picgo.net/2026/12/03/--CG0448367267bb02b729.webp", "https://origin.picgo.net/2026/12/03/--CG05826d54752a19e61c.webp", "https://origin.picgo.net/2026/12/03/--CG06de6d7a4ffeff290d.webp", "https://origin.picgo.net/2026/12/03/--CG075bb726de1d3ceb12.webp", "https://origin.picgo.net/2026/12/03/--CG08f7ee0e601437ec3b.webp", "https://origin.picgo.net/2026/12/03/--CG09e96dadd147bdc1bf.webp"],
+
+    /* 近月少女的礼仪2 */
+    "艾斯特·格拉赫·雅勒斯": ["https://origin.picgo.net/2026/12/03/2--CG01ab88b4dfab0ca55c.webp", "https://origin.picgo.net/2026/12/03/2--CG02b8ee715542b1a164.webp", "https://origin.picgo.net/2026/12/03/2--CG0363f437a719ea8477.webp", "https://origin.picgo.net/2026/12/03/2--CG049fe0e85b5144fc4f.webp", "https://origin.picgo.net/2026/12/03/2--CG052563065475e93469.webp", "https://origin.picgo.net/2026/12/03/2--CG067950cbd9700d17d2.webp", "https://origin.picgo.net/2026/12/03/2--CG07e9274d8f0333f0e1.webp", "https://origin.picgo.net/2026/12/03/2--CG088363f2b973612985.webp"],
+    "八日堂朔莉": ["https://origin.picgo.net/2026/12/03/2--CG0135fc7187178ce13e.webp", "https://origin.picgo.net/2026/12/03/2--CG022ce47b4423b188d0.webp", "https://origin.picgo.net/2026/12/03/2--CG03f761635a66a6e949.webp", "https://origin.picgo.net/2026/12/03/2--CG04e37a5edc931a8ce3.webp", "https://origin.picgo.net/2026/12/03/2--CG051680d9fad00d3733.webp", "https://origin.picgo.net/2026/12/03/2--CG061be0f676d56e4f5a.webp", "https://origin.picgo.net/2026/12/03/2--CG07d45a1e839aeef38c.webp", "https://origin.picgo.net/2026/12/03/2--CG084cf1025c098c9e07.webp", "https://origin.picgo.net/2026/12/03/2--CG09e675ab15a6f4fc90.webp", "https://origin.picgo.net/2026/12/03/2--CG10ad0efc9a0902d84f.webp"],
+    "大藏瑠美音": ["https://origin.picgo.net/2026/12/03/2--CG017fe694a19e91c46d.webp", "https://origin.picgo.net/2026/12/03/2--CG02f1b40bdffd33fd13.webp", "https://origin.picgo.net/2026/12/03/2--CG03ea4a870ef6279b8d.webp", "https://origin.picgo.net/2026/12/03/2--CG04715e2e22afa673f5.webp", "https://origin.picgo.net/2026/12/03/2--CG051decd9549311f179.webp", "https://origin.picgo.net/2026/12/03/2--CG0628643b479f1c547d.webp", "https://origin.picgo.net/2026/12/03/2--CG07e18b7c2064e88415.webp", "https://origin.picgo.net/2026/12/03/2--CG0882be3acd736c62a9.webp", "https://origin.picgo.net/2026/12/03/2--CG0911a42b47402b340b.webp", "https://origin.picgo.net/2026/12/03/2--CG10332c5e79a4bc2839.webp"],
+    "贾斯汀·艾米莉·拉格朗杰": ["https://origin.picgo.net/2026/12/03/2--CG014f748c75f89787cf.webp"],
+    "梅宫伊濑也": ["https://origin.picgo.net/2026/12/03/2--CG013f45ef97a0036dc9.webp"],
+    "银条春心": ["https://origin.picgo.net/2026/12/03/2--CG011137632abfe309cd.webp", "https://origin.picgo.net/2026/12/03/2--CG02c4d708e9256cc323.webp", "https://origin.picgo.net/2026/12/03/2--CG03f00f86d3d3827587.webp", "https://origin.picgo.net/2026/12/03/2--CG04e9ce362f3c8b7b22.webp", "https://origin.picgo.net/2026/12/03/2--CG05f2257d4401f891ab.webp", "https://origin.picgo.net/2026/12/03/2--CG068cf5878668a44cff.webp", "https://origin.picgo.net/2026/12/03/2--CG077df2d224ad9b9eb6.webp", "https://origin.picgo.net/2026/12/03/2--CG08d69c87b17a04a523.webp", "https://origin.picgo.net/2026/12/03/2--CG09aa963c73ccef2233.webp"],
+    "樱小路才华": ["https://origin.picgo.net/2026/12/03/2--CG01a47780023f5b6aa5.webp", "https://origin.picgo.net/2026/12/03/2--CG02cbd6da50b7368b25.webp", "https://origin.picgo.net/2026/12/03/2--CG038fe7c8f282b036cf.webp"],
+
+    /* 朋友恋人 */
+    "皆原阳茉莉": ["https://origin.picgo.net/2026/12/03/--CG01ee5a6b507385e871.webp", "https://origin.picgo.net/2026/12/03/--CG02c65ecb469e34d837.webp", "https://origin.picgo.net/2026/12/03/--CG03aca701d96b301234.webp", "https://origin.picgo.net/2026/12/03/--CG04cfdb2fa5134ee34d.webp", "https://origin.picgo.net/2026/12/03/--CG052353866bde5730fb.webp", "https://origin.picgo.net/2026/12/03/--CG06d7b99d945302d280.webp", "https://origin.picgo.net/2026/12/03/--CG078a179bd72ed60bfa.webp", "https://origin.picgo.net/2026/12/03/--CG08d49d5b7f43bebe9c.webp"],
+    "望月理奈": ["https://origin.picgo.net/2026/12/03/--CG01d47b432d6b946012.webp", "https://origin.picgo.net/2026/12/03/--CG0219677fe387dc3309.webp", "https://origin.picgo.net/2026/12/03/--CG03556f90390bad9313.webp", "https://origin.picgo.net/2026/12/03/--CG042d61cc889dc22f2a.webp", "https://origin.picgo.net/2026/12/03/--CG05d9a53eb7699ed946.webp", "https://origin.picgo.net/2026/12/03/--CG06c6c2883f7e228457.webp", "https://origin.picgo.net/2026/12/03/--CG07a5fdaf46bdea4cb4.webp", "https://origin.picgo.net/2026/12/03/--CG08271f6c906fdbf719.webp", "https://origin.picgo.net/2026/12/03/--CG099ea7a03c0e69453a.webp"],
+    "泽渡岬": ["https://origin.picgo.net/2026/12/03/--CG0176b415a66aea8e25.webp", "https://origin.picgo.net/2026/12/03/--CG028a25ec2534d8848d.webp", "https://origin.picgo.net/2026/12/03/--CG036db29201866c526d.webp", "https://origin.picgo.net/2026/12/03/--CG04f4a1382f2b870a19.webp", "https://origin.picgo.net/2026/12/03/--CG0552d758045653c840.webp", "https://origin.picgo.net/2026/12/03/--CG061954a1f710267331.webp", "https://origin.picgo.net/2026/12/03/--CG0751bcb2cc1a1dcb22.webp", "https://origin.picgo.net/2026/12/03/--CG086892109b2b5616e4.webp", "https://origin.picgo.net/2026/12/03/--CG092d4686aeb0cda293.webp", "https://origin.picgo.net/2026/12/03/--CG1044e88b0ec3ca2a98.webp"],
+    "柊柚夕": ["https://origin.picgo.net/2026/12/03/--CG0183d3c534957074d8.webp", "https://origin.picgo.net/2026/12/03/--CG022acd84b160e14869.webp", "https://origin.picgo.net/2026/12/03/--CG034ec5ad831e1f4b6e.webp", "https://origin.picgo.net/2026/12/03/--CG04f62a229a1003df5d.webp", "https://origin.picgo.net/2026/12/03/--CG0553511c8cd75994cc.webp", "https://origin.picgo.net/2026/12/03/--CG06c61e25832cf8c0cd.webp", "https://origin.picgo.net/2026/12/03/--CG0784a1e42008fc3870.webp", "https://origin.picgo.net/2026/12/03/--CG085fb4488634f3bb24.webp", "https://origin.picgo.net/2026/12/03/--CG092168f19f77372a48.webp"],
+
+    /* 青鸟 */
+    "赤锖理沙": ["https://origin.picgo.net/2026/12/03/--CG0104ee78dee71b97e7.webp", "https://origin.picgo.net/2026/12/03/--CG020722f7b42fb9db77.webp", "https://origin.picgo.net/2026/12/03/--CG032f50b681d405326b.webp", "https://origin.picgo.net/2026/12/03/--CG04e02fd82c1e93c3fb.webp", "https://origin.picgo.net/2026/12/03/--CG052c06b6200f91a219.webp", "https://origin.picgo.net/2026/12/03/--CG062fbef0ff4a6fac0b.webp", "https://origin.picgo.net/2026/12/03/--CG073ecbf3c807ac3eb9.webp", "https://origin.picgo.net/2026/12/03/--CG08c8e58f5c7e64ab47.webp", "https://origin.picgo.net/2026/12/03/--CG09264fe1403051e953.webp"],
+    "赤锖美果子": ["https://origin.picgo.net/2026/12/03/--CG011a2eec9620a93a79.webp", "https://origin.picgo.net/2026/12/03/--CG027af4ad4399f300d0.webp", "https://origin.picgo.net/2026/12/03/--CG0335c986b3b396d234.webp", "https://origin.picgo.net/2026/12/03/--CG045ff23cd7fff03747.webp", "https://origin.picgo.net/2026/12/03/--CG059ea629c57fe2e865.webp"],
+    "海野明理": ["https://origin.picgo.net/2026/12/03/--CG0198af2e02672c6ca1.webp", "https://origin.picgo.net/2026/12/03/--CG02494841ca2af47e9c.webp", "https://origin.picgo.net/2026/12/03/--CG0311e65c47f1f26ba6.webp", "https://origin.picgo.net/2026/12/03/--CG047a691126f9a608b9.webp", "https://origin.picgo.net/2026/12/03/--CG05f5c4cdcb2d92b932.webp", "https://origin.picgo.net/2026/12/03/--CG063cca9784e22b1ac8.webp", "https://origin.picgo.net/2026/12/03/--CG07df2cc0186b011916.webp", "https://origin.picgo.net/2026/12/03/--CG081e2616ade47a26fc.webp", "https://origin.picgo.net/2026/12/03/--CG099eb35abe6eca6871.webp", "https://origin.picgo.net/2026/12/03/--CG10a4ccf033562be601.webp", "https://origin.picgo.net/2026/12/03/--CG1153a8759d7d7abd2b.webp", "https://origin.picgo.net/2026/12/03/--CG122a90d53bd8e19259.webp", "https://origin.picgo.net/2026/12/03/--CG13de12c9d873f8a394.webp", "https://origin.picgo.net/2026/12/03/--CG148416faf509bb25a3.webp", "https://origin.picgo.net/2026/12/03/--CG15d2a4615c479e371c.webp"],
+    "黑崎小夜": ["https://origin.picgo.net/2026/12/03/--CG011500d011161f709b.webp", "https://origin.picgo.net/2026/12/03/--CG027d2994a0de923665.webp", "https://origin.picgo.net/2026/12/03/--CG0392b58edcd65786ad.webp", "https://origin.picgo.net/2026/12/03/--CG04953ebb18f9727de9.webp", "https://origin.picgo.net/2026/12/03/--CG05c121dc40c23bc136.webp", "https://origin.picgo.net/2026/12/03/--CG066185afbab6c4d68d.webp"],
+    "玛丽·哈卡": ["https://origin.picgo.net/2026/12/03/--CG01d91316a35c3005ef.webp", "https://origin.picgo.net/2026/12/03/--CG022414bf7109a359f9.webp", "https://origin.picgo.net/2026/12/03/--CG03744bed6004fb34aa.webp", "https://origin.picgo.net/2026/12/03/--CG0441cf3f443d48be73.webp", "https://origin.picgo.net/2026/12/03/--CG050871dbca3c5c6b58.webp", "https://origin.picgo.net/2026/12/03/--CG06234f62e9f5b6d62a.webp", "https://origin.picgo.net/2026/12/03/--CG0788f9c913da909ba5.webp", "https://origin.picgo.net/2026/12/03/--CG0873e0cdeea5952921.webp", "https://origin.picgo.net/2026/12/03/--CG090855e9c2f9067cef.webp", "https://origin.picgo.net/2026/12/03/--CG108d323fc46631c494.webp", "https://origin.picgo.net/2026/12/03/--CG11db4984bdadd6a31f.webp", "https://origin.picgo.net/2026/12/03/--CG1254974b080b2490e6.webp", "https://origin.picgo.net/2026/12/03/--CG13d83346d9853fa64a.webp", "https://origin.picgo.net/2026/12/03/--CG146bc0c6889205ee7b.webp", "https://origin.picgo.net/2026/12/03/--CG156926161bd079a3ef.webp"],
+
+    /* 任性High Spec */
+    "宫濑未寻": ["https://origin.picgo.net/2026/12/03/High-Spec--CG0134ca830b43527a80.webp", "https://origin.picgo.net/2026/12/03/High-Spec--CG024a4f45e66d7385f1.webp", "https://origin.picgo.net/2026/12/03/High-Spec--CG03c42df46d658e1dbc.webp", "https://origin.picgo.net/2026/12/03/High-Spec--CG045e29132f72719ca8.webp", "https://origin.picgo.net/2026/12/03/High-Spec--CG05e62d485a0d47676f.webp", "https://origin.picgo.net/2026/12/03/High-Spec--CG06f8657d58f39211a7.webp", "https://origin.picgo.net/2026/12/03/High-Spec--CG078896f961c4228c26.webp"],
+    "鹿苑寺薰子": ["https://origin.picgo.net/2026/12/03/High-Spec--CG01c0995db3d35ecf42.webp", "https://origin.picgo.net/2026/12/03/High-Spec--CG027ae5fce6c9147224.webp", "https://origin.picgo.net/2026/12/03/High-Spec--CG03217bd9fe1905139f.webp", "https://origin.picgo.net/2026/12/03/High-Spec--CG046627663c61b93955.webp", "https://origin.picgo.net/2026/12/03/High-Spec--CG057cbad8ed55c2636b.webp", "https://origin.picgo.net/2026/12/03/High-Spec--CG0631a8a597e132ea2c.webp", "https://origin.picgo.net/2026/12/03/High-Spec--CG079c7810b7bab0e674.webp", "https://origin.picgo.net/2026/12/03/High-Spec--CG083648ae161db47498.webp", "https://origin.picgo.net/2026/12/03/High-Spec--CG09a4bde362342e63f7.webp"],
+    "鸣海兔亚": ["https://origin.picgo.net/2026/12/03/High-Spec--CG015323a9c56326dd77.webp", "https://origin.picgo.net/2026/12/03/High-Spec--CG02fc4f64ab439ea7b2.webp", "https://origin.picgo.net/2026/12/03/High-Spec--CG03e7b4bbd981d1798f.webp", "https://origin.picgo.net/2026/12/03/High-Spec--CG040fb7f76f2ca717b4.webp", "https://origin.picgo.net/2026/12/03/High-Spec--CG05606352367a85c964.webp", "https://origin.picgo.net/2026/12/03/High-Spec--CG0654c6f67eba84f101.webp", "https://origin.picgo.net/2026/12/03/High-Spec--CG07388be648c38e3a7a.webp", "https://origin.picgo.net/2026/12/03/High-Spec--CG08fe9af0681a92efbd.webp", "https://origin.picgo.net/2026/12/03/High-Spec--CG09fccaa0ff4620333c.webp", "https://origin.picgo.net/2026/12/03/High-Spec--CG103f3434576ff6e8bd.webp", "https://origin.picgo.net/2026/12/03/High-Spec--CG115dbc6cc703150234.webp", "https://origin.picgo.net/2026/12/03/High-Spec--CG12283b421d0195beb7.webp", "https://origin.picgo.net/2026/12/03/High-Spec--CG13a7b85e6b498b0255.webp"],
+    "樱木·R·亚瑟": ["https://origin.picgo.net/2026/12/03/High-Spec-R-CG01d6c95ddd280f43dd.webp", "https://origin.picgo.net/2026/12/03/High-Spec-R-CG02f4d5ef0005a8ac6f.webp", "https://origin.picgo.net/2026/12/03/High-Spec-R-CG036458ed9f84d65b00.webp", "https://origin.picgo.net/2026/12/03/High-Spec-R-CG04ca3e810817ef7a1e.webp", "https://origin.picgo.net/2026/12/03/High-Spec-R-CG05ddaf1ae8e218b4cc.webp", "https://origin.picgo.net/2026/12/03/High-Spec-R-CG06fa182aeab32c2deb.webp", "https://origin.picgo.net/2026/12/03/High-Spec-R-CG0738fdda274902bfe0.webp", "https://origin.picgo.net/2026/12/03/High-Spec-R-CG0880bebc0127b5379e.webp", "https://origin.picgo.net/2026/12/03/High-Spec-R-CG09d4fb11f8a7be4444.webp"],
+
+    /* 时间停止不可避 */
+    "安部胡桃": ["https://origin.picgo.net/2026/12/03/--CG01e6d37e8a28390cce.webp", "https://origin.picgo.net/2026/12/03/--CG02ee32386d3ced6146.webp", "https://origin.picgo.net/2026/12/03/--CG03d8fabf155771a0bb.webp", "https://origin.picgo.net/2026/12/03/--CG04ec466fe4b6d33933.webp"],
+    "东云梓": ["https://origin.picgo.net/2026/12/03/--CG018e7fd86abd71ecbb.webp", "https://origin.picgo.net/2026/12/03/--CG02baebcdf6c872fe9a.webp", "https://origin.picgo.net/2026/12/03/--CG035b627a5e8a75203f.webp", "https://origin.picgo.net/2026/12/03/--CG049d5d794829cee548.webp", "https://origin.picgo.net/2026/12/03/--CG050d2c71b65ed98340.webp"],
+    "光井瑠璃": ["https://origin.picgo.net/2026/12/03/--CG018ce6180a873f15a9.webp", "https://origin.picgo.net/2026/12/03/--CG02f3a103c1fec29a71.webp", "https://origin.picgo.net/2026/12/03/--CG03420104eeff258362.webp", "https://origin.picgo.net/2026/12/03/--CG04ff8f869a5ed23912.webp", "https://origin.picgo.net/2026/12/03/--CG0580af1d1f37ea0253.webp", "https://origin.picgo.net/2026/12/03/--CG06f43101bbce767570.webp", "https://origin.picgo.net/2026/12/03/--CG0772916bee73829674.webp", "https://origin.picgo.net/2026/12/03/--CG08132591a907e7a06e.webp", "https://origin.picgo.net/2026/12/03/--CG0913dda6636d8bc761.webp", "https://origin.picgo.net/2026/12/03/--CG105b2d9bbacc0f4807.webp"],
+    "黑濑樱良": ["https://origin.picgo.net/2026/12/03/--CG011dcf3a8d5ade7483.webp", "https://origin.picgo.net/2026/12/03/--CG02dacc149f3cba90e7.webp", "https://origin.picgo.net/2026/12/03/--CG031acac8ec3dff33b9.webp", "https://origin.picgo.net/2026/12/03/--CG04873f6bd5b55c6edc.webp", "https://origin.picgo.net/2026/12/03/--CG0546ed6bd220119c9f.webp", "https://origin.picgo.net/2026/12/03/--CG06a27b6534f1122175.webp", "https://origin.picgo.net/2026/12/03/--CG07d468444af1dff71e.webp", "https://origin.picgo.net/2026/12/03/--CG08613dbd2fc6ab133a.webp", "https://origin.picgo.net/2026/12/03/--CG09777b90dd7310dcfe.webp", "https://origin.picgo.net/2026/12/03/--CG107c4b3f9ebf6e0ed9.webp", "https://origin.picgo.net/2026/12/03/--CG11f8da40ffa3970bb7.webp"],
+    "红林花音": ["https://origin.picgo.net/2026/12/03/--CG01f7ccb7c80f55723b.webp", "https://origin.picgo.net/2026/12/03/--CG0297cdc9af242f67ba.webp", "https://origin.picgo.net/2026/12/03/--CG03a7e3a824a28ebbc4.webp", "https://origin.picgo.net/2026/12/03/--CG0460c4fd6bc7fe650e.webp", "https://origin.picgo.net/2026/12/03/--CG059668f1bb2df3e0bc.webp", "https://origin.picgo.net/2026/12/03/--CG06802a7a91b0be53b9.webp", "https://origin.picgo.net/2026/12/03/--CG07072a3911cdb5765e.webp", "https://origin.picgo.net/2026/12/03/--CG08a8195457a2054034.webp", "https://origin.picgo.net/2026/12/03/--CG0901cf8e1c03d03ad7.webp", "https://origin.picgo.net/2026/12/03/--CG1087f7f8b268b0ac1e.webp"],
+    "山吹诺亚": ["https://origin.picgo.net/2026/12/03/--CG01ee09f724de3ac555.webp", "https://origin.picgo.net/2026/12/03/--CG0278c2a64b55493593.webp", "https://origin.picgo.net/2026/12/03/--CG038defe584d9897b25.webp", "https://origin.picgo.net/2026/12/03/--CG04c58da01fc0ff9634.webp", "https://origin.picgo.net/2026/12/03/--CG0510f98967e21540b6.webp", "https://origin.picgo.net/2026/12/03/--CG0648c7e89ed1811fe4.webp", "https://origin.picgo.net/2026/12/03/--CG07fee28534004c208e.webp"],
+    "柊白亚": ["https://origin.picgo.net/2026/12/03/--CG01876549e83e99593a.webp", "https://origin.picgo.net/2026/12/03/--CG02aeb3b2138122219f.webp", "https://origin.picgo.net/2026/12/03/--CG038ccaa8674b9c8112.webp", "https://origin.picgo.net/2026/12/03/--CG04eb25648b506fd394.webp", "https://origin.picgo.net/2026/12/03/--CG05a12b89223cd2bb42.webp", "https://origin.picgo.net/2026/12/03/--CG06157013150cfb41da.webp", "https://origin.picgo.net/2026/12/03/--CG072bfdacd2ecb665f7.webp", "https://origin.picgo.net/2026/12/03/--CG08d5718e4598943bfa.webp", "https://origin.picgo.net/2026/12/03/--CG090a0d4d7133a107b7.webp", "https://origin.picgo.net/2026/12/03/--CG1050fe69bdc243c129.webp"],
+
+    /* 天使嚣嚣 */
+    "奥莉叶·卢瓦克": ["https://origin.picgo.net/2026/12/03/--CG0145bed5f77dd7ba11.webp", "https://origin.picgo.net/2026/12/03/--CG022f2b5c59c89c6ab3.webp", "https://origin.picgo.net/2026/12/03/--CG03dabc688e9d1a75af.webp", "https://origin.picgo.net/2026/12/03/--CG04175113c53b9fc334.webp"],
+    "白雪乃爱": ["https://origin.picgo.net/2026/12/03/--CG01cdf72b3487fa4424.webp", "https://origin.picgo.net/2026/12/03/--CG02b3fc51e3b82e677f.webp", "https://origin.picgo.net/2026/12/03/--CG034eff2ea3a872e094.webp", "https://origin.picgo.net/2026/12/03/--CG045fe06f50a457c626.webp", "https://origin.picgo.net/2026/12/03/--CG058f65692ba648574d.webp", "https://origin.picgo.net/2026/12/03/--CG06a8d5acdfcde7cfd8.webp", "https://origin.picgo.net/2026/12/03/--CG0797ec402edfbb0089.webp", "https://origin.picgo.net/2026/12/03/--CG08e878fbeb6466be75.webp", "https://origin.picgo.net/2026/12/03/--CG0990947b01065dff06.webp", "https://origin.picgo.net/2026/12/03/--CG10fd0d4947019af817.webp", "https://origin.picgo.net/2026/12/03/--CG11b55f2a0b9487b35c.webp", "https://origin.picgo.net/2026/12/03/--CG12019f5dd9fa0f01d3.webp", "https://origin.picgo.net/2026/12/03/--CG13b67e70111ef05e93.webp", "https://origin.picgo.net/2026/12/03/--CG14ab1b5cc1b3d9d4e4.webp", "https://origin.picgo.net/2026/12/03/--CG153909f8295f4bc1c1.webp"],
+    "百里风实花": ["https://origin.picgo.net/2026/12/03/--CG01e8591443bd7b704e.webp", "https://origin.picgo.net/2026/12/03/--CG0247757f7b3e4c9e19.webp", "https://origin.picgo.net/2026/12/03/--CG030ca45938afe3b27e.webp", "https://origin.picgo.net/2026/12/03/--CG04ba43ee5657d9b245.webp", "https://origin.picgo.net/2026/12/03/--CG059e3b9453a4c15fd4.webp", "https://origin.picgo.net/2026/12/03/--CG06c5113dda80cc6028.webp", "https://origin.picgo.net/2026/12/03/--CG07605b4631ee3950e6.webp"],
+    "谷风天音": ["https://origin.picgo.net/2026/12/03/--CG01c3f8cb8ece5dd92b.webp", "https://origin.picgo.net/2026/12/03/--CG0224053bbfd4079fa4.webp", "https://origin.picgo.net/2026/12/03/--CG03aaca43e2ac89d004.webp", "https://origin.picgo.net/2026/12/03/--CG0425fd654ed4b558b1.webp", "https://origin.picgo.net/2026/12/03/--CG051ee931fb2dc087d2.webp", "https://origin.picgo.net/2026/12/03/--CG06646e7120e2947342.webp", "https://origin.picgo.net/2026/12/03/--CG0795e7f3e351ffed74.webp", "https://origin.picgo.net/2026/12/03/--CG08922aeeb3a1c6361c.webp", "https://origin.picgo.net/2026/12/03/--CG0915c08265dc2d7bcd.webp", "https://origin.picgo.net/2026/12/03/--CG108a2678d832fee873.webp", "https://origin.picgo.net/2026/12/03/--CG112de0e83b5e64757c.webp", "https://origin.picgo.net/2026/12/03/--CG12a174de3d1549f19a.webp", "https://origin.picgo.net/2026/12/03/--CG13ceef8ceb8df90aa2.webp", "https://origin.picgo.net/2026/12/03/--CG140472d39ab8ff4803.webp", "https://origin.picgo.net/2026/12/03/--CG1505ae6a537a54398e.webp", "https://origin.picgo.net/2026/12/03/--CG169419d64889c2b828.webp", "https://origin.picgo.net/2026/12/03/--CG1755ecee6b0a8121db.webp"],
+    "三国彩里": ["https://origin.picgo.net/2026/12/03/--CG01f8304710e122619a.webp", "https://origin.picgo.net/2026/12/03/--CG022328d4e014eb55c3.webp"],
+    "小云雀来海": ["https://origin.picgo.net/2026/12/03/--CG01eb8dd3669e6a5ee6.webp", "https://origin.picgo.net/2026/12/03/--CG02e7c3bd2d1bcbcb3a.webp", "https://origin.picgo.net/2026/12/03/--CG0385dbf270c9e0cd3a.webp", "https://origin.picgo.net/2026/12/03/--CG043557f0eaad63467c.webp", "https://origin.picgo.net/2026/12/03/--CG05fee7d66f7dcf8902.webp", "https://origin.picgo.net/2026/12/03/--CG06448225bed8264732.webp", "https://origin.picgo.net/2026/12/03/--CG073e961f50ec6c7c47.webp", "https://origin.picgo.net/2026/12/03/--CG0874e334265d9e0c7c.webp"],
+    "星河辉耶": ["https://origin.picgo.net/2026/12/03/--CG0145af679d72640c6b.webp", "https://origin.picgo.net/2026/12/03/--CG025e798a545a4cde77.webp", "https://origin.picgo.net/2026/12/03/--CG0377c346477a28c71d.webp", "https://origin.picgo.net/2026/12/03/--CG04a0d0c213b0c911a3.webp", "https://origin.picgo.net/2026/12/03/--CG053ce02c2eeace45ea.webp", "https://origin.picgo.net/2026/12/03/--CG06f888635f6850de9c.webp", "https://origin.picgo.net/2026/12/03/--CG0703672943f4060950.webp", "https://origin.picgo.net/2026/12/03/--CG08f0e5354877b6b0e8.webp", "https://origin.picgo.net/2026/12/03/--CG0971307c4ee9fdfa93.webp", "https://origin.picgo.net/2026/12/03/--CG10cdd3dd56358ca910.webp", "https://origin.picgo.net/2026/12/03/--CG115cce1b653e380bde.webp", "https://origin.picgo.net/2026/12/03/--CG12ab739f5339dd031c.webp", "https://origin.picgo.net/2026/12/03/--CG1308e092352e840b9b.webp"],
+
+    /* 甜蜜女友 */
+    "高社纱雪": ["https://origin.picgo.net/2026/12/03/2--CG01478d25db71a96222.webp", "https://origin.picgo.net/2026/12/03/2--CG02a814e39bd7004eea.webp", "https://origin.picgo.net/2026/12/03/2--CG03b4c34d4030eb36bc.webp", "https://origin.picgo.net/2026/12/03/2--CG049f8bccce08491065.webp", "https://origin.picgo.net/2026/12/03/2--CG055e683ce8a6996716.webp", "https://origin.picgo.net/2026/12/03/2--CG06534cf2b87abdc20f.webp", "https://origin.picgo.net/2026/12/03/2--CG07a7cbc140b2e5b88a.webp", "https://origin.picgo.net/2026/12/03/--CG01aac4d38ddb3bf288.webp", "https://origin.picgo.net/2026/12/03/--CG02a7ef6079ae5f69ce.webp"],
+    "上林圣": ["https://origin.picgo.net/2026/12/03/--CG03b509b7f79d7c526b.webp", "https://origin.picgo.net/2026/12/03/--CG0436d4d8842bcc8031.webp", "https://origin.picgo.net/2026/12/03/--CG057281b07d1e63cdde.webp", "https://origin.picgo.net/2026/12/03/--CG063caf999923eceec9.webp", "https://origin.picgo.net/2026/12/03/--CG07f2ee41fedb3e3fcb.webp", "https://origin.picgo.net/2026/12/03/--CG080a95239eba9183aa.webp", "https://origin.picgo.net/2026/12/03/--CG092cfb9c990e29d836.webp", "https://origin.picgo.net/2026/12/03/--CG019e25523a7dc32f4c.webp", "https://origin.picgo.net/2026/12/03/--CG02248c98d82e6a5bd9.webp", "https://origin.picgo.net/2026/12/03/--CG03b318e9bc48b9c32c.webp", "https://origin.picgo.net/2026/12/03/--CG04cc38a168c10c18c1.webp"],
+    "星川小春": ["https://origin.picgo.net/2026/12/03/--CG05e1a9994c1e049f47.webp", "https://origin.picgo.net/2026/12/03/--CG067dc09a183e20f5a1.webp", "https://origin.picgo.net/2026/12/03/--CG07cc90c7892e0f4eed.webp", "https://origin.picgo.net/2026/12/03/--CG08f5abe6d1edda0d47.webp", "https://origin.picgo.net/2026/12/03/--CG093d00ab6e5e0b25cd.webp", "https://origin.picgo.net/2026/12/03/--CG10a8249f534c4a9240.webp", "https://origin.picgo.net/2026/12/03/--CG11f6117f4685c2d149.webp", "https://origin.picgo.net/2026/12/03/--CG01c2841f311ddb7da0.webp", "https://origin.picgo.net/2026/12/03/--CG02cfd7c2d2c82193d6.webp", "https://origin.picgo.net/2026/12/03/--CG033e90d9d6ff0030cc.webp", "https://origin.picgo.net/2026/12/03/--CG043abc661a113d165b.webp", "https://origin.picgo.net/2026/12/03/--CG053567c1431d18c5df.webp"],
+
+    /* 甜蜜女友2+ */
+    "地狱谷咲来": ["https://origin.picgo.net/2026/12/03/--CG06aa871b9ef1ac899c.webp", "https://origin.picgo.net/2026/12/03/--CG073732afb3631e98e9.webp", "https://origin.picgo.net/2026/12/03/--CG0890f5894033bd08ee.webp", "https://origin.picgo.net/2026/12/03/--CG091e76ef6123033456.webp", "https://origin.picgo.net/2026/12/03/--CG106d9cb732d0ab120f.webp", "https://origin.picgo.net/2026/12/03/--CG11a4ae5e7767fca9ab.webp", "https://origin.picgo.net/2026/12/03/--CG126f370abd98dd7edf.webp"],
+
+    /* 甜糖热恋 */
+    "古仓芽瑠": ["https://origin.picgo.net/2026/12/03/--CG015af687b9da78e449.webp", "https://origin.picgo.net/2026/12/03/--CG0231664a40590ad0fc.webp", "https://origin.picgo.net/2026/12/03/--CG035ccbdd22d707a03a.webp", "https://origin.picgo.net/2026/12/03/--CG043b5d7a41a6d34369.webp", "https://origin.picgo.net/2026/12/03/--CG05a4ccb9fdb0ee145b.webp", "https://origin.picgo.net/2026/12/03/--CG06d9d636088677f293.webp", "https://origin.picgo.net/2026/12/03/--CG07df2bdd043537bdca.webp"],
+    "巧可拉·白雪": ["https://origin.picgo.net/2026/12/03/--CG0135554a7edfe848b4.webp", "https://origin.picgo.net/2026/12/03/--CG028de382fecc7d1fab.webp", "https://origin.picgo.net/2026/12/03/--CG03f800f8d26839cba0.webp", "https://origin.picgo.net/2026/12/03/--CG04c8764b24d855d1e6.webp", "https://origin.picgo.net/2026/12/03/--CG05e8770159d6e7b9e3.webp", "https://origin.picgo.net/2026/12/03/--CG067246efcff7242135.webp", "https://origin.picgo.net/2026/12/03/--CG07bc7061fa28769ae7.webp"],
+    "圣代桥冰织": ["https://origin.picgo.net/2026/12/03/--CG01c411efcd662ba50b.webp", "https://origin.picgo.net/2026/12/03/--CG028ec48d9a40f9aece.webp", "https://origin.picgo.net/2026/12/03/--CG0379ee33c51e6af52f.webp", "https://origin.picgo.net/2026/12/03/--CG041cce76e9f0f52a44.webp", "https://origin.picgo.net/2026/12/03/--CG059ad00e44f23d7a75.webp", "https://origin.picgo.net/2026/12/03/--CG064d1cea86a2765211.webp", "https://origin.picgo.net/2026/12/03/--CG07fd474ddd6fef1300.webp", "https://origin.picgo.net/2026/12/03/--CG08619a74fc98e4e536.webp", "https://origin.picgo.net/2026/12/03/--CG094e56bfc4d9d7dfc2.webp", "https://origin.picgo.net/2026/12/03/--CG108c4b9afb9d26bff1.webp"],
+
+    /* 星光咖啡馆与死神之蝶 */
+    "火打谷爱衣": ["https://origin.picgo.net/2026/12/03/--CG018872dcf6a7c9f8f9.webp", "https://origin.picgo.net/2026/12/03/--CG02a7d57e88a030e0e1.webp", "https://origin.picgo.net/2026/12/03/--CG03be5c34968dfb4366.webp", "https://origin.picgo.net/2026/12/03/--CG0490b8c62af4971d2b.webp", "https://origin.picgo.net/2026/12/03/--CG0567cb1b421d727565.webp", "https://origin.picgo.net/2026/12/03/--CG068ebf7ca747dc161c.webp", "https://origin.picgo.net/2026/12/03/--CG07f6c9000a8f17dcb7.webp", "https://origin.picgo.net/2026/12/03/--CG085cdadeb260955cb2.webp", "https://origin.picgo.net/2026/12/03/--CG09c58819fdd6fca83d.webp"],
+    "明月栞那": ["https://origin.picgo.net/2026/12/03/--CG018063eb86fb929dd1.webp", "https://origin.picgo.net/2026/12/03/--CG0298a36ad535c01c2a.webp", "https://origin.picgo.net/2026/12/03/--CG03ed4fd51a1d0eab1f.webp", "https://origin.picgo.net/2026/12/03/--CG04217a90361e7c2aa8.webp", "https://origin.picgo.net/2026/12/03/--CG05c30b7c4eaf30c37f.webp", "https://origin.picgo.net/2026/12/03/--CG063a5d24c3661a8e23.webp", "https://origin.picgo.net/2026/12/03/--CG072cd174f8fd5e5bcb.webp", "https://origin.picgo.net/2026/12/03/--CG08a1b87c0c80ded8c2.webp", "https://origin.picgo.net/2026/12/03/--CG090d6059af08f339fd.webp", "https://origin.picgo.net/2026/12/03/--CG1016351fb557503fd2.webp", "https://origin.picgo.net/2026/12/03/--CG1167b9548f55a899e3.webp", "https://origin.picgo.net/2026/12/03/--CG126e8dc46d9ca0ddef.webp", "https://origin.picgo.net/2026/12/03/--CG13b2ac4cd0ff6618c4.webp", "https://origin.picgo.net/2026/12/03/--CG1460f9d298fe28e013.webp", "https://origin.picgo.net/2026/12/03/--CG15f0e5affe1c72e9af.webp", "https://origin.picgo.net/2026/12/03/--CG1665c12d7d336082fc.webp", "https://origin.picgo.net/2026/12/03/--CG172c10f44880ffb584.webp", "https://origin.picgo.net/2026/12/03/--CG18b8b981c12cc1f7b9.webp"],
+    "墨染希": ["https://origin.picgo.net/2026/12/03/--CG013c1ef665a7a60c0c.webp", "https://origin.picgo.net/2026/12/03/--CG029630dba356a8712a.webp", "https://origin.picgo.net/2026/12/03/--CG03fea3876c489d27f5.webp", "https://origin.picgo.net/2026/12/03/--CG04c6259efcaa4cecfa.webp", "https://origin.picgo.net/2026/12/03/--CG057db21bab34444c7c.webp", "https://origin.picgo.net/2026/12/03/--CG0612a4d0cade5dd2ab.webp", "https://origin.picgo.net/2026/12/03/--CG073e8420b8d8f964f0.webp", "https://origin.picgo.net/2026/12/03/--CG081ccebd31920e2305.webp", "https://origin.picgo.net/2026/12/03/--CG0984e4e39de962eb4b.webp", "https://origin.picgo.net/2026/12/03/--CG10ed3a200479513d52.webp", "https://origin.picgo.net/2026/12/03/--CG11d8d018b1b8502ceb.webp", "https://origin.picgo.net/2026/12/03/--CG1277f812892831f66b.webp", "https://origin.picgo.net/2026/12/03/--CG13642d4cd464996ecb.webp"],
+    "四季夏目": ["https://origin.picgo.net/2026/12/03/--CG01eb1c1a2ff9c528b4.webp", "https://origin.picgo.net/2026/12/03/--CG027ee24059db06bbcb.webp", "https://origin.picgo.net/2026/12/03/--CG034dcb1d66bbb5d6a9.webp", "https://origin.picgo.net/2026/12/03/--CG04d719e7bf0b1e9359.webp", "https://origin.picgo.net/2026/12/03/--CG0580d5ae0e8ec7dbd5.webp", "https://origin.picgo.net/2026/12/03/--CG06e089e3dbea89374f.webp", "https://origin.picgo.net/2026/12/03/--CG07ba027624c69949b6.webp", "https://origin.picgo.net/2026/12/03/--CG0825b9b5dfc393bc23.webp", "https://origin.picgo.net/2026/12/03/--CG09ca6acb9582a8d232.webp", "https://origin.picgo.net/2026/12/03/--CG1044d73ebd4a5d4dc7.webp", "https://origin.picgo.net/2026/12/03/--CG11c6424f38d668f26b.webp", "https://origin.picgo.net/2026/12/03/--CG128083a2acdcfe5395.webp", "https://origin.picgo.net/2026/12/03/--CG13ea68c7bc0800e4ad.webp", "https://origin.picgo.net/2026/12/03/--CG14c35a693f8c172af5.webp", "https://origin.picgo.net/2026/12/03/--CG155c0e54c183d521d3.webp"],
+    "汐山凉音": ["https://origin.picgo.net/2026/12/03/--CG01dc864afe56e13290.webp", "https://origin.picgo.net/2026/12/03/--CG02aa6a9542a6f4b3c7.webp", "https://origin.picgo.net/2026/12/03/--CG034ebf9c7582177623.webp", "https://origin.picgo.net/2026/12/03/--CG048372dac9a3f3bbb5.webp", "https://origin.picgo.net/2026/12/03/--CG0543c9f848e03b8fbd.webp", "https://origin.picgo.net/2026/12/03/--CG06c9c4d3c0a9a7331e.webp", "https://origin.picgo.net/2026/12/03/--CG074a4f783cddf3f314.webp"],
+
+    /* 雄心任务 */
+    "本乡虹梦": ["https://origin.picgo.net/2026/12/03/--CG01ba505621f16dbf91.webp", "https://origin.picgo.net/2026/12/03/--CG026e5b18f1fa0d7d60.webp", "https://origin.picgo.net/2026/12/03/--CG035ae7edd9053061a9.webp", "https://origin.picgo.net/2026/12/03/--CG04742f95319645d608.webp", "https://origin.picgo.net/2026/12/03/--CG05e1a8fc3e4975dbf6.webp", "https://origin.picgo.net/2026/12/03/--CG06b764e854cd911d11.webp", "https://origin.picgo.net/2026/12/03/--CG0754bc368599016bcb.webp", "https://origin.picgo.net/2026/12/03/--CG080a2b5843698095fc.webp"],
+    "石川弥荣": ["https://origin.picgo.net/2026/12/03/--CG014ed9efcdf6f3928d.webp", "https://origin.picgo.net/2026/12/03/--CG02340ea41592c022ca.webp", "https://origin.picgo.net/2026/12/03/--CG038d7b48fc282e829c.webp", "https://origin.picgo.net/2026/12/03/--CG044f65db288fa82e06.webp", "https://origin.picgo.net/2026/12/03/--CG059580d3789ab2f203.webp", "https://origin.picgo.net/2026/12/03/--CG069771bcdf15c78a73.webp", "https://origin.picgo.net/2026/12/03/--CG07ddd8898a0ace0b36.webp", "https://origin.picgo.net/2026/12/03/--CG08261b2a6f9d12c88a.webp", "https://origin.picgo.net/2026/12/03/--CG09495c3a4ac326356d.webp", "https://origin.picgo.net/2026/12/03/--CG102335ac376321650c.webp", "https://origin.picgo.net/2026/12/03/--CG11703de0f280b6497a.webp"],
+    "小林燕": ["https://origin.picgo.net/2026/12/03/--CG01115bb74f510396d3.webp"],
+    "有濑辉夜": ["https://origin.picgo.net/2026/12/03/--CG019e61d72890787d14.webp", "https://origin.picgo.net/2026/12/03/--CG02122325e595dd5915.webp", "https://origin.picgo.net/2026/12/03/--CG03a8ca25ecf78f29d2.webp", "https://origin.picgo.net/2026/12/03/--CG047b61a6110a7d9025.webp", "https://origin.picgo.net/2026/12/03/--CG05c32bf39d3b29525b.webp", "https://origin.picgo.net/2026/12/03/--CG0635ae8efe3449c2c5.webp", "https://origin.picgo.net/2026/12/03/--CG076aecb782113ea1b0.webp", "https://origin.picgo.net/2026/12/03/--CG08e3d52cd6ddbae808.webp", "https://origin.picgo.net/2026/12/03/--CG099a69eacd6d3c4d86.webp", "https://origin.picgo.net/2026/12/03/--CG10f862bdcd44483047.webp", "https://origin.picgo.net/2026/12/03/--CG1110ff5cd2698f1944.webp", "https://origin.picgo.net/2026/12/03/--CG123503627f6649ff21.webp", "https://origin.picgo.net/2026/12/03/--CG135dc53bd5378391d0.webp"],
+    "有濑雅典娜": ["https://origin.picgo.net/2026/12/03/--CG016a10548e8a751cfb.webp", "https://origin.picgo.net/2026/12/03/--CG02cc9fd52829f4c947.webp", "https://origin.picgo.net/2026/12/03/--CG03471fb6b85a27df1e.webp", "https://origin.picgo.net/2026/12/03/--CG04ea0123170991f7cb.webp", "https://origin.picgo.net/2026/12/03/--CG05ee4560f646bccb14.webp", "https://origin.picgo.net/2026/12/03/--CG064fba559176715540.webp", "https://origin.picgo.net/2026/12/03/--CG07c6ac1e2272fefaa8.webp", "https://origin.picgo.net/2026/12/03/--CG08992fa3a777b957b4.webp", "https://origin.picgo.net/2026/12/03/--CG099585c309b40a377a.webp", "https://origin.picgo.net/2026/12/03/--CG10f6ac846e77a64892.webp", "https://origin.picgo.net/2026/12/03/--CG11d74cc939e41988a0.webp", "https://origin.picgo.net/2026/12/03/--CG12b32711f7d859a643.webp"],
+
+    /* 玉响未来 */
+    "猫天宫花子": ["https://origin.picgo.net/2026/12/03/--CG013df5ecf1355f6b27.webp", "https://origin.picgo.net/2026/12/03/--CG0269414fc37c4dfeda.webp", "https://origin.picgo.net/2026/12/03/--CG030a46233f9f263e00.webp", "https://origin.picgo.net/2026/12/03/--CG046c12578acf7a46e3.webp", "https://origin.picgo.net/2026/12/03/--CG0541dbf48c7c61400c.webp", "https://origin.picgo.net/2026/12/03/--CG06a26a2c0220517e55.webp", "https://origin.picgo.net/2026/12/03/--CG07af105c8df2696163.webp", "https://origin.picgo.net/2026/12/03/--CG08c6c2dcb7c1af8f05.webp", "https://origin.picgo.net/2026/12/03/--CG098215ab9d18101f30.webp", "https://origin.picgo.net/2026/12/03/--CG1063cf7e6815ea8301.webp", "https://origin.picgo.net/2026/12/03/--CG1186b71856c5feb217.webp", "https://origin.picgo.net/2026/12/03/--CG12d8c6d9c9fc681bb8.webp", "https://origin.picgo.net/2026/12/03/--CG133974ac92292fd876.webp"],
+    "神挂由岐奈": ["https://origin.picgo.net/2026/12/03/--CG012b1bc0ab9640fd00.webp", "https://origin.picgo.net/2026/12/03/--CG0222f149a1e9d5d784.webp", "https://origin.picgo.net/2026/12/03/--CG03bebe76dfcf6879c6.webp", "https://origin.picgo.net/2026/12/03/--CG04a61ef6a6009cb049.webp", "https://origin.picgo.net/2026/12/03/--CG05bb4d97c85c1882ba.webp", "https://origin.picgo.net/2026/12/03/--CG065000fb6b2a08a2ac.webp", "https://origin.picgo.net/2026/12/03/--CG07b6715b13bc433c26.webp", "https://origin.picgo.net/2026/12/03/--CG08d7519069a73ddccb.webp", "https://origin.picgo.net/2026/12/03/--CG09532440eda8f39151.webp", "https://origin.picgo.net/2026/12/03/--CG102240cf24da21b31e.webp", "https://origin.picgo.net/2026/12/03/--CG111de7d13fe74879f3.webp", "https://origin.picgo.net/2026/12/03/--CG12b7728391c6918eeb.webp"],
+    "水晶石美陀璃": ["https://origin.picgo.net/2026/12/03/--CG013d2e7fd6b901b29c.webp", "https://origin.picgo.net/2026/12/03/--CG020b5073e47537c8c4.webp", "https://origin.picgo.net/2026/12/03/--CG030cb8bbb925a8b247.webp", "https://origin.picgo.net/2026/12/03/--CG04d63516e88623fbea.webp", "https://origin.picgo.net/2026/12/03/--CG05704acc95869fdd84.webp", "https://origin.picgo.net/2026/12/03/--CG066ad54bd889020832.webp", "https://origin.picgo.net/2026/12/03/--CG076e822a56434d320c.webp", "https://origin.picgo.net/2026/12/03/--CG08aed42680267f526c.webp", "https://origin.picgo.net/2026/12/03/--CG0986b7cbb1f04530a8.webp", "https://origin.picgo.net/2026/12/03/--CG10c4fc1141d63a7c8e.webp", "https://origin.picgo.net/2026/12/03/--CG117f3fbb323c7e840b.webp", "https://origin.picgo.net/2026/12/03/--CG12845f70a30b67688b.webp"],
+    "小伯白": ["https://origin.picgo.net/2026/12/03/--CG01c3c62c4f5d1f1688.webp", "https://origin.picgo.net/2026/12/03/--CG0256a652ee06e4a55f.webp", "https://origin.picgo.net/2026/12/03/--CG03dd03408ecda10537.webp", "https://origin.picgo.net/2026/12/03/--CG044d48c99e62bc0415.webp", "https://origin.picgo.net/2026/12/03/--CG055bfba63110005eb7.webp", "https://origin.picgo.net/2026/12/03/--CG069ff5e76da71af42c.webp", "https://origin.picgo.net/2026/12/03/--CG0788e9b865ccde7088.webp", "https://origin.picgo.net/2026/12/03/--CG08dc9ee9d4a1b63da4.webp", "https://origin.picgo.net/2026/12/03/--CG09ebbe6d75248be133.webp", "https://origin.picgo.net/2026/12/03/--CG102f54ed5b4410fea6.webp", "https://origin.picgo.net/2026/12/03/--CG11219e7728b0d735a5.webp", "https://origin.picgo.net/2026/12/03/--CG12db069d9d95d6c293.webp", "https://origin.picgo.net/2026/12/03/--CG13f1929ccb5cd364fc.webp"]
   };
 
   const CAST_ART = {};
@@ -4711,31 +4991,111 @@ if (!cgs.length) return;
     return names;
   }
 
+  const krsPlotAuxState = {
+    thAvailable: false,
+    primary: '',
+    additional: [],
+    global: [],
+    hasPlotInAdditional: false,
+    hasPlotInPrimary: false,
+    hasPlotInGlobal: false,
+    importedPlotBook: '',
+    auxMissing: false
+  };
+
+  function krsHasPlotEntry(entries) {
+    return krsFlattenEntries(entries).some(function (e) {
+      return /\[(?:大纲|剧情细纲)\]/.test(krsEntryLabel(e));
+    });
+  }
+
   async function krsPlotAllBookNames(TH) {
     const names = [];
     const add = function (n) { n = String(n || '').trim(); if (n && names.indexOf(n) < 0) names.push(n); };
+    const aux = {
+      thAvailable: !!(TH && typeof TH.getWorldbook === 'function'),
+      primary: '',
+      additional: [],
+      global: [],
+      hasPlotInAdditional: false,
+      hasPlotInPrimary: false,
+      hasPlotInGlobal: false,
+      importedPlotBook: '',
+      auxMissing: false
+    };
     try {
       if (TH && typeof TH.getCharWorldbookNames === 'function') {
         const got = await Promise.resolve(TH.getCharWorldbookNames('current'));
         if (got && typeof got === 'object') {
-          add(got.primary);
-          (Array.isArray(got.additional) ? got.additional : []).forEach(add);
-        } else if (typeof got === 'string') add(got);
+          aux.primary = String(got.primary || '').trim();
+          aux.additional = (Array.isArray(got.additional) ? got.additional : []).map(function (x) { return String(x || '').trim(); }).filter(Boolean);
+          add(aux.primary);
+          aux.additional.forEach(add);
+        } else if (typeof got === 'string') {
+          aux.primary = String(got).trim();
+          add(aux.primary);
+        }
       }
     } catch (_) {}
     try {
       if (TH && typeof TH.getGlobalWorldbookNames === 'function') {
         const g = await Promise.resolve(TH.getGlobalWorldbookNames());
-        if (Array.isArray(g)) g.forEach(add);
-        else if (typeof g === 'string') add(g);
+        if (Array.isArray(g)) {
+          aux.global = g.map(function (x) { return String(x || '').trim(); }).filter(Boolean);
+          aux.global.forEach(add);
+        } else if (typeof g === 'string' && g.trim()) {
+          aux.global = [g.trim()];
+          add(g);
+        }
       }
     } catch (_) {}
-    if (!names.length && TH && typeof TH.getWorldbookNames === 'function') {
-      try {
-        const all = await Promise.resolve(TH.getWorldbookNames());
-        if (Array.isArray(all)) all.forEach(add);
-      } catch (_) {}
+
+    if (aux.thAvailable) {
+      for (let i = 0; i < aux.additional.length; i++) {
+        try {
+          if (krsHasPlotEntry(await Promise.resolve(TH.getWorldbook(aux.additional[i])))) {
+            aux.hasPlotInAdditional = true; break;
+          }
+        } catch (_) {}
+      }
+      if (aux.primary) {
+        try {
+          aux.hasPlotInPrimary = krsHasPlotEntry(await Promise.resolve(TH.getWorldbook(aux.primary)));
+        } catch (_) {}
+      }
+      for (let i = 0; i < aux.global.length; i++) {
+        try {
+          if (krsHasPlotEntry(await Promise.resolve(TH.getWorldbook(aux.global[i])))) {
+            aux.hasPlotInGlobal = true; break;
+          }
+        } catch (_) {}
+      }
+      aux.auxMissing = !aux.hasPlotInAdditional && !aux.hasPlotInPrimary;
+      if (aux.auxMissing && typeof TH.getWorldbookNames === 'function') {
+        try {
+          const allNames = await Promise.resolve(TH.getWorldbookNames());
+          if (Array.isArray(allNames)) {
+            const isGalPlotBookName = function (n) {
+              var s = String(n || '');
+              return /Gal剧情世界书/i.test(s) || (/Gal世界/i.test(s) && /剧情世界书/.test(s));
+            };
+            const candidates = allNames.filter(function (n) { return n !== aux.primary && isGalPlotBookName(n); })
+              .sort(function (a, b) { return (/Gal剧情世界书/i.test(b) ? 1 : 0) - (/Gal剧情世界书/i.test(a) ? 1 : 0); });
+            for (let i = 0; i < candidates.length; i++) {
+              const cand = String(candidates[i] || '').trim();
+              if (!cand) continue;
+              try {
+                if (krsHasPlotEntry(await Promise.resolve(TH.getWorldbook(cand)))) {
+                  aux.importedPlotBook = cand;
+                  break;
+                }
+              } catch (_) {}
+            }
+          }
+        } catch (_) {}
+      }
     }
+    Object.assign(krsPlotAuxState, aux);
     return names;
   }
 
@@ -5671,6 +6031,118 @@ if (!cgs.length) return;
       key: 'tasogare', label: '黄昏的禁忌之药', cover: GAL_COVERS.tasogare,
       desc: '古旧药铺与黄昏街道 · 黄昏线的角色与世界观扩展，仅有角色与世界书扩展。',
       prefixes: ['[黄昏]'], story: 'none'
+    },
+    {
+      key: 'renxing', label: "任性High Spec", cover: GAL_COVERS.renxing,
+      desc: "樱翠学园 · 漫画原作者鸣海幸树与学生会副会长亚瑟、妹妹兔亚与未寻的学园恋爱喜剧。",
+      prefixes: ['[任性highspec]'], story: '事件', event: '世界.事件.任性highspec-主线',
+      outline: "[任性highspec][大纲]任性highspec_主线大纲", detail: '[任性highspec][剧情细纲]',
+      role: "任性highspec-主线：樱翠学园 · 漫画原作者鸣海幸树与学生会副会长亚瑟、妹妹兔亚与未寻的学园恋爱喜剧。",
+      chapters: krsPlotChapters([["序章", "序章：坏掉的主机与青皮笔记本"], ["第一章", "第一章：意见箱与一个月试用"], ["第二章", "第二章：执行委员与班级咖啡店"], ["第三章", "第三章：招牌商品与羊羔肉骚动"], ["第四章", "第四章：文化祭与后夜祭的宾果卡"], ["第五章", "第五章：两个人的报告书"], ["第六章", "第六章：剧本与曲子"], ["第七章", "第七章：期末考与暑假前夜"], ["第八章", "第八章：有女朋友的夏天"], ["第九章", "第九章：母亲的回国"], ["第十章", "第十章：维也纳的决断"], ["第十一章", "第十一章：维也纳的咖啡"]])
+    },
+    {
+      key: 'tianshixiaoxiao', label: "天使☆嚣嚣 RE-BOOT!", cover: GAL_COVERS.tianshixiaoxiao,
+      desc: "瑞花学院 · 自称天使的白雪乃爱降临在魔王转世谷风李空面前的奇幻学园喜剧。",
+      prefixes: ['[天使嚣嚣]'], story: '事件', event: '世界.事件.天使嚣嚣-主线',
+      outline: "[天使嚣嚣][大纲]天使嚣嚣_主线大纲", detail: '[天使嚣嚣][剧情细纲]',
+      role: "天使嚣嚣-主线：瑞花学院 · 自称天使的白雪乃爱降临在魔王转世谷风李空面前的奇幻学园喜剧。",
+      chapters: krsPlotChapters([["序章", "序章：红莲之梦"], ["第一章", "第一章：前世复苏"], ["第二章", "第二章：天使的名字"], ["第三章", "第三章：高塔上的公主"], ["第四章", "第四章：人类的一天"], ["第五章", "第五章：同班的转学生"], ["第六章", "第六章：羞耻的请求"], ["第七章", "第七章：谢礼与余波"], ["第八章", "第八章：海边的一日"], ["第九章", "第九章：魔王的记忆"], ["第十章", "第十章：第一次约会"], ["第十一章", "第十一章：天使的选择"], ["第十二章", "第十二章：白色的约定"]])
+    },
+    {
+      key: 'xiongxin', label: "Ambitious Mission", cover: GAL_COVERS.xiongxin,
+      desc: "沙幌市 · 怪盗「Miss Arte」有濑辉夜与「Midnight」围绕十二星秘宝展开的怪盗物语。",
+      prefixes: ['[雄心任务]'], story: '事件', event: '世界.事件.雄心任务-主线',
+      outline: "[雄心任务][大纲]雄心任务_主线大纲", detail: '[雄心任务][剧情细纲]',
+      role: "雄心任务-主线：沙幌市 · 怪盗「Miss Arte」有濑辉夜与「Midnight」围绕十二星秘宝展开的怪盗物语。",
+      chapters: krsPlotChapters([["序章", "序章：电视塔上的月影"], ["第一章", "第一章：钟楼里的怪盗"], ["第二章", "第二章：三亿的价钱"], ["第三章", "第三章：教官的第一课"], ["第四章", "第四章：月影的跑道"], ["第五章", "第五章：凶变天目"], ["第六章", "第六章：1111号病房"], ["第七章", "第七章：时间窃贼"], ["第八章", "第八章：败者的矜持"], ["第九章", "第九章：暑假前的钟楼"], ["第十章", "第十章：石川五右卫门的搜查"], ["第十一章", "第十一章：姐姐的腿"], ["第十二章", "第十二章：只在这里的恋人"], ["第十三章", "第十三章：big fish"], ["第十四章", "第十四章：被偷走的辉夜"]])
+    },
+    {
+      key: 'gegezaoqi', label: "哥哥，早起前要一直抱紧我哦！", cover: GAL_COVERS.gegezaoqi,
+      desc: "女未家 · 为提升免疫力，每晚都要从四位妹妹中选择一人相拥而眠的甜蜜日常。",
+      prefixes: ['[哥哥抱抱]'], story: '事件', event: '世界.事件.哥哥抱抱-主线',
+      outline: "[哥哥抱抱][大纲]哥哥抱抱_主线大纲", detail: '[哥哥抱抱][剧情细纲]',
+      role: "哥哥抱抱-主线：女未家 · 为提升免疫力，每晚都要从四位妹妹中选择一人相拥而眠的甜蜜日常。",
+      chapters: krsPlotChapters([["序章", "序章：五项规定"], ["第一章", "第一章：咸饭团的早晨"], ["第二章", "第二章：走廊里的白"], ["第三章", "第三章：不安定的数值"], ["第四章", "第四章：被选上的四女"], ["第五章", "第五章：第二次与第三次"], ["第六章", "第六章：换了床单的早晨"], ["第七章", "第七章：厨房里的杀气"], ["第八章", "第八章：坦白之夜"], ["第九章", "第九章：平安夜前一天的购物"], ["第十章", "第十章：圣诞派对与访客"], ["第十一章", "第十一章：家族公认"]])
+    },
+    {
+      key: 'jiejieqingren', label: "姐姐情人", cover: GAL_COVERS.jiejieqingren,
+      desc: "野山家 · 与三位性格迥异的亲姐姐在同一屋檐下开始的秘密恋情。",
+      prefixes: ['[姐姐情人]'], story: '事件', event: '世界.事件.姐姐情人-主线',
+      outline: "[姐姐情人][大纲]姐姐情人_主线大纲", detail: '[姐姐情人][剧情细纲]',
+      role: "姐姐情人-主线：野山家 · 与三位性格迥异的亲姐姐在同一屋檐下开始的秘密恋情。",
+      chapters: krsPlotChapters([["序章", "序章：七月清晨的味噌湯"], ["第一章", "第一章：學生會室的充氣床"], ["第二章", "第二章：門縫裡的那一幕"], ["第三章", "第三章：說不出口的早晨"], ["第四章", "第四章：走最右邊的人"], ["第五章", "第五章：被躲開的會長"], ["第六章", "第六章：練習了無數次的告白"], ["第七章", "第七章：衣櫃深處的鏡頭"], ["第八章", "第八章：海邊、補習與戒指"]])
+    },
+    {
+      key: 'jinyue2', label: "近月少女的礼仪2", cover: GAL_COVERS.jinyue2,
+      desc: "东京青山 · 菲利亚学院日本分校废止服装男生科，樱小路才华隐瞒身份入学的服装界物语。",
+      prefixes: ['[近月2]'], story: '事件', event: '世界.事件.近月2-主线',
+      outline: "[近月2][大纲]近月2_主线大纲", detail: '[近月2][剧情细纲]',
+      role: "近月2-主线：东京青山 · 菲利亚学院日本分校废止服装男生科，樱小路才华隐瞒身份入学的服装界物语。",
+      chapters: krsPlotChapters([["序章", "序章：归国与废弃的男生科"], ["第一章", "第一章：女仆的面试"], ["第二章", "第二章：樱园的第一件女仆装"], ["第三章", "第三章：同住一栋楼的人"], ["第四章", "第四章：入学式与特别班"], ["第五章", "第五章：两个教室"], ["第六章", "第六章：头发与委托"], ["第七章", "第七章：夏天的模特"], ["第八章", "第八章：暑假的作业"], ["第九章", "第九章：暑假的服装"], ["第十章", "第十章：文化节与新的舞台"], ["第十一章", "第十一章：人生的巅峰"], ["第十二章", "第十二章：巴黎的法庭"], ["第十三章", "第十三章：樱园的时装秀"], ["第十四章", "第十四章：大藏家的审问"]])
+    },
+    {
+      key: 'pengyoulianren', label: "朋友恋人", cover: GAL_COVERS.pengyoulianren,
+      desc: "晴实湾 · 想要女朋友的青叶恭介在城彩学园从朋友一步步走向恋人的青春恋爱。",
+      prefixes: ['[朋友恋人]'], story: '事件', event: '世界.事件.朋友恋人-主线',
+      outline: "[朋友恋人][大纲]朋友恋人_主线大纲", detail: '[朋友恋人][剧情细纲]',
+      role: "朋友恋人-主线：晴实湾 · 想要女朋友的青叶恭介在城彩学园从朋友一步步走向恋人的青春恋爱。",
+      chapters: krsPlotChapters([["序章", "序章：想要女朋友"], ["第一章", "第一章：同班同学"], ["第二章", "第二章：刺身与思想品德"], ["第三章", "第三章：五月的节奏"], ["第四章", "第四章：六月的距离"], ["第五章", "第五章：台灯下的暗处"], ["第六章", "第六章：野炊与仓鼠"], ["第七章", "第七章：两张电影票"], ["第八章", "第八章：话题的阶梯"], ["第九章", "第九章：六月三十日"], ["第十章", "第十章：交往第二天"], ["第十一章", "第十一章：盛夏"], ["第十二章", "第十二章：暑假的尽头"], ["第十三章", "第十三章：喜欢，喜欢你"]])
+    },
+    {
+      key: 'qingniao', label: "青鸟", cover: GAL_COVERS.qingniao,
+      desc: "雾原学园 · 全寄宿制教会女校里唯一的男生白鸟律与百年吸血鬼玛丽的祈祷物语。",
+      prefixes: ['[青鸟]'], story: '事件', event: '世界.事件.青鸟-主线',
+      outline: "[青鸟][大纲]青鸟_主线大纲", detail: '[青鸟][剧情细纲]',
+      role: "青鸟-主线：雾原学园 · 全寄宿制教会女校里唯一的男生白鸟律与百年吸血鬼玛丽的祈祷物语。",
+      chapters: krsPlotChapters([["序章", "序章：雪夜的两通电话"], ["第一章", "第一章：开始的3天"], ["第二章", "第二章：洋馆里的剧本"], ["第三章", "第三章：代课老师"], ["第四章", "第四章：三个「如果」"], ["第五章", "第五章：借来的爱"], ["第六章", "第六章：圣诞公演"], ["第七章", "第七章：没有正确答案的问题"], ["第八章", "第八章：留给你的12月"], ["第九章", "第九章：醒过来"], ["第十章", "第十章：青鸟"]])
+    },
+    {
+      key: 'shijiantingzhi', label: "时间停止不可避", cover: GAL_COVERS.shijiantingzhi,
+      desc: "御年坂学园 · 少女留下只能暂停五分钟的怀表后，黑濑悠真直面无法回避的命运。",
+      prefixes: ['[时间停止不可避]'], story: '事件', event: '世界.事件.时间停止不可避-主线',
+      outline: "[时间停止不可避][大纲]时间停止不可避_主线大纲", detail: '[时间停止不可避][剧情细纲]',
+      role: "时间停止不可避-主线：御年坂学园 · 少女留下只能暂停五分钟的怀表后，黑濑悠真直面无法回避的命运。",
+      chapters: krsPlotChapters([["序章", "序章：时间停止用不了"], ["第一章", "第一章：事故的记忆"], ["第二章", "第二章：开始转动的关系"], ["第三章", "第三章：瑠璃的心意"], ["第四章", "第四章：水之乐园作战"], ["第五章", "第五章：瑠璃的烦恼"], ["第六章", "第六章：瑠璃与白亜"], ["第七章", "第七章：令人惊呼的男人"], ["第八章", "第八章：阿特洛波斯留下的东西"], ["第九章", "第九章：一百次的怀表"], ["第十章", "第十章：无限的告别"]])
+    },
+    {
+      key: 'tiannv1', label: "甜蜜女友", cover: GAL_COVERS.tiannv1,
+      desc: "夜间濑町 · 十一月末降雪的温泉小镇里，与高社纱雪、上林圣、星川小春的冬日恋歌。",
+      prefixes: ['[甜蜜女友1]'], story: '事件', event: '世界.事件.甜蜜女友1-主线',
+      outline: "[甜蜜女友1][大纲]甜蜜女友1_主线大纲", detail: '[甜蜜女友1][剧情细纲]',
+      role: "甜蜜女友1-主线：夜间濑町 · 十一月末降雪的温泉小镇里，与高社纱雪、上林圣、星川小春的冬日恋歌。",
+      chapters: krsPlotChapters([["序章", "序章：雪国的屋檐下"], ["第一章", "第一章：结冰的上学路"], ["第二章", "第二章：清扫姬与雪人"], ["第三章", "第三章：十二月的第一天"], ["第四章", "第四章：期末与神社的冬天"], ["第五章", "第五章：雪地里倒下的巫女"], ["第六章", "第六章：结业式与信箱"], ["第七章", "第七章：神社的告白"], ["第八章", "第八章：入赘的觉悟"], ["第九章", "第九章：新婚的早晨"], ["第十章", "第十章：成人之日"], ["第十一章", "第十一章：神乐舞"], ["第十二章", "第十二章：节分祭"]])
+    },
+    {
+      key: 'tiannv2plus', label: "甜蜜女友2+", cover: GAL_COVERS.tiannv2plus,
+      desc: "白鹭市 · 绯衣亭新来的转学生地狱谷咲来与众人在夏秋之际写下的新篇章。",
+      prefixes: ['[甜蜜女友2+]'], story: '事件', event: '世界.事件.甜蜜女友2_plus-主线',
+      outline: "[甜蜜女友2+][大纲]甜蜜女友2+_主线大纲", detail: '[甜蜜女友2+][剧情细纲]',
+      role: "甜蜜女友2_plus-主线：白鹭市 · 绯衣亭新来的转学生地狱谷咲来与众人在夏秋之际写下的新篇章。",
+      chapters: krsPlotChapters([["序章", "序章：迷路的双马尾"], ["第一章", "第一章：寄宿生与四人的晚饭"], ["第二章", "第二章：早晨的厨房"], ["第三章", "第三章：家政部的猫胡须"], ["第四章", "第四章：牵手与被子"], ["第五章", "第五章：适度的活法"], ["第六章", "第六章：雨与生日"], ["第七章", "第七章：期末考试与远行的预告"], ["第八章", "第八章：包车上的两个方向"], ["第九章", "第九章：告白之夜"], ["第十章", "第十章：交往后的夏天"], ["第十一章", "第十一章：雪国的圣诞节与新年"], ["第十二章", "第十二章：二月十四的白无垢"]])
+    },
+    {
+      key: 'tiantangrelian', label: "甜糖热恋", cover: GAL_COVERS.tiantangrelian,
+      desc: "笛矢镇 · 失忆青年山田九郎在妖精之夜后加入西点店「芙克洛」的暖冬物语。",
+      prefixes: ['[甜糖热恋]'], story: '事件', event: '世界.事件.甜糖热恋-主线',
+      outline: "[甜糖热恋][大纲]甜糖热恋_主线大纲", detail: '[甜糖热恋][剧情细纲]',
+      role: "甜糖热恋-主线：笛矢镇 · 失忆青年山田九郎在妖精之夜后加入西点店「芙克洛」的暖冬物语。",
+      chapters: krsPlotChapters([["序章", "序章：从屋顶掉下来的男人"], ["第一章", "第一章：五十年的味道"], ["第二章", "第二章：最后一天的雪人"], ["第三章", "第三章：寒假结束之后"], ["第四章", "第四章：被藏起来的父亲"], ["第五章", "第五章：摆上柜台的那一块"], ["第六章", "第六章：寄宿的理由"], ["第七章", "第七章：只有两个人的芙克洛"], ["终章", "终章：妖精的季节"]])
+    },
+    {
+      key: 'xingguang', label: "星光咖啡馆与死神之蝶", cover: GAL_COVERS.xingguang,
+      desc: "一星大学城 · 死里逃生的高岭昂晴与死神明月栞那、四季夏目共同经营的咖啡馆日常。",
+      prefixes: ['[星光咖啡]'], story: '事件', event: '世界.事件.星光咖啡-主线',
+      outline: "[星光咖啡][大纲]星光咖啡_主线大纲", detail: '[星光咖啡][剧情细纲]',
+      role: "星光咖啡-主线：一星大学城 · 死里逃生的高岭昂晴与死神明月栞那、四季夏目共同经营的咖啡馆日常。",
+      chapters: krsPlotChapters([["序章", "序章：最后一个普通的早晨"], ["第一章", "第一章：第二次的九月二十八日"], ["第二章", "第二章：镰刀下的契约"], ["第三章", "第三章：三十分"], ["第四章", "第四章：蝴蝶的去向"], ["第五章", "第五章：开店前夜"], ["第六章", "第六章：告示与开张"], ["第七章", "第七章：别人的伤"], ["第八章", "第八章：日常与考试"], ["第九章", "第九章：手机与烤肉"], ["第十章", "第十章：身体的变化"], ["第十一章", "第十一章：平安夜"], ["第十二章", "第十二章：别离"], ["第十三章", "第十三章：复活"], ["第十四章", "第十四章：父子"]])
+    },
+    {
+      key: 'yuxiangweilai', label: "玉响未来", cover: GAL_COVERS.yuxiangweilai,
+      desc: "深野市 · 魔法使小伯睦季与能看见妖异的神挂由岐奈在山间小镇度过的夏日童话。",
+      prefixes: ['[玉响未来]'], story: '事件', event: '世界.事件.玉响未来-主线',
+      outline: "[玉响未来][大纲]玉响未来_主线大纲", detail: '[玉响未来][剧情细纲]',
+      role: "玉响未来-主线：深野市 · 魔法使小伯睦季与能看见妖异的神挂由岐奈在山间小镇度过的夏日童话。",
+      chapters: krsPlotChapters([["序章", "序章：魔法使的使命"], ["第一章", "第一章：鬼见的少女"], ["第二章", "第二章：权现大人的情书"], ["第三章", "第三章：神域之泉"], ["第四章", "第四章：弄丢了月娘大人"], ["第五章", "第五章：蜜月"], ["第六章", "第六章：第一次约会"], ["第七章", "第七章：山姥的真面目"], ["第八章", "第八章：我来养大莳奈"], ["第九章", "第九章：无法遵守约定"], ["第十章", "第十章：番外·月娘大人这一年"], ["第十一章", "第十一章：终将升天"]])
     }
   ];
 
@@ -6042,6 +6514,19 @@ if (!cgs.length) return;
       });
 
       let html = '';
+      if (krsPlotAuxState.auxMissing) {
+        const canBind = !!(krsPlotAuxState.importedPlotBook && krsPlotHelper() && typeof krsPlotHelper().rebindCharWorldbooks === 'function');
+        const extraTip = krsPlotAuxState.hasPlotInGlobal
+          ? '（检测到剧情世界书目前在全局启用，建议改挂至角色「附加知识书」以按角色联动）'
+          : '请在酒馆角色卡「世界书」设置 →「附加知识书」中开启《Gal剧情世界书》（如《托付心意的天空 · Gal世界 v 3.7.0 · 剧情世界书》）。';
+        html += '<div class="krs-plot-aux-warn">'
+          + '<div class="krs-plot-aux-icon">📚</div>'
+          + '<div class="krs-plot-aux-copy">'
+          + '<b>请开启附加知识书以启用剧情</b>'
+          + '<span>' + escHtml(extraTip) + '</span>'
+          + (canBind ? ('<div class="krs-plot-aux-actions"><button type="button" class="krs-plot-aux-bind" data-plot-bind-aux="' + escHtml(krsPlotAuxState.importedPlotBook) + '">一键挂载「' + escHtml(krsPlotAuxState.importedPlotBook) + '」到附加知识书</button></div>') : '')
+          + '</div></div>';
+      }
       if (activeList.length) {
         html += '<div class="krs-plot-ext-sec">🔥 进行中的主线 (' + activeList.length + ' 条)</div>'
           + '<div class="krs-plot-active-wrap' + (activeList.length === 1 ? ' is-single' : '') + '">'
@@ -6221,6 +6706,10 @@ if (!cgs.length) return;
     }
 
     async function openStory(line) {
+      if (krsPlotAuxState.auxMissing) {
+        if (hintEl) hintEl.textContent = '请开启附加知识书以启用剧情。';
+        return;
+      }
       if (line._itemsOn === false) {
         if (hintEl) hintEl.textContent = '「' + line.label + '」扩展未启用，请先切到「扩展」页开启。';
         return;
@@ -6255,6 +6744,10 @@ if (!cgs.length) return;
 
     async function stepChapter(line, dir) {
       const total = line.chapters.length;
+      if (krsPlotAuxState.auxMissing) {
+        if (hintEl) hintEl.textContent = '请开启附加知识书以启用剧情。';
+        return;
+      }
       if (!line._itemsOn) {
         if (hintEl) hintEl.textContent = '「' + line.label + '」扩展未启用，请先切到「扩展」页开启。';
         return;
@@ -6291,6 +6784,32 @@ if (!cgs.length) return;
 
     modal.addEventListener('click', async function (ev) {
       if (ev.target === modal || ev.target.closest('#krs-plot-close')) { modal.remove(); return; }
+
+      const bindBtn = ev.target.closest('[data-plot-bind-aux]');
+      if (bindBtn) {
+        const bookToBind = bindBtn.getAttribute('data-plot-bind-aux') || '';
+        const TH = krsPlotHelper();
+        if (bookToBind && TH && typeof TH.rebindCharWorldbooks === 'function') {
+          bindBtn.disabled = true;
+          bindBtn.textContent = '正在挂载…';
+          try {
+            const cur = (typeof TH.getCharWorldbookNames === 'function')
+              ? await Promise.resolve(TH.getCharWorldbookNames('current'))
+              : null;
+            const prevAdd = (cur && Array.isArray(cur.additional)) ? cur.additional.slice() : [];
+            if (prevAdd.indexOf(bookToBind) < 0) prevAdd.push(bookToBind);
+            await Promise.resolve(TH.rebindCharWorldbooks('current', { additional: prevAdd }));
+            await refreshEntryState();
+            applyDefaultOpen();
+            if (hintEl) hintEl.textContent = krsPlotAuxState.auxMissing ? '挂载未生效，请在酒馆角色卡「附加知识书」中手动选择。' : ('已挂载附加知识书「' + bookToBind + '」，剧情已启用。');
+            render();
+          } catch (err) {
+            if (hintEl) hintEl.textContent = '自动挂载失败：' + String((err && err.message) || err);
+            render();
+          }
+        }
+        return;
+      }
 
       const quickOpen = ev.target.closest('[data-plot-quick-open]');
       if (quickOpen) {
@@ -6365,7 +6884,7 @@ if (!cgs.length) return;
     (async function () {
       await refreshEntryState();
       applyDefaultOpen();
-      if (hintEl) hintEl.textContent = entries ? extSummary() : '未找到世界书接口：剧情变量仍可推进，但扩展条目无法同步开关。';
+      if (hintEl) hintEl.textContent = krsPlotAuxState.auxMissing ? '请开启附加知识书以启用剧情。' : (entries ? extSummary() : '未找到世界书接口：剧情变量仍可推进，但扩展条目无法同步开关。');
       render();
     })();
   }
