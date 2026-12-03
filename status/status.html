@@ -3089,12 +3089,46 @@
     "凯莉": "凯莉·古兰瑟留斯"
   };
 
-  /* 姓名精确匹配：仅匹配完整姓名或 CAST_ALIASES 中显式登记的别名 */
+  /* 姓名匹配：支持全名、别名、欧美名分隔符容错（·/・/./空格）及简称自动匹配 */
   function findCastEntry(name) {
     const raw = String(name || '').trim();
     if (!raw) return null;
-    const n = CAST_ALIASES[raw] || raw;
-    if (CAST_ART[n]) return { fullName: n, ...CAST_ART[n] };
+    // 1. 精确匹配或别名表匹配
+    const direct = CAST_ALIASES[raw] || raw;
+    if (CAST_ART[direct]) return { fullName: direct, ...CAST_ART[direct] };
+
+    // 2. 统一分隔符（把日文中点・、英文点.、空格、横杠等统一成 ·）
+    const norm = raw.replace(/[・•‧．.\s　\-－]+/g, '·').replace(/^·+|·+$/g, '');
+    const aliasedNorm = CAST_ALIASES[norm] || norm;
+    if (CAST_ART[aliasedNorm]) return { fullName: aliasedNorm, ...CAST_ART[aliasedNorm] };
+
+    // 3. 欧美系带“·”全名的容错匹配
+    const noDot = norm.replace(/·/g, '');
+    if (noDot.length >= 2) {
+      const keys = Object.keys(CAST_ART);
+      // 3a. 去掉分隔符后一致（如“艾斯特格拉赫雅勒斯”“樱木R亚瑟”）
+      for (const k of keys) {
+        if (k.includes('·') && k.replace(/·/g, '').toLowerCase() === noDot.toLowerCase()) {
+          return { fullName: k, ...CAST_ART[k] };
+        }
+      }
+      // 3b. 省略中间名匹配（如“艾斯特·雅勒斯”→“艾斯特·格拉赫·雅勒斯”）
+      const qParts = norm.split('·').filter(Boolean);
+      if (qParts.length >= 2) {
+        const multiHits = keys.filter(k => {
+          if (!k.includes('·')) return false;
+          const kParts = k.split('·');
+          return qParts.every(p => kParts.includes(p));
+        });
+        if (multiHits.length === 1) return { fullName: multiHits[0], ...CAST_ART[multiHits[0]] };
+      }
+      // 3c. 单段简称匹配：优先首段（如“艾斯特”“奥莉叶”“巧可拉”），再唯一任意段（如“亚瑟”→“樱木·R·亚瑟”）
+      const firstHits = keys.filter(k => k.includes('·') && k.split('·')[0] === norm);
+      if (firstHits.length === 1) return { fullName: firstHits[0], ...CAST_ART[firstHits[0]] };
+
+      const segHits = keys.filter(k => k.includes('·') && k.split('·').includes(norm));
+      if (segHits.length === 1) return { fullName: segHits[0], ...CAST_ART[segHits[0]] };
+    }
     return null;
   }
 
