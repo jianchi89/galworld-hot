@@ -1186,6 +1186,94 @@
   color: var(--muted-2);
   padding: 3px 0;
 }
+/* === 移动端 / iOS Safari 排版防挤压补丁 === */
+.gw-app .home-wall:not(.is-collapsed) .home-work-grid,
+.gw-app .page-archive .work-grid,
+.gw-app .console-box-grid {
+  align-content: start;
+  flex: 0 0 auto;
+}
+.gw-app .home-wall:not(.is-collapsed) .home-work-card,
+.gw-app .page-archive .work-card,
+.gw-app .console-work {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  contain: none;
+}
+.gw-app .home-wall:not(.is-collapsed) .home-work-card {
+  min-height: 0;
+}
+@container galworld (max-width: 700px) {
+  .gw-app .home-wall:not(.is-collapsed) .home-work-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+  }
+  .gw-app .home-wall:not(.is-collapsed) .home-work-card {
+    width: 100%;
+    height: 92px;
+    min-height: 92px;
+    aspect-ratio: auto;
+  }
+  .gw-app .page-archive .work-card {
+    height: 132px;
+    min-height: 132px;
+    aspect-ratio: auto;
+  }
+}
+/* 兼容不支持 @container 的旧版浏览器/WebView */
+@media (max-width: 700px) {
+  .gw-app { border-radius: 16px; }
+  .gw-app .page-home,
+  .gw-app .page-archive,
+  .gw-app .page-console-v2,
+  .gw-app .page-persona-v2,
+  .gw-app .page-opening-v2,
+  .gw-app .page-final {
+    height: auto;
+    overflow: visible;
+  }
+  .gw-app .home-scroll,
+  .gw-app .page-archive .archive,
+  .gw-app .console-v2-scroll,
+  .gw-app .persona-v2-scroll,
+  .gw-app .opening-v2-scroll,
+  .gw-app .final-scroll {
+    overflow: visible;
+    padding-inline: 12px;
+  }
+  .gw-app .nav-shell { height: 52px; padding-inline: 8px; gap: 6px; }
+  .gw-app .brand { min-width: 0; gap: 0; }
+  .gw-app .brand-type,
+  .gw-app .nav-meta,
+  .gw-app .site-nav .nav-num,
+  .gw-app .bgm-btn span { display: none; }
+  .gw-app .brand-mark { width: 24px; height: 24px; }
+  .gw-app .site-nav { justify-content: space-between; gap: 2px; }
+  .gw-app .site-nav .nav-link { flex: 1 1 0; min-width: 0; padding: 0 2px; }
+  .gw-app .site-nav .nav-cn { font-size: 12px; letter-spacing: 0; }
+  .gw-app .bgm-btn { width: 28px; height: 28px; padding: 0; justify-content: center; }
+  .gw-app .home-wall:not(.is-collapsed) .home-work-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+  }
+  .gw-app .home-wall:not(.is-collapsed) .home-work-card {
+    width: 100%;
+    height: 92px;
+    min-height: 92px;
+    aspect-ratio: auto;
+  }
+  .gw-app .page-archive .work-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 7px;
+  }
+  .gw-app .page-archive .work-card {
+    width: 100%;
+    height: 132px;
+    min-height: 132px;
+    aspect-ratio: auto;
+  }
+}
 `;
   const GAL_DATA = {
   "stats": {
