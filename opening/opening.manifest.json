@@ -3,8 +3,8 @@
   "script": "opening.js",
   "abi": 1,
   "version": "3.62.0",
-  "sha256": "ce6aea99dc3afd393d8fbe9e971b22d9ff2bd0c7131801091b80dd193712cd8e",
+  "sha256": "6dc292401ea3bbbe7b1ab01b8cb51007693220ffc642a3a587e1b990a71cef8a",
   "size": 1008913,
   "note": "GALWORLD 开局前端 v3.62.0（本地版内嵌同一份代码）",
-  "updatedAt": "2026-12-03T13:26:36Z"
+  "updatedAt": "2026-12-03T13:26:58Z"
 }
