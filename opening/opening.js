@@ -3,7 +3,7 @@
 
   const MARKER = '[[GAL_OPENING]]';
   const SLOT = '__GALWORLD_TAVERN__';
-  const SCRIPT_VERSION = '3.62.0';
+  const SCRIPT_VERSION = '3.63.0';
   const WORK_TAGS = {
     fly: '[飞翔心]',
     sakura: '[樱之诗]',
