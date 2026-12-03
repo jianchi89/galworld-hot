@@ -1,7 +1,7 @@
 (async function () {
   'use strict';
 
-  const VERSION  = '2.5.21';
+  const VERSION  = '2.6.10';
   /* 【2.4.23】图全部改为 GitHub 图库绝对链接；新增 10 部作品 81 人；脸红改为独立叠加层。 */
   /* ⚠ 卡里还挂着「对白美化·CSS注入器 v2.4.0」时，它也用 nvn-dialogue-theme-css 这个 id，
    两边会互相删掉对方的 <style>（谁后跑谁赢，两秒一换）。所以这里改名，互不干扰。 */
@@ -723,7 +723,7 @@
       big: true },
 
     /* ============================== 甜蜜女友2.5 ============================== */
-    { chars: ['一之濑穗波'],
+    { chars: ['一之濑穗波', '一之濑穂波', '穗波', '穂波'],
       main: '#d9765d',
       sub: '#eab4a6',
       rgb: '217, 118, 93',
@@ -756,7 +756,7 @@
         '高兴': 'https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiannv25/kanade/happy.webp' },
       portrait: 'https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiannv25/kanade/uniform.webp',
       big: true },
-    { chars: ['砚川·优芙拉希·泪香', '砚川'],
+    { chars: ['砚川·优芙拉希·泪香', '砚川', '泪香'],
       main: '#a4d1ea',
       sub: '#cde6f3',
       rgb: '164, 209, 234',
@@ -771,7 +771,7 @@
         '高兴': 'https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiannv25/ruika/happy.webp' },
       portrait: 'https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/tiannv25/ruika/outfit1.webp',
       big: true },
-    { chars: ['高社雪静'],
+    { chars: ['高社雪静', '雪静'],
       main: '#998ae4',
       sub: '#c7bff0',
       rgb: '153, 138, 228',
@@ -1218,6 +1218,10 @@
     p: ['疑惑', 'puzzled.webp'], u: ['惊讶', 'surprised.webp'], g: ['得意', 'smug.webp'],
     t: ['思考', 'thinking.webp'], k: ['腹黑笑', 'smirk.webp'], y: ['害羞', 'shy.webp'],
     f: ['皱眉', 'frown.webp'], nb: ['脸红', 'normal-blush.webp'],
+    hb: ['脸红高兴', 'happy-blush.webp'], ab: ['脸红生气', 'angry-blush.webp'],
+    sb: ['脸红难过', 'sad-blush.webp'], pb: ['脸红疑惑', 'puzzled-blush.webp'],
+    ub: ['脸红惊讶', 'surprised-blush.webp'], gb: ['脸红得意', 'smug-blush.webp'],
+    kb: ['脸红腹黑笑', 'smirk-blush.webp'], tb: ['脸红思考', 'thinking-blush.webp'],
   };
   function _hexToRgb(hex) {
     const h = hex.replace('#', '');
@@ -1263,7 +1267,7 @@
     mkChar('宇佐川雪子', 'fangkehou/yuzuochuanxuezi', '#f49454', 'h a s p u g t', 1, 'uniform.webp'),
     mkChar('尤娜', 'fangkehou/youna', '#ef6c78', '', 0, 'uniform.webp'),
     mkChar('早见美菜子', 'fangkehou/zaojianmeicaizi', '#7894cc', '', 0, ''),
-    mkChar('王城世菜', 'fangkehou/wangchengshicai', '#d4c2dc', 'h a s p u g t', 1, ''),
+    mkChar(['王城世菜', '世菜'], 'fangkehou/wangchengshicai', '#d4c2dc', 'h a s p u g t', 1, ''),
     mkChar('王城茉莉爱', 'fangkehou/wangchengmoliai', '#e4ced8', 'h a s p u g', 1, 'uniform.webp'),
     mkChar('田寄多乃实', 'fangkehou/tianjiduonaishi', '#b4a8b8', 'h a s p u t', 1, 'uniform.webp'),
     mkChar('睦美', 'fangkehou/mumei', '#e4cc82', '', 0, ''),
@@ -1524,7 +1528,145 @@
     mkChar('花城花鸡', 'zhiyileiju/huachenghuaji', '#e8d07e', 'h a s p u g t k', 1, 'uniform.webp'),
     mkChar('茅场茜子', 'zhiyileiju/maochangqianzi', '#6088dc', 'h a s p u g t', 1, 'uniform.webp'),
     mkChar('蝉丸伊鹤', 'zhiyileiju/chanwanyihe', '#62c49c', '', 0, ''),
-    mkChar('鸣泷心和', 'zhiyileiju/minglongxinhe', '#f496bc', 'h a s p u g t', 1, 'uniform.webp')
+    mkChar('鸣泷心和', 'zhiyileiju/minglongxinhe', '#f496bc', 'h a s p u g t', 1, 'uniform.webp'),
+
+    /* ============================== 新 14 部作品（108 人） ============================== */
+
+    /* 哥哥，早起前要一直抱紧我哦！ */
+    mkChar('女未澄', 'gegezaoqi/nvweicheng', '#e5ba76', 'h a s p u g k', 1, 'outfit1.webp'),
+    mkChar('女未琥珀', 'gegezaoqi/nvweihupo', '#e2a178', 'h a s p u g k', 1, 'uniform.webp'),
+    mkChar('女未空', 'gegezaoqi/nvweikong', '#e5c276', 'h a s p u g k', 1, 'uniform.webp'),
+    mkChar('女未茜', 'gegezaoqi/nvweiqian', '#8098e5', 'h a s p u g k', 1, 'uniform.webp'),
+
+    /* 姐姐情人 */
+    mkChar('浅海小鹿', 'jiejieqingren/qianhaixiaolu', '#efd56c', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('野山大吾', 'jiejieqingren/yeshandawu', '#d981e4', '', 0, ''),
+    mkChar('野山枫', 'jiejieqingren/yeshanfeng', '#eb6f7a', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('野山椿', 'jiejieqingren/yeshanchun', '#eb6f88', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar('野山樱', 'jiejieqingren/yeshanying', '#809ee5', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('野山藤花', 'jiejieqingren/yeshantenghua', '#ad83ec', 'h a s p u g t', 1, 'outfit1.webp'),
+
+    /* 近月少女的礼仪2 */
+    mkChar('一丸弓', 'jinyue2/yiwangong', '#efd06c', '', 0, ''),
+    mkChar(['八日堂朔莉', '伊东·朔莉'], 'jinyue2/baritangshuoli', '#bd92e7', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['凯瑟琳·克莱特', '凯瑟琳'], 'jinyue2/kaiselin-kelaite', '#e5a676', 'h a s p u t', 1, 'uniform.webp'),
+    mkChar('大津贺辉夜', 'jinyue2/dajinhehuiye', '#7d9fe8', '', 0, ''),
+    mkChar('大藏瑠美音', 'jinyue2/dazangliumeiyin', '#ab83e7', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('山县大瑛', 'jinyue2/shanxiandaying', '#7daae8', '', 0, ''),
+    mkChar('山吹九千代', 'jinyue2/shanchuijiuqiandai', '#ee77a5', 'h a s p u g t', 1, 'uniform.webp'),
+    mkChar('梅宫伊濑也', 'jinyue2/meigongyilaiye', '#e5c276', 'h a s p u g t', 1, 'uniform.webp'),
+    mkChar('樱小路亚十礼', 'jinyue2/yingxiaoluyashili', '#bd83e7', 'h a s p u g t', 1, 'uniform.webp'),
+    mkChar(['樱小路才华', '小仓朝阳'], 'jinyue2/yingxiaolucaihua', '#cc92e7', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['艾斯特·格拉赫·雅勒斯', '艾斯特'], 'jinyue2/aisite-gelahe-yaleisi', '#efb86c', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['贾斯汀·艾米莉·拉格朗杰', '贾斯汀'], 'jinyue2/jiasiting-aimili-lagelan-2474', '#efd26c', 'h a s p u t k', 1, 'uniform.webp'),
+    mkChar('银条春心', 'jinyue2/yintiaochunxin', '#ec9465', 'h a s p u g t k', 1, 'uniform.webp'),
+
+    /* 朋友恋人 */
+    mkChar('望月理奈', 'pengyoulianren/wangyuelinai', '#92b0e7', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('柊柚夕', 'pengyoulianren/zhongyouxi', '#f089a3', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('水澄真子', 'pengyoulianren/shuichengzhenzi', '#e5ac76', 'h a p u g k', 1, 'uniform.webp'),
+    mkChar('泽渡岬', 'pengyoulianren/zedujia', '#9c81ee', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('濑野元气', 'pengyoulianren/laiyeyuanqi', '#e5b576', '', 0, ''),
+    mkChar('皆原阳茉莉', 'pengyoulianren/jieyuanyangmoli', '#efd06c', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('绫部真寻', 'pengyoulianren/lingbuzhenxun', '#b183ec', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('近藤正义', 'pengyoulianren/jintengzhengyi', '#efcc6c', '', 0, ''),
+    mkChar('野野村智美', 'pengyoulianren/yeyecunzhimei', '#ee77a9', '', 0, ''),
+    mkChar('须贺崎桃', 'pengyoulianren/xuheqitao', '#8091e5', '', 0, ''),
+
+    /* 青鸟 */
+    mkChar('柴田雪', 'qingniao/chaitianxue', '#e5a276', 'h a s p u g t', 1, 'uniform.webp'),
+    mkChar('海野明理', 'qingniao/haiyemingli', '#cb83ec', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['玛丽·哈卡', '玛丽'], 'qingniao/mali-haka', '#b883ec', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('赤锖理沙', 'qingniao/chiqianglisha', '#8087e5', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('赤锖美果子', 'qingniao/chiqiangmeiguozi', '#eca265', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('黑崎小夜', 'qingniao/heiqixiaoye', '#8098e5', 'h a s p u g t k', 1, 'uniform.webp'),
+
+    /* 任性High Spec */
+    mkChar('佐藤虎太郎', 'renxing/zuotenghutailang', '#92aae7', '', 0, ''),
+    mkChar('四月一日奏恋', 'renxing/siyueyirizoulian', '#f0899e', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar('宫濑未寻', 'renxing/gonglaiweixun', '#f089ad', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('岩隈缘', 'renxing/yanweiyuan', '#77a5ee', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['樱木·R·亚瑟', '亚瑟', '樱木亚瑟'], 'renxing/yingmu-r-yase', '#efd56c', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('沙流川金次郎', 'renxing/shaliuchuanjincilang', '#efdd6c', '', 0, ''),
+    mkChar('猪狩雅人', 'renxing/zhushouyaren', '#e5ac76', '', 0, ''),
+    mkChar('鸣海兔亚', 'renxing/minghaituya', '#92ace7', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('鹰司千岁', 'renxing/yingsiqiansui', '#f0899e', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar('鹿苑寺薰子', 'renxing/luyuansixunzi', '#809de5', 'h a s p u g t k', 0, 'uniform.webp'),
+
+    /* 时间停止不可避 */
+    mkChar('东云梓', 'shijiantingzhi/dongyunzi', '#e5b776', 'h a s p u t k', 1, 'outfit1-costume-a.webp'),
+    mkChar('光井瑠璃', 'shijiantingzhi/guangjingliuli', '#75b7f0', 'h a s p g t k nb hb ab sb pb gb kb tb', 0, 'uniform.webp'),
+    mkChar('安部胡桃', 'shijiantingzhi/anbuhutao', '#e5a276', 'h a s p u t', 1, 'uniform.webp'),
+    mkChar('山吹诺亚', 'shijiantingzhi/shanchuinuoya', '#efb86c', 'h a s p u t k nb hb ab sb pb ub kb tb', 0, 'uniform.webp'),
+    mkChar('柊白亚', 'shijiantingzhi/zhongbaiya', '#92b8e7', 'h a s p u g t k nb hb ab sb pb ub gb kb tb', 0, 'uniform.webp'),
+    mkChar('红林花音', 'shijiantingzhi/honglinhuayin', '#eb6f80', 'h a s p u g t', 1, 'uniform.webp'),
+    mkChar('黑濑樱良', 'shijiantingzhi/heilaiyingliang', '#8280e5', 'h a s p u g t k nb hb ab sb pb ub gb kb tb', 0, 'uniform.webp'),
+
+    /* 甜蜜女友 */
+    mkChar(['上林圣', '圣'], 'tiannv1/shanglinsheng', '#e5bc76', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('星川小春', 'tiannv1/xingchuanxiaochun', '#e5c276', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['高社纱雪', '纱雪'], 'tiannv1/gaosheshaxue', '#7dafe8', 'h a s p u g t', 1, 'uniform.webp'),
+
+    /* 甜蜜女友2+ */
+    mkChar('地狱谷咲来', 'tiannv2plus/diyuguxiaolai', '#92bae7', 'h a p u g t k', 1, 'uniform.webp'),
+
+    /* 天使嚣嚣 */
+    mkChar('三国彩里', 'tianshixiaoxiao/sanguocaili', '#e59f76', '', 0, ''),
+    mkChar(['奥莉叶·卢瓦克', '奥莉叶', '高楯奥莉叶'], 'tianshixiaoxiao/aoliye-luwake', '#73e8bf', 'h a s p u g t', 1, 'uniform.webp'),
+    mkChar('小云雀来海', 'tianshixiaoxiao/xiaoyunquelaihai', '#9b81ee', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('库拉比', 'tianshixiaoxiao/kulabi', '#92bde7', '', 0, ''),
+    mkChar('星河辉耶', 'tianshixiaoxiao/xinghehuiye', '#8096e5', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('木下枫', 'tianshixiaoxiao/muxiafeng', '#b892e7', '', 0, 'uniform.webp'),
+    mkChar('白石千花', 'tianshixiaoxiao/baishiqianhua', '#eb6f8e', '', 0, ''),
+    mkChar('白雪乃爱', 'tianshixiaoxiao/baixuenaiai', '#efd26c', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('百里风实花', 'tianshixiaoxiao/bailifengshihua', '#f089ad', 'h a s p u g t k', 1, 'outfit1-shishifu.webp'),
+    mkChar('维嘉', 'tianshixiaoxiao/weijia', '#bd92e7', '', 0, 'outfit1.webp'),
+    mkChar('谷风天音', 'tianshixiaoxiao/gufengtianyin', '#cd83ec', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('谷风由月', 'tianshixiaoxiao/gufengyouyue', '#ad83ec', '', 0, ''),
+
+    /* 甜糖热恋 */
+    mkChar(['卡托·白雪', '卡托'], 'tiantangrelian/katuo-baixue', '#efbf6c', '', 0, ''),
+    mkChar('古仓芽瑠', 'tiantangrelian/gucangyaliu', '#e5a476', 'h a s p u t', 1, 'uniform.webp'),
+    mkChar('圣代桥冰织', 'tiantangrelian/shengdaiqiaobingzhi', '#919ee8', 'h a s p u t', 1, 'uniform.webp'),
+    mkChar(['巧可拉·白雪', '巧可拉'], 'tiantangrelian/qiaokela-baixue', '#efdb6c', 'h a s p u t', 1, 'uniform.webp'),
+    mkChar('村崎小町', 'tiantangrelian/cunqixiaoting', '#7d92e8', '', 0, 'outfit1.webp'),
+    mkChar('森都相良', 'tiantangrelian/sendouxiangliang', '#e5bc76', '', 0, 'outfit1.webp'),
+    mkChar('裾野御园', 'tiantangrelian/juyeyuyuan', '#92bae7', '', 0, ''),
+
+    /* 星光咖啡馆与死神之蝶 */
+    mkChar('四季夏目', 'xingguang/sijixiamu', '#8280e5', 'h a s p u g t k', 1, 'outfit1-outer.webp'),
+    mkChar('墨染希', 'xingguang/moranxi', '#ecb465', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('明月栞那', 'xingguang/mingyuekanna', '#b792e7', 'h a s p u g t k', 1, 'outfit1-outer.webp'),
+    mkChar('汐山凉音', 'xingguang/xishanliangyin', '#f089b1', 'h a s p u g t k', 1, 'outfit1-outer.webp'),
+    mkChar('汐山宏人', 'xingguang/xishanhongren', '#e5a476', '', 0, ''),
+    mkChar('火打谷爱衣', 'xingguang/huodaguaiyi', '#b983ec', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['米咖多', '御帝贵纪'], 'xingguang/mikaduo', '#7e95e7', '', 0, 'outfit1.webp'),
+    mkChar('高峰和史', 'xingguang/gaofengheshi', '#8085e5', '', 0, ''),
+
+    /* 雄心任务 */
+    mkChar('不破灵元', 'xiongxin/bupolingyuan', '#92bae7', '', 0, ''),
+    mkChar(['卡莉斯托·米德维奇', '卡莉斯托'], 'xiongxin/kalisituo-mideweiqi', '#efba6c', '', 0, ''),
+    mkChar(['夏洛特·耶兹', '夏洛特'], 'xiongxin/xialuote-yezi', '#efdd6c', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['小林燕', '燕'], 'xiongxin/xiaolinyan', '#c483ec', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar('明智小十郎', 'xiongxin/mingzhixiaoshilang', '#808ae5', '', 0, ''),
+    mkChar('有濑幌子', 'xiongxin/youlaihuangzi', '#92afe7', '', 0, ''),
+    mkChar('有濑辉夜', 'xiongxin/youlaihuiye', '#f089a6', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('有濑雅典娜', 'xiongxin/youlaiyadianna', '#c092e7', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar('本乡虹梦', 'xiongxin/benxianghongmeng', '#efba6c', 'h a s p u g t', 1, 'uniform.webp'),
+    mkChar('根津与吉', 'xiongxin/genjinyuji', '#92bde7', '', 0, ''),
+    mkChar('石川弥荣', 'xiongxin/shichuanmirong', '#778dee', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('石川蜜子', 'xiongxin/shichuanmizi', '#8099e5', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['根津美春', '美春'], 'xiongxin/meichun', '#eb6f86', '', 0, ''),
+
+    /* 玉响未来 */
+    mkChar('小伯白', 'yuxiangweilai/xiaobobai', '#b692e7', 'h a s p u g t', 1, 'uniform.webp'),
+    mkChar('小伯睦季', 'yuxiangweilai/xiaobomuji', '#8080e5', '', 0, ''),
+    mkChar('小伯红', 'yuxiangweilai/xiaobohong', '#ee77ba', 'h a s p u g t', 1, 'uniform.webp'),
+    mkChar(['水晶石美陀璃', '米兰达·琉斯特'], 'yuxiangweilai/shuijingshimeituoli', '#efba6c', 'h a s p u g t', 1, 'uniform.webp'),
+    mkChar('猫天宫花子', 'yuxiangweilai/maotiangonghuazi', '#75c7f0', 'h a s p u g t', 1, 'uniform.webp'),
+    mkChar('神挂由岐奈', 'yuxiangweilai/shenguayouqinai', '#e2a178', 'h a s p u g t', 1, 'uniform.webp'),
+    mkChar('神挂莳奈', 'yuxiangweilai/shenguashinai', '#e5c076', 'h a s p u g t', 1, 'uniform.webp'),
+    mkChar('菲列斯', 'yuxiangweilai/feiliesi', '#92b6e7', '', 0, ''),
   );
 
   /* =========================================================================
@@ -1532,7 +1674,7 @@
    * ========================================================================= */
   const SAKURA_TOKI_OVERRIDES = [
     mkChar('冰川里奈', 'yingzhike/bingchuanlinai', '#a8c8ec', 'h a s p u t', 1, 'outfit1.webp'),
-    mkChar('冰川露莉莴', 'yingzhike/bingchuanluliwo', '#f4a0c4', 'h a s p u g t', 1, 'uniform.webp'),
+    mkChar(['冰川露莉莴', '冰川琉璃绪'], 'yingzhike/bingchuanluliwo', '#f4a0c4', 'h a s p u g t', 1, 'uniform.webp'),
     mkChar('咲崎樱子', 'yingzhike/xiaoqiyingzi', '#ee82a8', 'h a s p u t', 1, 'uniform.webp'),
     mkChar('夏目蓝', 'yingzhike/xiamulan', '#d6926a', 'h a s p u t k', 1, 'outfit1.webp'),
     mkChar(['御樱禀', '御樱稟'], 'yingzhike/yuyingbing', '#ea6868', 'h a s p u t', 0, 'outfit1.webp'),
@@ -1559,7 +1701,7 @@
    * 全角色名单（__CAST_IS__ 占位替换用）+ 主题色 / 头像 / 差分 / 立绘
    * 由 _build_cast.py 生成，勿手改。
    * ========================================================================= */
-  const CAST_IS = '[data-char="MAXX"], [data-char="八重野萤"], [data-char="白鹭茉百合"], [data-char="茉百合"], [data-char="冰川京一郎"], [data-char="稻羽结衣"], [data-char="结衣"], [data-char="电堂明"], [data-char="抚子"], [data-char="光"], [data-char="皇千羽耶"], [data-char="皇天音"], [data-char="天音"], [data-char="皇奏龙"], [data-char="九条玖琉璃"], [data-char="玖琉璃"], [data-char="水无濑樱子"], [data-char="丝茉茉"], [data-char="死神老师"], [data-char="小雪"], [data-char="雪代铃乃"], [data-char="铃乃"], [data-char="早河惠"], [data-char="冰堂芹香"], [data-char="朝仓千弘"], [data-char="菱川琴枝"], [data-char="牧濑皋月"], [data-char="千原乃亚"], [data-char="天城咲夜"], [data-char="天道八云"], [data-char="夏目朱里"], [data-char="一之濑舞织"], [data-char="安娜塔西亚"], [data-char="凤怜奈"], [data-char="凤一朗"], [data-char="猫西昭江"], [data-char="乾幸"], [data-char="瑞木杷虎"], [data-char="深山瑞希"], [data-char="狮子堂千晴"], [data-char="沃尔夫冈"], [data-char="乌丸铁子"], [data-char="乌丸紫月"], [data-char="佐藤洋"], [data-char="八十岛壹与"], [data-char="布琉艾特"], [data-char="枞山红叶"], [data-char="大藏安东尼"], [data-char="大藏骏我"], [data-char="大藏里想奈"], [data-char="大藏衣远"], [data-char="迪特琳德"], [data-char="花之宫瑞穗"], [data-char="华花"], [data-char="莉莉安奴"], [data-char="柳之濑凑"], [data-char="梅丽尔"], [data-char="名波七爱"], [data-char="让·皮埃尔"], [data-char="萨莎"], [data-char="山吹八千代"], [data-char="杉村北斗"], [data-char="瓦莲莉娅"], [data-char="小仓朝日"], [data-char="樱小路露娜"], [data-char="尤希尔"], [data-char="不知火怜"], [data-char="江利原美月"], [data-char="堺浩一"], [data-char="门胁樱"], [data-char="双叶沙那子"], [data-char="天司凉香"], [data-char="小峰真奈美"], [data-char="小石川珠音"], [data-char="新垣若菜"], [data-char="真原葵"], [data-char="真原祐里"], [data-char="佐佐原亮子"], [data-char="不二卫哉"], [data-char="茶园那优花"], [data-char="岛越月望"], [data-char="二见原莉莉子"], [data-char="砾川杰"], [data-char="砾川美玖"], [data-char="砾川雄真"], [data-char="阳见惠凪"], [data-char="隐杏珠"], [data-char="仲原大梦"], [data-char="莲华"], [data-char="铃森伊千果"], [data-char="藤堂咲"], [data-char="觋礼次郎"], [data-char="觋夕莉"], [data-char="觋夕摩"], [data-char="御殿场镜子"], [data-char="本间丽华"], [data-char="冰川里奈"], [data-char="冰川露莉莴"], [data-char="伯奇"], [data-char="草薙健一郎"], [data-char="草薙直哉"], [data-char="川内野铃菜"], [data-char="川内野优美"], [data-char="吹"], [data-char="东浪见"], [data-char="恩田宁"], [data-char="栗山奈津子"], [data-char="泷泽托马斯"], [data-char="麦提弗里曼"], [data-char="明石亘"], [data-char="明石小牧"], [data-char="明石小沙智"], [data-char="鸟谷纱希"], [data-char="鸟谷真琴"], [data-char="片贝巧实"], [data-char="若田清二郎"], [data-char="夏目圭"], [data-char="夏目蓝"], [data-char="夏目雫"], [data-char="咲崎樱子"], [data-char="一宫"], [data-char="御樱稟"], [data-char="御樱雄三"], [data-char="长山香奈"], [data-char="中村水菜"], [data-char="中村义贞"], [data-char="中村章一"], [data-char="柊乃乃未"], [data-char="克蕾雅"], [data-char="卢克蕾齐雅"], [data-char="玛丽·安"], [data-char="成濑沙月"], [data-char="九条都"], [data-char="高峰莲夜"], [data-char="苏菲缇雅"], [data-char="结城希亚"], [data-char="香坂春风"], [data-char="新海天"], [data-char="新海霞"], [data-char="新海翔"], [data-char="幽灵"], [data-char="深泽与一"], [data-char="草薙直绪"], [data-char="花子"], [data-char="大垣日向"], [data-char="飞鸟凑"], [data-char="贵船柚子"], [data-char="皆见美结"], [data-char="那波七海"], [data-char="西园寺风莉"]';
+  const CAST_IS = '[data-char="MAXX"], [data-char="八重野萤"], [data-char="白鹭茉百合"], [data-char="茉百合"], [data-char="冰川京一郎"], [data-char="稻羽结衣"], [data-char="结衣"], [data-char="电堂明"], [data-char="抚子"], [data-char="光"], [data-char="皇千羽耶"], [data-char="皇天音"], [data-char="天音"], [data-char="皇奏龙"], [data-char="九条玖琉璃"], [data-char="玖琉璃"], [data-char="水无濑樱子"], [data-char="丝茉茉"], [data-char="死神老师"], [data-char="小雪"], [data-char="雪代铃乃"], [data-char="铃乃"], [data-char="早河惠"], [data-char="冰堂芹香"], [data-char="朝仓千弘"], [data-char="菱川琴枝"], [data-char="牧濑皋月"], [data-char="千原乃亚"], [data-char="天城咲夜"], [data-char="天道八云"], [data-char="夏目朱里"], [data-char="一之濑舞织"], [data-char="安娜塔西亚"], [data-char="凤怜奈"], [data-char="凤一朗"], [data-char="猫西昭江"], [data-char="乾幸"], [data-char="瑞木杷虎"], [data-char="深山瑞希"], [data-char="狮子堂千晴"], [data-char="沃尔夫冈"], [data-char="乌丸铁子"], [data-char="乌丸紫月"], [data-char="佐藤洋"], [data-char="八十岛壹与"], [data-char="八十岛壱与"], [data-char="布琉艾特"], [data-char="枞山红叶"], [data-char="大藏安东尼"], [data-char="大藏骏我"], [data-char="大藏里想奈"], [data-char="大藏衣远"], [data-char="迪特琳德"], [data-char="花之宫瑞穗"], [data-char="华花"], [data-char="莉莉安奴"], [data-char="柳之濑凑"], [data-char="梅丽尔"], [data-char="名波七爱"], [data-char="让·皮埃尔"], [data-char="萨莎"], [data-char="山吹八千代"], [data-char="杉村北斗"], [data-char="瓦莲莉娅"], [data-char="小仓朝日"], [data-char="樱小路露娜"], [data-char="尤希尔"], [data-char="不知火怜"], [data-char="江利原美月"], [data-char="堺浩一"], [data-char="门胁樱"], [data-char="双叶沙那子"], [data-char="天司凉香"], [data-char="小峰真奈美"], [data-char="小石川珠音"], [data-char="新垣若菜"], [data-char="真原葵"], [data-char="真原祐里"], [data-char="佐佐原亮子"], [data-char="不二卫哉"], [data-char="茶园那优花"], [data-char="岛越月望"], [data-char="二见原莉莉子"], [data-char="砾川杰"], [data-char="砾川美玖"], [data-char="砾川雄真"], [data-char="阳见惠凪"], [data-char="隐杏珠"], [data-char="仲原大梦"], [data-char="莲华"], [data-char="铃森伊千果"], [data-char="藤堂咲"], [data-char="觋礼次郎"], [data-char="觋夕莉"], [data-char="觋夕摩"], [data-char="御殿场镜子"], [data-char="本间丽华"], [data-char="冰川里奈"], [data-char="冰川露莉莴"], [data-char="冰川琉璃绪"], [data-char="伯奇"], [data-char="草薙健一郎"], [data-char="草薙直哉"], [data-char="川内野铃菜"], [data-char="川内野优美"], [data-char="吹"], [data-char="东浪见"], [data-char="恩田宁"], [data-char="栗山奈津子"], [data-char="泷泽托马斯"], [data-char="托马斯"], [data-char="麦提弗里曼"], [data-char="明石亘"], [data-char="明石小牧"], [data-char="明石小沙智"], [data-char="鸟谷纱希"], [data-char="鸟谷真琴"], [data-char="片贝巧实"], [data-char="若田清二郎"], [data-char="夏目圭"], [data-char="夏目蓝"], [data-char="夏目雫"], [data-char="咲崎樱子"], [data-char="一宫"], [data-char="御樱稟"], [data-char="御樱雄三"], [data-char="长山香奈"], [data-char="中村水菜"], [data-char="中村义贞"], [data-char="中村章一"], [data-char="柊乃乃未"], [data-char="克蕾雅"], [data-char="卢克蕾齐雅"], [data-char="玛丽·安"], [data-char="成濑沙月"], [data-char="九条都"], [data-char="高峰莲夜"], [data-char="苏菲缇雅"], [data-char="结城希亚"], [data-char="香坂春风"], [data-char="新海天"], [data-char="新海霞"], [data-char="新海翔"], [data-char="幽灵"], [data-char="深泽与一"], [data-char="草薙直绪"], [data-char="花子"], [data-char="大垣日向"], [data-char="飞鸟凑"], [data-char="贵船柚子"], [data-char="皆见美结"], [data-char="那波七海"], [data-char="西园寺风莉"]';
   /* =========================================================================
    * 图片源：GitHub 图库（直接写死绝对链接，不做任何运行时探测）
    * -------------------------------------------------------------------------
@@ -4436,7 +4578,47 @@ div.custom-nvn-dialogue[data-char="草薙直绪"] .custom-nvn-avatar-img:not(#nv
 [data-char="西园寺风莉"] .custom-nvn-portrait-full {
   content: url("https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/shaonvlingyu/xiyuansifengli/full.webp") !important;}
 
-`;
+
+
+/* 八十岛壹与（近月） */
+[data-char="八十岛壱与"] {
+  --main: #91b9e8 !important;
+  --sub: #bfd6f2 !important;
+  --rgb: 145, 185, 232 !important;
+  --motion-color: #82a6d1 !important;}
+[data-char="八十岛壱与"] .custom-nvn-avatar-img {
+  background-image: url("https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue/bashidaoyiyu/normal.webp") !important;}
+[data-char="八十岛壱与"] .custom-nvn-avatar-img::after { display: none !important;}
+[data-char="八十岛壱与"][data-action^="脸红"] .custom-nvn-avatar-img { background-image: url("https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue/bashidaoyiyu/normal.webp") !important;}
+[data-char="八十岛壱与"][data-action="通常"] .custom-nvn-avatar-img { background-image: url("https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/jinyue/bashidaoyiyu/normal.webp") !important;}
+
+/* 泷泽托马斯（樱之诗） */
+[data-char="托马斯"] {
+  --main: #f2dc87 !important;
+  --sub: #f7ebb9 !important;
+  --rgb: 242, 220, 135 !important;
+  --motion-color: #dac67a !important;}
+[data-char="托马斯"] .custom-nvn-avatar-img {
+  background-image: url("https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/yingzhishi/longzetuomasi/normal.webp") !important;}
+[data-char="托马斯"] .custom-nvn-avatar-img::after { display: none !important;}
+[data-char="托马斯"][data-action^="脸红"] .custom-nvn-avatar-img { background-image: url("https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/yingzhishi/longzetuomasi/normal.webp") !important;}
+[data-char="托马斯"][data-action="通常"] .custom-nvn-avatar-img { background-image: url("https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/yingzhishi/longzetuomasi/normal.webp") !important;}
+
+/* 冰川露莉莴（樱之诗） */
+[data-char="冰川琉璃绪"] {
+  --main: #c092e8 !important;
+  --sub: #dac0f2 !important;
+  --rgb: 192, 146, 232 !important;
+  --motion-color: #ad83d1 !important;}
+[data-char="冰川琉璃绪"] .custom-nvn-avatar-img {
+  background-image: url("https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/yingzhishi/bingchuanluliwo/normal.webp") !important;
+  cursor: pointer !important;}
+[data-char="冰川琉璃绪"] .custom-nvn-avatar-popover { pointer-events: auto !important;}
+[data-char="冰川琉璃绪"] .custom-nvn-avatar-img::after { display: none !important;}
+[data-char="冰川琉璃绪"][data-action^="脸红"] .custom-nvn-avatar-img { background-image: url("https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/yingzhishi/bingchuanluliwo/normal.webp") !important;}
+[data-char="冰川琉璃绪"][data-action="通常"] .custom-nvn-avatar-img { background-image: url("https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/yingzhishi/bingchuanluliwo/normal.webp") !important;}
+[data-char="冰川琉璃绪"] .custom-nvn-portrait-full {
+  content: url("https://fastly.jsdelivr.net/gh/jianchi89/galworld-assets@main/assets/yingzhishi/bingchuanluliwo/full.webp") !important;}`;
 
   const LAYOUT_PATCH_CSS = `
 
