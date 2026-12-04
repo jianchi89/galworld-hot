@@ -3,7 +3,7 @@
 
   const MARKER = '[[GAL_OPENING]]';
   const SLOT = '__GALWORLD_TAVERN__';
-  const SCRIPT_VERSION = '3.64.0';
+  const SCRIPT_VERSION = '3.65.0';
   const WORK_TAGS = {
     fly: '[飞翔心]',
     sakura: '[樱之诗]',
@@ -403,10 +403,10 @@
         if (Array.isArray(all)) {
           const isGalPlotBookName = (n) => {
             const s = String(n || '');
-            return /Gal剧情世界书/i.test(s) || (/Gal世界/i.test(s) && /剧情世界书/.test(s));
+            return /Gal_55/i.test(s) || (/Gal_55/i.test(s) && /剧情世界书/.test(s));
           };
           const candidates = all.filter((n) => n !== res.primary && isGalPlotBookName(n))
-            .sort((a, b) => (/Gal剧情世界书/i.test(b) ? 1 : 0) - (/Gal剧情世界书/i.test(a) ? 1 : 0));
+            .sort((a, b) => (/Gal_55/i.test(b) ? 1 : 0) - (/Gal_55/i.test(a) ? 1 : 0));
           for (const cand of candidates) {
             const c = String(cand || '').trim();
             if (!c) continue;
@@ -17308,8 +17308,8 @@
     if (!aux || !aux.thAvailable || !aux.auxMissing) return '';
     const canBind = !!(aux.importedPlotBook && typeof fn('rebindCharWorldbooks') === 'function');
     const detail = aux.hasPlotInGlobal
-      ? '检测到剧情世界书当前开在全局世界书，建议改挂至角色卡的「附加知识书」以便随角色联动。'
-      : '未检测到角色卡绑定的「附加知识书（Gal剧情世界书）」，请在酒馆角色卡「世界书」设置 →「附加知识书」中开启《Gal剧情世界书》（如《托付心意的天空 · Gal世界 v 3.7.0 · 剧情世界书》）。';
+      ? '检测到剧情世界书当前开在全局世界书，建议改挂至角色卡的「附加知识书」以便随角色联动。手机端长按[角色卡]界面绿色的[世界书]圆圈按钮、或点击[角色卡]界面的[更多]→[连接到世界书]打开[附加知识书]界面载入。'
+      : '未检测到角色卡绑定的「附加知识书（Gal剧情世界书）」，请下载剧情世界书后，手机端长按[角色卡]界面绿色的[世界书]圆圈按钮、或点击[角色卡]界面的[更多]→[连接到世界书]打开[附加知识书]界面载入。';
     return '<div class="console-aux-warn">'
       + '<span class="console-aux-warn-ico">📚</span>'
       + '<div class="console-aux-warn-copy">'
