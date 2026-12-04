@@ -5128,10 +5128,10 @@ if (!cgs.length) return;
           if (Array.isArray(allNames)) {
             const isGalPlotBookName = function (n) {
               var s = String(n || '');
-              return /Gal剧情世界书/i.test(s) || (/Gal世界/i.test(s) && /剧情世界书/.test(s));
+              return /Gal_55/i.test(s) || (/Gal世界/i.test(s) && /剧情世界书/.test(s));
             };
             const candidates = allNames.filter(function (n) { return n !== aux.primary && isGalPlotBookName(n); })
-              .sort(function (a, b) { return (/Gal剧情世界书/i.test(b) ? 1 : 0) - (/Gal剧情世界书/i.test(a) ? 1 : 0); });
+              .sort(function (a, b) { return (/Gal_55/i.test(b) ? 1 : 0) - (/Gal_55/i.test(a) ? 1 : 0); });
             for (let i = 0; i < candidates.length; i++) {
               const cand = String(candidates[i] || '').trim();
               if (!cand) continue;
