@@ -640,10 +640,353 @@
 .gw-sid-ribbon b { font-family: var(--font-display); font-size: 14px; letter-spacing: .08em; display: flex; align-items: center; gap: 7px; }
 .gw-sid-ribbon span { font-family: var(--font-mono); font-size: 10px; opacity: .92; }
 
-.gw-sid-body { padding: 13px; display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 13px; align-items: center; }
-.gw-sid-photo { width: 104px; height: 132px; border-radius: 8px; overflow: hidden; border: 2px solid rgba(var(--cb-rgb), .45); background: var(--surface-3); position: relative; }
-.gw-sid-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 15%; }
-.gw-sid-seal { position: absolute; right: 4px; bottom: 4px; width: 32px; height: 32px; border-radius: 50%; border: 1.5px solid var(--cb-main); color: var(--cb-tone); display: grid; place-items: center; font-family: var(--font-display); font-size: 8.5px; font-weight: 700; transform: rotate(-14deg); background: var(--surface-1); }
+/* ══════════════════════════════════════════════════════════════════
+ * 🎓 学生证双体系设计：
+ *   A. 本校/他国校区：左侧实体 PVC 校园 IC 卡 + 右侧教务档案副卡
+ *   B. 中国校区：暗朱红硬壳鎏金包边 · 左右对开宣纸折页《学生证》
+ * ══════════════════════════════════════════════════════════════════ */
+
+/* ── A. 实体 PVC 校园 IC 卡 + 教务副卡（默认本校 & 其他国家校区） ── */
+.gw-sid-ic-deck {
+  --ic-rgb: 166, 79, 104;
+  --ic-head: linear-gradient(108deg, #98455d 0%, #b46179 58%, #85384f 100%);
+  --ic-head-txt: #fff9f4;
+  --ic-trim: #e2c29d;
+  --ic-surface: radial-gradient(circle at 86% 18%, rgba(166, 79, 104, .12), transparent 46%),
+                radial-gradient(circle at 12% 90%, rgba(210, 170, 125, .14), transparent 44%),
+                linear-gradient(150deg, #fffdf9 0%, #f8efe6 100%);
+  --ic-accent: #8f3d55;
+  --ic-lbl: rgba(112, 62, 76, .76);
+  --ic-line: rgba(166, 79, 104, .20);
+  --ic-border: rgba(166, 79, 104, .36);
+  display: grid; grid-template-columns: minmax(0, 1.32fr) minmax(0, 0.92fr);
+  gap: 12px; align-items: stretch;
+}
+.krs-status-root.krs-dark .gw-sid-ic-deck {
+  --ic-head: linear-gradient(108deg, #6b2b3f 0%, #873a52 58%, #542030 100%);
+  --ic-surface: radial-gradient(circle at 86% 18%, rgba(255, 146, 168, .10), transparent 48%),
+                linear-gradient(150deg, #1b1724 0%, #12111b 100%);
+  --ic-accent: #f3a6b8;
+  --ic-lbl: rgba(235, 198, 206, .66);
+  --ic-line: rgba(243, 166, 184, .18);
+  --ic-border: rgba(243, 166, 184, .30);
+}
+
+/* 🌍 其他国家校区：牛津深蓝 + 香槟金 */
+.gw-sid-ic-deck.theme-intl {
+  --ic-rgb: 42, 70, 112;
+  --ic-head: linear-gradient(108deg, #1b3152 0%, #2c4a75 56%, #14253f 100%);
+  --ic-head-txt: #f5e9cf;
+  --ic-trim: #c9a65d;
+  --ic-surface: radial-gradient(circle at 86% 18%, rgba(42, 70, 112, .11), transparent 48%),
+                radial-gradient(circle at 12% 90%, rgba(201, 166, 93, .13), transparent 46%),
+                linear-gradient(150deg, #fafcff 0%, #eef2f8 100%);
+  --ic-accent: #24406b;
+  --ic-lbl: #6e5b32;
+  --ic-line: rgba(42, 70, 112, .20);
+  --ic-border: rgba(42, 70, 112, .38);
+}
+.krs-status-root.krs-dark .gw-sid-ic-deck.theme-intl {
+  --ic-head: linear-gradient(108deg, #122038 0%, #1f3659 56%, #0d1729 100%);
+  --ic-surface: radial-gradient(circle at 86% 18%, rgba(135, 174, 240, .10), transparent 48%),
+                linear-gradient(150deg, #111826 0%, #0b101b 100%);
+  --ic-accent: #a6c4f5;
+  --ic-lbl: #d6b673;
+  --ic-line: rgba(166, 196, 245, .18);
+  --ic-border: rgba(201, 166, 93, .34);
+}
+
+.gw-ic-card {
+  position: relative; overflow: hidden; border-radius: 15px;
+  background: var(--ic-surface); border: 1.5px solid var(--ic-border);
+  box-shadow: 0 12px 26px rgba(32, 16, 24, .12), inset 0 1px 0 rgba(255, 255, 255, .65);
+  display: flex; flex-direction: column; justify-content: space-between;
+}
+.krs-status-root.krs-dark .gw-ic-card {
+  box-shadow: 0 12px 28px rgba(0, 0, 0, .42), inset 0 1px 0 rgba(255, 255, 255, .07);
+}
+.gw-ic-card::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: repeating-linear-gradient(135deg, rgba(var(--ic-rgb), .024) 0 1px, transparent 1px 10px);
+}
+.gw-ic-top {
+  position: relative; z-index: 1;
+  background: var(--ic-head); color: var(--ic-head-txt);
+  border-bottom: 2px solid var(--ic-trim);
+  padding: 9px 14px; display: flex; align-items: center; justify-content: space-between; gap: 8px;
+}
+.gw-ic-brand { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.gw-ic-crest {
+  width: 26px; height: 26px; border-radius: 50%; flex-shrink: 0;
+  border: 1.2px solid var(--ic-trim); background: rgba(255, 255, 255, .12);
+  display: grid; place-items: center; font-size: 13px;
+}
+.gw-ic-titles { display: flex; flex-direction: column; min-width: 0; }
+.gw-ic-school {
+  font-family: var(--font-display); font-size: 13.5px; font-weight: 700; letter-spacing: .07em;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.gw-ic-sub { font-family: var(--font-mono); font-size: 8.5px; letter-spacing: .12em; opacity: .85; }
+.gw-ic-tag {
+  font-size: 9.5px; font-weight: 700; letter-spacing: .08em; flex-shrink: 0;
+  padding: 2px 8px; border-radius: 99px;
+  border: 1px solid var(--ic-trim); background: rgba(0, 0, 0, .18); color: var(--ic-head-txt);
+}
+
+.gw-ic-body {
+  position: relative; z-index: 1;
+  padding: 14px 14px 12px; display: grid; grid-template-columns: 98px minmax(0, 1fr);
+  gap: 13px; align-items: center; flex: 1;
+}
+.gw-ic-photo-col { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.gw-ic-photo {
+  width: 98px; height: 126px; padding: 3px; border-radius: 7px;
+  background: #fffdf9; border: 1.5px solid var(--ic-border);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, .12); position: relative;
+}
+.krs-status-root.krs-dark .gw-ic-photo { background: #26202c; }
+.gw-ic-photo img { width: 100%; height: 100%; border-radius: 4px; object-fit: cover; object-position: center 15%; display: block; }
+.gw-ic-seal {
+  position: absolute; right: -5px; bottom: -5px; width: 34px; height: 34px; border-radius: 50%;
+  border: 1.5px double var(--ic-accent); color: var(--ic-accent);
+  background: rgba(255, 252, 247, .88);
+  display: grid; place-items: center; text-align: center; line-height: 1.05;
+  font-family: var(--font-display); font-size: 8px; font-weight: 800;
+  transform: rotate(-14deg); pointer-events: none;
+}
+.krs-status-root.krs-dark .gw-ic-seal { background: rgba(24, 18, 28, .88); }
+.gw-ic-valid {
+  font-size: 9px; font-weight: 700; letter-spacing: .06em; padding: 1.5px 8px; border-radius: 99px;
+  background: rgba(var(--ic-rgb), .12); color: var(--ic-accent); border: 1px solid var(--ic-line);
+}
+
+.gw-ic-info { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.gw-ic-name-row {
+  display: flex; align-items: flex-start; justify-content: space-between; gap: 8px;
+  padding-bottom: 6px; border-bottom: 1.5px solid var(--ic-line);
+}
+.gw-ic-name-box { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+.gw-ic-lbl { font-size: 9.5px; font-weight: 700; color: var(--ic-lbl); letter-spacing: .06em; }
+.gw-ic-name { font-family: var(--font-display); font-size: 18px; font-weight: 700; color: var(--paper); line-height: 1.2; }
+
+/* 拟真金属智能 IC 芯片 */
+.gw-ic-chip {
+  width: 36px; height: 26px; border-radius: 5px; flex-shrink: 0; position: relative; overflow: hidden;
+  background: linear-gradient(135deg, #ead6a4 0%, #c8a35a 48%, #e4cf96 100%);
+  border: 1px solid rgba(132, 98, 38, .55);
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, .65), 0 1px 3px rgba(0, 0, 0, .14);
+}
+.gw-ic-chip::before {
+  content: ""; position: absolute; inset: 4px 10px;
+  border-left: 1px solid rgba(112, 82, 30, .42); border-right: 1px solid rgba(112, 82, 30, .42);
+}
+.gw-ic-chip::after {
+  content: ""; position: absolute; left: 0; right: 0; top: 8px; bottom: 8px;
+  border-top: 1px solid rgba(112, 82, 30, .42); border-bottom: 1px solid rgba(112, 82, 30, .42);
+}
+
+.gw-ic-meta-grid { display: grid; grid-template-columns: .78fr 1.22fr; gap: 8px; }
+.gw-ic-field {
+  padding-bottom: 5px; border-bottom: 1px dashed var(--ic-line);
+  display: flex; flex-direction: column; gap: 2px; min-width: 0;
+}
+.gw-ic-val { font-size: 12.5px; color: var(--paper); line-height: 1.35; word-break: break-word; }
+.gw-ic-val.accent { font-weight: 700; color: var(--ic-accent); font-size: 13px; }
+
+.gw-ic-foot {
+  position: relative; z-index: 1;
+  padding: 7px 14px; background: rgba(var(--ic-rgb), .07); border-top: 1px solid var(--ic-line);
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  font-family: var(--font-mono); font-size: 9.5px; color: var(--ic-lbl);
+}
+.gw-sid-barcode {
+  width: 74px; height: 13px; border-radius: 2px; opacity: .55; flex-shrink: 0;
+  background: repeating-linear-gradient(90deg,
+    currentColor 0 2px, transparent 2px 4px,
+    currentColor 4px 5px, transparent 5px 7px,
+    currentColor 7px 10px, transparent 10px 12px,
+    currentColor 12px 13px, transparent 13px 16px);
+}
+
+/* 右侧教务档案副卡 */
+.gw-ic-memo {
+  border-radius: 15px; background: var(--surface-1); border: 1px solid var(--ic-border);
+  padding: 11px 13px; display: flex; flex-direction: column; gap: 8px; min-width: 0;
+}
+.gw-ic-memo-head {
+  display: flex; align-items: center; justify-content: space-between;
+  padding-bottom: 6px; border-bottom: 1px dashed var(--ic-line);
+}
+.gw-ic-memo-head b { font-family: var(--font-display); font-size: 12.5px; color: var(--ic-accent); letter-spacing: .06em; }
+.gw-ic-memo-head span { font-family: var(--font-mono); font-size: 8.5px; color: var(--muted-2); letter-spacing: .1em; }
+.gw-ic-memo-item {
+  background: rgba(var(--ic-rgb), .05); border: 1px solid var(--ic-line);
+  border-left: 3px solid var(--ic-trim); border-radius: 9px;
+  padding: 7px 10px; display: flex; flex-direction: column; gap: 3px;
+}
+.gw-ic-memo-item.is-repute { border-left-color: var(--ic-accent); }
+.gw-ic-memo-item.is-exam {
+  background: linear-gradient(120deg, rgba(var(--ic-rgb), .12), rgba(var(--ic-rgb), .03));
+  border-style: dashed; border-left-style: solid; border-left-color: var(--ic-accent);
+  margin-top: auto;
+}
+.gw-ic-memo-val { font-size: 12px; color: var(--paper); line-height: 1.5; word-break: break-word; }
+.gw-ic-memo-item.is-repute .gw-ic-memo-val { font-family: var(--font-display); font-style: italic; }
+.gw-ic-memo-item.is-exam .gw-ic-memo-val { font-weight: 700; color: var(--ic-accent); font-family: var(--font-mono); }
+
+/* ── B. 🇨🇳 中国校区：暗朱红硬壳鎏金包边 · 左右对开折页《学生证》 ── */
+.gw-cn-booklet {
+  --cn-cover: linear-gradient(135deg, #641920 0%, #7f242c 48%, #4f1218 100%);
+  --cn-gold: #c69d52;
+  --cn-gold-soft: rgba(198, 157, 82, .45);
+  --cn-paper: linear-gradient(175deg, #fcf7ed 0%, #f5ecdc 100%);
+  --cn-ink: #2a1c1d;
+  --cn-crimson: #7c222a;
+  --cn-bronze: #8b6729;
+  --cn-rule: rgba(162, 122, 58, .34);
+  --cn-seal: #a8282f;
+  --cn-tint: rgba(124, 34, 42, .055);
+
+  padding: 8px; border-radius: 16px;
+  background: var(--cn-cover);
+  border: 1.5px solid var(--cn-gold);
+  box-shadow: 0 12px 28px rgba(58, 16, 20, .24), inset 0 0 0 1px rgba(255, 232, 185, .22);
+}
+.krs-status-root.krs-dark .gw-cn-booklet {
+  --cn-cover: linear-gradient(135deg, #431015 0%, #5b1820 48%, #340b10 100%);
+  --cn-gold: #cca45a;
+  --cn-gold-soft: rgba(204, 164, 90, .36);
+  --cn-paper: linear-gradient(175deg, #1d1215 0%, #150d10 100%);
+  --cn-ink: #f3ebe0;
+  --cn-crimson: #e39299;
+  --cn-bronze: #d6b16a;
+  --cn-rule: rgba(204, 164, 90, .24);
+  --cn-seal: #d45b62;
+  --cn-tint: rgba(204, 164, 90, .07);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, .50), inset 0 0 0 1px rgba(204, 164, 90, .18);
+}
+
+.gw-cn-spread {
+  position: relative; display: grid; grid-template-columns: 1fr 1fr;
+  background: var(--cn-paper); border-radius: 10px; overflow: hidden;
+  border: 1px solid var(--cn-gold-soft);
+}
+/* 拟真中缝折痕阴影 */
+.gw-cn-spread::after {
+  content: ""; position: absolute; top: 0; bottom: 0; left: 50%; width: 22px;
+  transform: translateX(-50%); pointer-events: none; z-index: 3;
+  background: linear-gradient(90deg, transparent 0%, rgba(45, 18, 20, .12) 45%, rgba(28, 10, 12, .22) 50%, rgba(45, 18, 20, .10) 56%, transparent 100%);
+}
+.krs-status-root.krs-dark .gw-cn-spread::after {
+  background: linear-gradient(90deg, transparent 0%, rgba(0, 0, 0, .28) 45%, rgba(0, 0, 0, .52) 50%, rgba(0, 0, 0, .24) 56%, transparent 100%);
+}
+
+.gw-cn-page {
+  position: relative; padding: 14px 18px 12px;
+  display: flex; flex-direction: column; gap: 10px; min-width: 0;
+}
+.gw-cn-page-left { padding-right: 22px; }
+.gw-cn-page-right { padding-left: 22px; }
+
+/* 内页中式双线金框 */
+.gw-cn-page::before {
+  content: ""; position: absolute; inset: 6px; border-radius: 6px; pointer-events: none;
+  border: 1px solid var(--cn-rule);
+  box-shadow: inset 0 0 0 2px transparent, inset 0 0 0 3px rgba(198, 157, 82, .14);
+}
+.gw-cn-page > * { position: relative; z-index: 1; }
+
+.gw-cn-banner {
+  text-align: center; padding-bottom: 8px;
+  border-bottom: 1.5px double var(--cn-gold);
+  display: flex; flex-direction: column; align-items: center; gap: 3px;
+}
+.gw-cn-univ {
+  font-family: var(--font-display); font-size: 16px; font-weight: 700;
+  color: var(--cn-crimson); letter-spacing: .16em;
+}
+.gw-cn-doc-row { display: inline-flex; align-items: center; gap: 8px; }
+.gw-cn-doc-title {
+  font-family: var(--font-display); font-size: 12px; font-weight: 700;
+  letter-spacing: .42em; padding-left: .42em; color: var(--cn-bronze);
+}
+.gw-cn-campus-chip {
+  font-family: var(--font-display); font-size: 10px; font-weight: 700;
+  padding: 1px 8px; border-radius: 3px;
+  background: linear-gradient(100deg, #741e26, #8f2932); color: #f6e3bc;
+  border: 1px solid var(--cn-gold); letter-spacing: .08em;
+}
+.krs-status-root.krs-dark .gw-cn-campus-chip { background: linear-gradient(100deg, #54161c, #6d1f27); }
+
+.gw-cn-id-top { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 13px; align-items: center; }
+.gw-cn-photo-box {
+  width: 92px; height: 118px; padding: 3px; border-radius: 4px;
+  background: #fffdf8; border: 1.5px solid var(--cn-gold);
+  box-shadow: 0 3px 10px rgba(45, 16, 18, .14); position: relative;
+}
+.krs-status-root.krs-dark .gw-cn-photo-box { background: #26181c; }
+.gw-cn-photo-box img { width: 100%; height: 100%; object-fit: cover; object-position: center 15%; display: block; border-radius: 2px; }
+
+/* 中式官方红章（五角星 + 环章感） */
+.gw-cn-stamp {
+  position: absolute; right: -10px; bottom: -8px; width: 46px; height: 46px; border-radius: 50%;
+  border: 2px double var(--cn-seal); color: var(--cn-seal);
+  background: rgba(252, 247, 237, .82);
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  font-family: var(--font-display); font-size: 8px; font-weight: 800; line-height: 1.05;
+  transform: rotate(-15deg); pointer-events: none;
+  box-shadow: inset 0 0 0 1px rgba(168, 40, 47, .24);
+}
+.gw-cn-stamp i { font-style: normal; font-size: 9px; line-height: 1; margin-bottom: 1px; }
+.krs-status-root.krs-dark .gw-cn-stamp { background: rgba(28, 17, 20, .86); }
+
+.gw-cn-table { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.gw-cn-tr {
+  display: flex; align-items: baseline; gap: 8px;
+  padding: 3px 2px 4px; border-bottom: 1px solid var(--cn-rule);
+}
+.gw-cn-th {
+  font-family: var(--font-display); font-size: 11px; font-weight: 700;
+  color: var(--cn-bronze); letter-spacing: .12em; flex-shrink: 0; min-width: 52px;
+}
+.gw-cn-td { font-size: 13px; color: var(--cn-ink); line-height: 1.4; word-break: break-word; min-width: 0; flex: 1; }
+.gw-cn-td.is-name { font-family: var(--font-display); font-size: 17px; font-weight: 700; letter-spacing: .08em; }
+.gw-cn-td.is-crimson { font-weight: 700; color: var(--cn-crimson); }
+
+.gw-cn-left-extra { display: flex; flex-direction: column; gap: 5px; }
+.gw-cn-page-foot {
+  margin-top: auto; padding-top: 6px; border-top: 1px solid var(--cn-rule);
+  display: flex; align-items: center; justify-content: space-between;
+  font-family: var(--font-display); font-size: 10px; color: var(--cn-bronze); letter-spacing: .08em;
+}
+
+/* 右页：教务注册与考评页 */
+.gw-cn-rhead {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  padding-bottom: 7px; border-bottom: 1.5px double var(--cn-gold);
+}
+.gw-cn-rhead b {
+  font-family: var(--font-display); font-size: 14px; font-weight: 700;
+  color: var(--cn-crimson); letter-spacing: .16em;
+}
+.gw-cn-reg-seal {
+  font-family: var(--font-display); font-size: 9.5px; font-weight: 700; letter-spacing: .06em;
+  color: var(--cn-seal); border: 1.5px solid var(--cn-seal); border-radius: 4px;
+  padding: 1.5px 7px; transform: rotate(-4deg); background: var(--cn-tint);
+}
+.gw-cn-rbox {
+  background: var(--cn-tint); border: 1px solid var(--cn-rule);
+  border-left: 3px solid var(--cn-gold); border-radius: 6px;
+  padding: 7px 10px; display: flex; flex-direction: column; gap: 3px;
+}
+.gw-cn-rbox.is-exam {
+  border-left-color: var(--cn-seal);
+  background: linear-gradient(120deg, rgba(124, 34, 42, .10), rgba(198, 157, 82, .06));
+}
+.gw-cn-rlbl { font-family: var(--font-display); font-size: 10.5px; font-weight: 700; color: var(--cn-bronze); letter-spacing: .08em; }
+.gw-cn-rval { font-size: 12.5px; color: var(--cn-ink); line-height: 1.52; word-break: break-word; }
+.gw-cn-rbox.is-repute .gw-cn-rval { font-family: var(--font-display); }
+.gw-cn-rbox.is-exam .gw-cn-rval { font-weight: 700; color: var(--cn-crimson); }
 
 .gw-cb-inner { padding: 12px 14px; display: flex; flex-direction: column; gap: 9px; }
 .krs-career-fields-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(195px, 1fr)); gap: 8px; }
@@ -1594,11 +1937,33 @@
   .gw-id-card { padding: 10px 12px !important; }
   .gw-sid-ribbon { flex-wrap: wrap !important; padding: 7px 10px !important; gap: 4px !important; }
   .gw-sid-ribbon b { font-size: 12.5px !important; }
-  .gw-sid-body {
-    display: flex !important; flex-direction: column !important;
-    padding: 10px !important; gap: 10px !important; align-items: stretch !important;
+  .gw-sid-ic-deck { grid-template-columns: 1fr !important; gap: 9px !important; }
+  .gw-ic-top { padding: 8px 11px !important; }
+  .gw-ic-school { font-size: 12.5px !important; }
+  .gw-ic-body { grid-template-columns: 80px minmax(0, 1fr) !important; gap: 10px !important; padding: 11px !important; }
+  .gw-ic-photo { width: 80px !important; height: 104px !important; }
+  .gw-ic-seal { width: 28px !important; height: 28px !important; font-size: 7px !important; }
+  .gw-ic-name { font-size: 15.5px !important; }
+  .gw-ic-chip { width: 30px !important; height: 22px !important; }
+  .gw-ic-meta-grid { grid-template-columns: 1fr 1fr !important; gap: 6px !important; }
+  .gw-ic-val { font-size: 11.5px !important; }
+  .gw-ic-foot { padding: 6px 11px !important; font-size: 9px !important; }
+  .gw-sid-barcode { width: 54px !important; height: 11px !important; }
+
+  .gw-cn-booklet { padding: 6px !important; border-radius: 13px !important; }
+  .gw-cn-spread { grid-template-columns: 1fr !important; }
+  .gw-cn-spread::after {
+    top: auto !important; left: 0 !important; right: 0 !important; bottom: auto !important;
+    width: 100% !important; height: 1px !important; transform: none !important; display: none !important;
   }
-  .gw-sid-photo { width: 88px !important; height: 112px !important; margin: 0 auto !important; }
+  .gw-cn-page { padding: 13px 14px !important; }
+  .gw-cn-page-left { padding-right: 14px !important; border-bottom: 2px dashed var(--cn-gold-soft); }
+  .gw-cn-page-right { padding-left: 14px !important; }
+  .gw-cn-id-top { grid-template-columns: 78px minmax(0, 1fr) !important; gap: 10px !important; }
+  .gw-cn-photo-box { width: 78px !important; height: 102px !important; }
+  .gw-cn-stamp { width: 38px !important; height: 38px !important; font-size: 7px !important; right: -6px !important; bottom: -6px !important; }
+  .gw-cn-td.is-name { font-size: 15px !important; }
+  .gw-cn-td, .gw-cn-rval { font-size: 12px !important; }
   .krs-career-fields-grid, .krs-build-blocks-grid, .krs-hero-career-preview {
     grid-template-columns: 1fr !important; width: 100% !important; min-width: 0 !important;
   }
@@ -3058,6 +3423,7 @@
     CAST_ART[name] = { normal, stage, outfits, work: wName, works: wName ? [wName] : [], cgs };
   });
 
+  //角色名替换
   const CAST_ALIASES = {
     "黑萤": "水无月萤",
     "瑞木信": "深山瑞希",
@@ -3104,7 +3470,10 @@
     "蕾娜": "蕾娜·列支敦瑙尔",
     "琉莉": "樱庭·维多利亚·琉莉",
     "胧白": "胧白·河马·金刚石",
-    "凯莉": "凯莉·古兰瑟留斯"
+    "凯莉": "凯莉·古兰瑟留斯",
+    "高楯奥莉叶": "奥莉叶·卢瓦克",
+    "高楯·奥莉叶": "奥莉叶·卢瓦克",
+    "高盾奥莉叶": "奥莉叶·卢瓦克"
   };
 
   /* 姓名匹配：支持全名、别名、欧美名分隔符容错（·/・/./空格）及简称自动匹配 */
@@ -4005,33 +4374,201 @@
         const icon = getCareerIcon(curA['类型'], activeAssetName);
 
         if (cCat === '学生卡') {
-          aStage.innerHTML = `
-            <div class="gw-student-id-card">
-              <div class="gw-sid-ribbon">
-                <b>🎓 雲ノ下連合学園 · 学生証 / STUDENT ID CARD</b>
-                <span>NO. 2018-KMM-${pad(activeAssetName.length * 17)}</span>
+          const schoolRaw = String(curA['所属学校'] || '云下学园').trim();
+          const detectText = schoolRaw + ' ' + String(activeAssetName || '');
+          const worldYearMatch = String(safeGet(sd, '世界.日期', '2018')).match(/(\d{4})/);
+          const cardYear = worldYearMatch ? worldYearMatch[1] : '2018';
+          const cnYear = cardYear.replace(/\d/g, d => '〇一二三四五六七八九'[d]);
+          const schoolParts = schoolRaw.split(/[·・\-—／/]/).map(s => s.trim()).filter(Boolean);
+          const schoolMain = schoolParts[0] || schoolRaw;
+          const schoolSub = schoolParts.slice(1).join(' · ');
+          const SID_STD_KEYS = new Set(['类型', '规模', '所属学校', '年级', '校内身份', '成绩与能力', '校内风评', '下次考试时间', '学号']);
+          const extraKeys = Object.keys(curA).filter(k => !SID_STD_KEYS.has(k) && curA[k] !== '' && curA[k] !== null && curA[k] !== undefined);
+
+          // 仅检测国家名：中国校区走独立「暗红鎏金对开折页学生证」，其他国家走海外深蓝金 IC 卡，默认本校走绯樱 IC 卡
+          const isCN = /中国|中华/.test(detectText);
+          const countryHit = !isCN && detectText.match(/法国|英国|美国|德国|俄罗斯|俄国|加拿大|澳大利亚|瑞士|意大利|西班牙|韩国|新加坡|奥地利|荷兰|瑞典|新西兰/);
+
+          if (isCN) {
+            const cnSerial = curA['学号'] ? String(curA['学号']) : `${cardYear}04${pad(activeAssetName.length * 17)}`;
+            const extraCnHtml = extraKeys.map(k => `
+              <div class="gw-cn-rbox">
+                <span class="gw-cn-rlbl">${escHtml(k)}</span>
+                <div class="gw-cn-rval" data-krs-edit="${basePath}.${k}" data-krs-label="${activeAssetName} · ${k}" data-krs-type="textarea">${escHtml(curA[k])}</div>
               </div>
-              <div class="gw-sid-body">
-                <div class="gw-sid-photo">
-                  <img src="${escHtml(krsHeroAvatar(uName))}" alt="">
-                  <div class="gw-sid-seal">学籍<br>认证</div>
-                </div>
-                <div class="krs-career-fields-grid" style="flex:1;">
-                  <div class="krs-cf-card">
-                    <span class="krs-cf-lbl">🏫 所属学校 / 子校园</span>
-                    <div class="krs-cf-val" style="font-weight:700;color:var(--rose-deep);" data-krs-edit="${basePath}.所属学校" data-krs-label="所属学校">${escHtml(curA['所属学校'] || '云下学园')}</div>
+            `).join('');
+
+            aStage.innerHTML = `
+              <div class="gw-cn-booklet">
+                <div class="gw-cn-spread">
+                  <div class="gw-cn-page gw-cn-page-left">
+                    <div class="gw-cn-banner">
+                      <span class="gw-cn-univ">${escHtml(schoolMain)}</span>
+                      <div class="gw-cn-doc-row">
+                        <span class="gw-cn-doc-title">学生证</span>
+                        <span class="gw-cn-campus-chip">${escHtml(schoolSub || '中国校区')}</span>
+                      </div>
+                    </div>
+
+                    <div class="gw-cn-id-top">
+                      <div class="gw-cn-photo-box">
+                        <img src="${escHtml(krsHeroAvatar(uName))}" alt="">
+                        <div class="gw-cn-stamp"><i>★</i><span>学籍<br>专用</span></div>
+                      </div>
+                      <div class="gw-cn-table">
+                        <div class="gw-cn-tr">
+                          <span class="gw-cn-th">姓　名</span>
+                          <span class="gw-cn-td is-name" data-krs-edit="user.称呼" data-krs-label="主角称呼">${escHtml(uName)}</span>
+                        </div>
+                        <div class="gw-cn-tr">
+                          <span class="gw-cn-th">年　级</span>
+                          <span class="gw-cn-td" data-krs-edit="${basePath}.年级" data-krs-label="年级">${escHtml(curA['年级'] || '在读')}</span>
+                        </div>
+                        <div class="gw-cn-tr">
+                          <span class="gw-cn-th">学　号</span>
+                          <span class="gw-cn-td" data-krs-edit="${basePath}.学号" data-krs-label="学号">${escHtml(cnSerial)}</span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="gw-cn-left-extra">
+                      <div class="gw-cn-tr">
+                        <span class="gw-cn-th">所属校区</span>
+                        <span class="gw-cn-td is-crimson" data-krs-edit="${basePath}.所属学校" data-krs-label="所属学校">${escHtml(schoolRaw)}</span>
+                      </div>
+                      <div class="gw-cn-tr">
+                        <span class="gw-cn-th">校内身份</span>
+                        <span class="gw-cn-td" data-krs-edit="${basePath}.校内身份" data-krs-label="校内身份">${escHtml(curA['校内身份'] || '在校生')}</span>
+                      </div>
+                    </div>
+
+                    <div class="gw-cn-page-foot">
+                      <span>${escHtml(schoolMain)}教务处制</span>
+                      <span>状态：在读有效</span>
+                    </div>
                   </div>
-                  <div class="krs-cf-card">
-                    <span class="krs-cf-lbl">🎗️ 学年与校内身份</span>
-                    <div class="krs-cf-val" data-krs-edit="${basePath}.校内身份" data-krs-label="校内身份">${escHtml((curA['年级'] ? curA['年级'] + ' · ' : '') + (curA['校内身份'] || '在校生'))}</div>
+
+                  <div class="gw-cn-page gw-cn-page-right">
+                    <div class="gw-cn-rhead">
+                      <b>学籍注册与教务纪要</b>
+                      <span class="gw-cn-reg-seal">${cnYear}学年 · 已注册</span>
+                    </div>
+
+                    <div class="gw-cn-rbox">
+                      <span class="gw-cn-rlbl">一、学业与能力评定</span>
+                      <div class="gw-cn-rval" data-krs-edit="${basePath}.成绩与能力" data-krs-label="${activeAssetName} · 成绩与能力" data-krs-type="textarea">${escHtml(curA['成绩与能力'] || '暂无测评记录')}</div>
+                    </div>
+
+                    <div class="gw-cn-rbox is-repute">
+                      <span class="gw-cn-rlbl">二、校园风评</span>
+                      <div class="gw-cn-rval" data-krs-edit="${basePath}.校内风评" data-krs-label="${activeAssetName} · 校内风评" data-krs-type="textarea">“${escHtml(curA['校内风评'] || '普通学生')}”</div>
+                    </div>
+
+                    <div class="gw-cn-rbox is-exam">
+                      <span class="gw-cn-rlbl">三、考务日程提醒</span>
+                      <div class="gw-cn-rval" data-krs-edit="${basePath}.下次考试时间" data-krs-label="${activeAssetName} · 下次考试时间">${escHtml(curA['下次考试时间'] || '未定')}</div>
+                    </div>
+
+                    ${extraCnHtml}
+
+                    <div class="gw-cn-page-foot">
+                      <span>仅限本人持用 · 妥善保管</span>
+                      <span>${cnYear}年印</span>
+                    </div>
                   </div>
-                  ${renderSmartCareerField(basePath, activeAssetName, '成绩与能力', curA['成绩与能力'] || '暂无测评记录')}
-                  ${renderSmartCareerField(basePath, activeAssetName, '校内风评', curA['校内风评'] || '普通学生')}
-                  ${renderSmartCareerField(basePath, activeAssetName, '下次考试时间', curA['下次考试时间'] || '未定')}
                 </div>
               </div>
-            </div>
-          `;
+            `;
+          } else {
+            const isIntl = !!countryHit;
+            const icSerial = curA['学号']
+              ? `NO. ${curA['学号']}`
+              : (isIntl ? `ID. ${cardYear}-INTL-${pad(activeAssetName.length * 17)}` : `NO. ${cardYear}-KMM-${pad(activeAssetName.length * 17)}`);
+            const extraIcHtml = extraKeys.map(k => `
+              <div class="gw-ic-memo-item">
+                <span class="gw-ic-lbl">${escHtml(k)}</span>
+                <div class="gw-ic-memo-val" data-krs-edit="${basePath}.${k}" data-krs-label="${activeAssetName} · ${k}" data-krs-type="textarea">${escHtml(curA[k])}</div>
+              </div>
+            `).join('');
+
+            aStage.innerHTML = `
+              <div class="gw-sid-ic-deck ${isIntl ? 'theme-intl' : ''}">
+                <div class="gw-ic-card">
+                  <div class="gw-ic-top">
+                    <div class="gw-ic-brand">
+                      <div class="gw-ic-crest">${isIntl ? '🌐' : '🎓'}</div>
+                      <div class="gw-ic-titles">
+                        <span class="gw-ic-school">${escHtml(isIntl ? `${schoolMain} · STUDENT ID` : '雲ノ下連合学園 · 学生証')}</span>
+                        <span class="gw-ic-sub">${escHtml(isIntl ? `${countryHit[0]} CAMPUS · OVERSEAS PASS` : 'KUMONOSHITA COMBINED ACADEMY')}</span>
+                      </div>
+                    </div>
+                    <span class="gw-ic-tag">${escHtml(isIntl ? `${countryHit[0]}校区` : 'STUDENT ID')}</span>
+                  </div>
+
+                  <div class="gw-ic-body">
+                    <div class="gw-ic-photo-col">
+                      <div class="gw-ic-photo">
+                        <img src="${escHtml(krsHeroAvatar(uName))}" alt="">
+                        <div class="gw-ic-seal">学籍<br>认证</div>
+                      </div>
+                      <span class="gw-ic-valid">${isIntl ? 'VALID · 在籍' : '在籍有效'}</span>
+                    </div>
+
+                    <div class="gw-ic-info">
+                      <div class="gw-ic-name-row">
+                        <div class="gw-ic-name-box">
+                          <span class="gw-ic-lbl">${isIntl ? 'NAME / 姓名' : '氏名 / 姓名'}</span>
+                          <span class="gw-ic-name" data-krs-edit="user.称呼" data-krs-label="主角称呼">${escHtml(uName)}</span>
+                        </div>
+                        <div class="gw-ic-chip" title="IC 校园卡芯片"></div>
+                      </div>
+
+                      <div class="gw-ic-meta-grid">
+                        <div class="gw-ic-field">
+                          <span class="gw-ic-lbl">学年</span>
+                          <span class="gw-ic-val" data-krs-edit="${basePath}.年级" data-krs-label="年级">${escHtml(curA['年级'] || '在读')}</span>
+                        </div>
+                        <div class="gw-ic-field">
+                          <span class="gw-ic-lbl">校内身份</span>
+                          <span class="gw-ic-val" data-krs-edit="${basePath}.校内身份" data-krs-label="校内身份">${escHtml(curA['校内身份'] || '在校生')}</span>
+                        </div>
+                      </div>
+
+                      <div class="gw-ic-field">
+                        <span class="gw-ic-lbl">所属学校 / 子校园</span>
+                        <span class="gw-ic-val accent" data-krs-edit="${basePath}.所属学校" data-krs-label="所属学校">${escHtml(schoolRaw)}</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="gw-ic-foot">
+                    <span data-krs-edit="${basePath}.学号" data-krs-label="学号">${escHtml(icSerial)}</span>
+                    <span class="gw-sid-barcode" aria-hidden="true"></span>
+                  </div>
+                </div>
+
+                <div class="gw-ic-memo">
+                  <div class="gw-ic-memo-head">
+                    <b>教务与校园档案</b>
+                    <span>ACADEMIC FILE</span>
+                  </div>
+                  <div class="gw-ic-memo-item">
+                    <span class="gw-ic-lbl">成绩与能力</span>
+                    <div class="gw-ic-memo-val" data-krs-edit="${basePath}.成绩与能力" data-krs-label="${activeAssetName} · 成绩与能力" data-krs-type="textarea">${escHtml(curA['成绩与能力'] || '暂无测评记录')}</div>
+                  </div>
+                  <div class="gw-ic-memo-item is-repute">
+                    <span class="gw-ic-lbl">校内风评</span>
+                    <div class="gw-ic-memo-val" data-krs-edit="${basePath}.校内风评" data-krs-label="${activeAssetName} · 校内风评" data-krs-type="textarea">“${escHtml(curA['校内风评'] || '普通学生')}”</div>
+                  </div>
+                  <div class="gw-ic-memo-item is-exam">
+                    <span class="gw-ic-lbl">下次考试时间</span>
+                    <div class="gw-ic-memo-val" data-krs-edit="${basePath}.下次考试时间" data-krs-label="${activeAssetName} · 下次考试时间">${escHtml(curA['下次考试时间'] || '未定')}</div>
+                  </div>
+                  ${extraIcHtml}
+                </div>
+              </div>
+            `;
+          }
         } else {
           const MEMBER_KEYS = ['社团成员', '成员', '住客', '分配', '同僚与下属', '门下侍从'];
           const SEQ_KEYS = ['建设序列', '技能序列'];
