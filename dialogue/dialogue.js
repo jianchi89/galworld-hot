@@ -1,7 +1,7 @@
 (async function () {
   'use strict';
 
-  const VERSION  = '2.6.10';
+  const VERSION  = '2.6.50';
   /* 【2.4.23】图全部改为 GitHub 图库绝对链接；新增 10 部作品 81 人；脸红改为独立叠加层。 */
   /* ⚠ 卡里还挂着「对白美化·CSS注入器 v2.4.0」时，它也用 nvn-dialogue-theme-css 这个 id，
    两边会互相删掉对方的 <style>（谁后跑谁赢，两秒一换）。所以这里改名，互不干扰。 */
@@ -1667,6 +1667,75 @@
     mkChar('神挂由岐奈', 'yuxiangweilai/shenguayouqinai', '#e2a178', 'h a s p u g t', 1, 'uniform.webp'),
     mkChar('神挂莳奈', 'yuxiangweilai/shenguashinai', '#e5c076', 'h a s p u g t', 1, 'uniform.webp'),
     mkChar('菲列斯', 'yuxiangweilai/feiliesi', '#92b6e7', '', 0, ''),
+
+    /* ============================== 国产新 8 部（51 人） ============================== */
+
+    /* 高考恋爱一百天 */
+    mkChar('乔伊', 'gaokao/qiaoyi', '#38b87d', '', 0, ''),
+    mkChar('娜薇拉', 'gaokao/naweila', '#52bcf2', '', 0, 'outfit1.webp'),
+    mkChar('曲琪', 'gaokao/quqi', '#be7ee6', 'a s p u', 1, 'uniform.webp'),
+    mkChar('木馨', 'gaokao/muxin', '#e38f52', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('梅秀云', 'gaokao/meixiuyun', '#c49370', '', 0, ''),
+    mkChar('罗小涵', 'gaokao/luoxiaohan', '#648be3', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('魏通', 'gaokao/weitong', '#e69c55', '', 0, ''),
+
+    /* 狐姬 */
+    mkChar('丽娅', 'huji/liya', '#a562e6', 'h a s p g t k', 1, 'uniform.webp'),
+    mkChar('茉莉', 'huji/moli', '#f0cc6c', 'h a s p u g t', 1, 'uniform.webp'),
+
+    /* 镜花水月 */
+    mkChar('戴子玲', 'jinghuashuiyue/daiziling', '#f2ba74', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('秦梦瑶', 'jinghuashuiyue/qinmengyao', '#8d6ae6', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('翟守义', 'jinghuashuiyue/dishouyi', '#c97b50', '', 0, ''),
+    mkChar('翟田', 'jinghuashuiyue/ditian', '#de6a52', '', 0, ''),
+    mkChar('邵晓雅', 'jinghuashuiyue/shaoxiaoya', '#829fd4', 'h a s p u g t k', 1, 'uniform.webp'),
+
+    /* 泡沫冬景 */
+    mkChar('佐仓诗织', 'paomodongjing/zuocangshizhi', '#e6725a', 'h a s p u', 1, 'outfit1.webp'),
+    mkChar('景萧然', 'paomodongjing/jingxiaoran', '#7092d9', '', 0, ''),
+    mkChar('樱井栞奈', 'paomodongjing/yingjingkannai', '#d47d53', 'h a s p u t k', 1, 'outfit1.webp'),
+    mkChar('樱井绘美', 'paomodongjing/yingjinghuimei', '#db8556', 'h a s p u g t k', 1, ''),
+    mkChar('江小墨', 'paomodongjing/jiangxiaomo', '#c27858', '', 0, ''),
+
+    /* 三色绘恋 */
+    mkChar('丁雨桐', 'sansehuilian/dingyutong', '#de8a52', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar('墨小菊', 'sansehuilian/moxiaoju', '#eba865', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('墨长庚', 'sansehuilian/mochanggeng', '#d6844f', '', 0, ''),
+    mkChar('文绉', 'sansehuilian/wenzhou', '#7c6ae0', '', 0, ''),
+    mkChar('文芷', 'sansehuilian/wenzhi', '#876de8', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('朱特', 'sansehuilian/zhute', '#9cb8d4', '', 0, ''),
+    mkChar('苏琳', 'sansehuilian/sulin', '#b56ae8', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar('骆衍', 'sansehuilian/luoyan', '#82bc60', '', 0, ''),
+
+    /* 三色绘恋S */
+    mkChar('叶心', 'sansehuilian-s/yexin', '#db586c', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('徐淑兰', 'sansehuilian-s/xushulan', '#efd062', '', 0, ''),
+    mkChar('林海', 'sansehuilian-s/linhai', '#6b8ee0', '', 0, ''),
+    mkChar(['迟菓', '迟果'], 'sansehuilian-s/chiguo', '#FFF98C', 'h a s p u g t k', 0, 'uniform.webp'),
+    mkChar('迟鸿远', 'sansehuilian-s/chihongyuan', '#96b4d9', '', 0, ''),
+    mkChar('雯雯', 'sansehuilian-s/wenwen', '#738ee6', 'h a s p u g t k', 0, 'uniform.webp'),
+
+    /* 雪之本境S */
+    mkChar('叔桐山', 'xuezhibenjing-s/shutongshan', '#8fa8c7', '', 0, ''),
+    mkChar('境主', 'xuezhibenjing-s/jingzhu', '#a86af0', 'h a s p g t', 1, 'outfit1.webp'),
+    mkChar('季愁然', 'xuezhibenjing-s/jichouran', '#9e92e6', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar('常舍青', 'xuezhibenjing-s/changsheqing', '#cc6452', '', 0, ''),
+    mkChar('庭雪', 'xuezhibenjing-s/tingxue', '#e8ce7a', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar('归海枫', 'xuezhibenjing-s/guihaifeng', '#f2c344', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar('成启言', 'xuezhibenjing-s/chengqiyan', '#e0a268', '', 0, ''),
+    mkChar('江城雪', 'xuezhibenjing-s/jiangchengxue', '#f27aa8', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar('白悠悠', 'xuezhibenjing-s/baiyouyou', '#4ab8f2', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar('端贤冲', 'xuezhibenjing-s/duanxianchong', '#cf7c4e', '', 0, ''),
+    mkChar('贺松原', 'xuezhibenjing-s/hesongyuan', '#7aace0', '', 0, ''),
+    mkChar('鸾渊', 'xuezhibenjing-s/luanyuan', '#f0ca56', 'h a s p u g t', 1, ''),
+
+    /* 真恋寄语枫秋 */
+    mkChar('主沐恩', 'zhenlianjiyu/zhumuen', '#de8b52', '', 0, ''),
+    mkChar('唐海音', 'zhenlianjiyu/tanghaiyin', '#5a7de6', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar('姚枫怡', 'zhenlianjiyu/yaofengyi', '#e38b54', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('姚枫茜', 'zhenlianjiyu/yaofengqian', '#e68653', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar('朱莉雅', 'zhenlianjiyu/zhuliya', '#f5ac6c', 'h a s p u g t k', 0, 'uniform.webp'),
+    mkChar('沈听涛', 'zhenlianjiyu/shentingtao', '#f2c84b', '', 0, ''),
   );
 
   /* =========================================================================
