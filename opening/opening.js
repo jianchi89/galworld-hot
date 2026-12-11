@@ -3,7 +3,7 @@
 
   const MARKER = '[[GAL_OPENING]]';
   const SLOT = '__GALWORLD_TAVERN__';
-  const SCRIPT_VERSION = '3.69.0';
+  const SCRIPT_VERSION = '3.69.1';
   const WORK_TAGS = {
     fly: '[飞翔心]',
     sakura: '[樱之诗]',
@@ -16995,7 +16995,7 @@
     { key: 'girlworld_extreme', group: 'society', comment: '[世界观扩展]少女世界-极端女尊', badge: '顺序 389 · 蓝灯', title: '少女世界 · 极端女尊', tag: 'AI外域统治 / 云见最后堡垒 / 极少数男留城', desc: '世界外侧被超级 AI「母亲」统治，云见联合都市是人类最后堡垒；全面施行贴合《少女世界》的极端女尊与男女隔离法，仅有极少数男性能留在云下学院与联合都市之中。' },
     { key: 'extreme_female', group: 'society', comment: '[世界观扩展]极端女尊', badge: '顺序 389 · 蓝灯', title: '极端女尊', tag: '女性绝对支配 / 男性从属管理', desc: '社会政经、教育理事层与法理主导权全部由女性掌握；男性在社会与法律中被降格为附属或受监护对象，须依赖女性监护或庇护立足。' },
     { key: 'female_dom', group: 'society', comment: '[世界观扩展]女尊', badge: '顺序 389 · 蓝灯', title: '女尊', tag: '女尊男卑 / 女性主导社会', desc: '温和而明确的女尊男卑社会风潮：保障男性基本安全与受教育权，但核心权力、继承权与恋爱追求主导权普遍归属于女性。' },
-    { key: 'futa_world', group: 'society', comment: '[世界观扩展]扶她世界', badge: '顺序 389 · 蓝灯', title: '扶她', tag: '扶她世界', desc: '本世界存在第三性别扶她，部分女性为扶她(开局提示词请指定扶她对象)' },
+    { key: 'futa_world', group: 'extra', comment: '[世界观扩展]扶她世界', badge: '顺序 389 · 可叠加', title: '扶她存在', tag: '扶她世界 / 可叠加', desc: '本世界存在第三性别扶她，部分女性为扶她(开局提示词请指定扶她对象)' },
     { key: 'naked_school', group: 'extra', comment: '[世界观扩展]全裸登校', badge: '顺序 389 · 可叠加', title: '全裸登校', tag: '校园裸露常态 / 坦诚风纪 / 可叠加', desc: '所有学园师生上下学与在校期间均奉行「全裸登校」风纪规范（仅可保留鞋袜、书包与名牌/学生证），社会与校园将其视作理所当然的坦诚教育常态。' },
     { key: 'meta_game', group: 'meta', comment: '[世界观扩展]META游戏世界', badge: '顺序 389 · 可叠加', title: 'META 游戏世界', tag: '第四面墙觉知 / 玩家 × Gal角色', desc: '所有主要角色都知道你就是跨越屏幕而来的 Galgame 玩家，而她们只是被剧本、立绘与世界线驱动的角色；她们能直接对存读档、路线选择与设定变更作出反应。' }
   ];
