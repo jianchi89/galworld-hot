@@ -1,7 +1,7 @@
 (async function () {
   'use strict';
 
-  const VERSION  = '2.6.50';
+  const VERSION  = '2.8.10';
   /* 【2.4.23】图全部改为 GitHub 图库绝对链接；新增 10 部作品 81 人；脸红改为独立叠加层。 */
   /* ⚠ 卡里还挂着「对白美化·CSS注入器 v2.4.0」时，它也用 nvn-dialogue-theme-css 这个 id，
    两边会互相删掉对方的 <style>（谁后跑谁赢，两秒一换）。所以这里改名，互不干扰。 */
@@ -1549,7 +1549,7 @@
     /* 近月少女的礼仪2 */
     mkChar('一丸弓', 'jinyue2/yiwangong', '#efd06c', '', 0, ''),
     mkChar(['八日堂朔莉', '伊东·朔莉'], 'jinyue2/baritangshuoli', '#bd92e7', 'h a s p u g t k', 1, 'uniform.webp'),
-    mkChar(['凯瑟琳·克莱特', '凯瑟琳'], 'jinyue2/kaiselin-kelaite', '#e5a676', 'h a s p u t', 1, 'uniform.webp'),
+    mkChar('凯瑟琳·克莱特', 'jinyue2/kaiselin-kelaite', '#e5a676', 'h a s p u t', 1, 'uniform.webp'),
     mkChar('大津贺辉夜', 'jinyue2/dajinhehuiye', '#7d9fe8', '', 0, ''),
     mkChar('大藏瑠美音', 'jinyue2/dazangliumeiyin', '#ab83e7', 'h a s p u g t k', 1, 'uniform.webp'),
     mkChar('山县大瑛', 'jinyue2/shanxiandaying', '#7daae8', '', 0, ''),
@@ -1711,7 +1711,7 @@
     mkChar('叶心', 'sansehuilian-s/yexin', '#db586c', 'h a s p u g t k', 1, 'uniform.webp'),
     mkChar('徐淑兰', 'sansehuilian-s/xushulan', '#efd062', '', 0, ''),
     mkChar('林海', 'sansehuilian-s/linhai', '#6b8ee0', '', 0, ''),
-    mkChar(['迟菓', '迟果'], 'sansehuilian-s/chiguo', '#FFF98C', 'h a s p u g t k', 0, 'uniform.webp'),
+    mkChar(['迟菓', '迟果'], 'sansehuilian-s/chiguo', '#FFF98C', 'h a s p u g t k', 1, 'uniform.webp'),
     mkChar('迟鸿远', 'sansehuilian-s/chihongyuan', '#96b4d9', '', 0, ''),
     mkChar('雯雯', 'sansehuilian-s/wenwen', '#738ee6', 'h a s p u g t k', 0, 'uniform.webp'),
 
@@ -1736,6 +1736,371 @@
     mkChar('姚枫茜', 'zhenlianjiyu/yaofengqian', '#e68653', 'h a s p u g t k', 1, 'outfit1.webp'),
     mkChar('朱莉雅', 'zhenlianjiyu/zhuliya', '#f5ac6c', 'h a s p u g t k', 0, 'uniform.webp'),
     mkChar('沈听涛', 'zhenlianjiyu/shentingtao', '#f2c84b', '', 0, ''),
+  );
+
+
+  /* ============================== 42 部批次新角色（38 部 322 人 · v2.8.1 · 实图发色重构） ============================== */
+  NEW_CHARACTERS.push(
+    /* 11eyes */
+    mkChar(['广原雪子', '雪子'], '11eyes/guangyuanxuezi', '#edc391', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['橘菊理', '菊理'], '11eyes/jujuli', '#7a9e7e', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['水奈濑由佳', '由佳', '水奈瀬由佳'], '11eyes/shuinailaiyoujia', '#c08d80', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['田岛贤久', '贤久'], '11eyes/tiandaoxianjiu', '#9ba8b8', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['百野栞', '书架之乌露丝拉'], '11eyes/baiyekan', '#b0add8', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('皋月驱', '11eyes/gaoyuequ', '#7c81be', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['草壁美铃', '美铃'], '11eyes/caobimeiling', '#c56f7e', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['赤岭彩子', '彩子'], '11eyes/chilingcaizi', '#b388c4', 'h a s p u g t k', 1, 'outfit1.webp'),
+    /* 想要传达给你的爱恋 */
+    mkChar(['四条凛香', '凛香'], 'ailian/sitiaolinxiang', '#9081c1', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['国见菜子', '菜子'], 'ailian/guojiancaizi', '#8aa1c5', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['如月奈津子', '奈津子'], 'ailian/ruyuenaijinzi', '#a7a7d3', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['姬野星奏', '星奏'], 'ailian/jiyexingzou', '#e08672', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['小鞠结衣', '小鞠結衣'], 'ailian/xiaojujieyi', '#f0e599', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['新堂彩音', '彩音'], 'ailian/xintangcaiyin', '#f09990', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['樱田志乃', '山原水鸡', '志乃'], 'ailian/yingtianzhinai', '#eb776c', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['贵志凉介', '凉介'], 'ailian/guizhiliangjie', '#7e90b8', 'h a s p u g t k', 1, 'uniform.webp'),
+    /* 有少女献鸣的爱之奏章 */
+    mkChar('三好兰', 'aizhizouzhang/sanhaolan', '#f0ea99', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['加野怜美', '怜美'], 'aizhizouzhang/jiayelianmei', '#a89c78', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['园谷千夏', '千夏'], 'aizhizouzhang/yuanguqianxia', '#a47e7c', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['园谷千春', '千春'], 'aizhizouzhang/yuanguqianchun', '#bd78a6', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['小石川琴音', '琴音'], 'aizhizouzhang/xiaoshichuanqinyin', '#c4b4e2', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['水泽沙耶香', '沙耶香'], 'aizhizouzhang/shuizeshayexiang', '#ee7896', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['秋月瑞穗', '瑞穗'], 'aizhizouzhang/qiuyueruisui', '#b484f0', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['莲见小梅', '小梅'], 'aizhizouzhang/lianjianxiaomei', '#ef8b9c', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('野野宫美亚', 'aizhizouzhang/yeyegongmeiya', '#9a89c5', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('雨樱美咲', 'aizhizouzhang/yuyingmeixiao', '#cd9e84', 'h a s p u g t k', 1, 'uniform.webp'),
+    /* anemoi */
+    mkChar(['华押葛笼', '葛笼'], 'anemoi/huayagelong', '#a89274', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['尾道文弥', '文弥'], 'anemoi/weidaowenmi', '#f29cc0', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['总羽爱乃', '爱乃'], 'anemoi/zongyuainai', '#d9b898', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('敦泽垒', 'anemoi/dunzelei', '#94caa9', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['淡雪阳彩', '阳彩'], 'anemoi/danxueyangcai', '#edb791', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['白渡小咏', '小咏'], 'anemoi/baiduxiaoyong', '#5a8ee6', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['矿玖琉未', '玖琉未'], 'anemoi/kuangjiuliuwei', '#f0df99', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['辻仓朱比华', '朱比华', '仓朱比华'], 'anemoi/shicangzhubihua', '#b9c3d5', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('速川六花', 'anemoi/suchuanliuhua', '#8f85c3', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('速川麦', 'anemoi/suchuanmai', '#b4abd6', 'h a s p u g t k', 1, 'outfit1.webp'),
+    /* ATRI -My Dear Moments- */
+    mkChar(['亚托莉', 'ATRI', '亚托铃'], 'atri/yatuoli', '#cfc0b6', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['凯瑟琳', '小佐田花子', '小花'], 'atri/kaiselin', '#9a86c4', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['名波凛凛花', '凛凛花'], 'atri/mingbolinlinhua', '#f0e199', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['斑鸠夏生', '夏生'], 'atri/banjiuxiasheng', '#7e8fa6', '', 1, 'uniform.webp'),
+    mkChar(['神白水菜萌', '水菜萌'], 'atri/shenbaishuicaimeng', '#e07183', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['野岛龙司', '龙司'], 'atri/yedaolongsi', '#84ba72', 'h a s p u g t k', 1, 'outfit1.webp'),
+    /* 苍之彼方的四重奏 */
+    mkChar(['仓科明日香', '明日香'], 'cangbi/cangkemingrixiang', '#ef978c', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['佐藤院丽子', '丽子'], 'cangbi/zuotengyuanlizi', '#e9be77', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['保坂实里', '保坂実里', '实里'], 'cangbi/baobanshili', '#e19747', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['各务葵', '各务'], 'cangbi/gewukui', '#bd7999', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['市之濑莉佳', '市之瀬莉佳', '莉佳'], 'cangbi/shizhilailijia', '#db7d97', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['有坂真白', '真白'], 'cangbi/youbanzhenbai', '#d7ae88', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['白濑未萌', '白瀬未萌', '未萌'], 'cangbi/bailaiweimeng', '#81ced6', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['青柳窗果', '窗果'], 'cangbi/qingliuchuangguo', '#86a0c4', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('鸢泽美咲', 'cangbi/yuanzemeixiao', '#a072b4', 'h a s p u g t k', 1, 'uniform.webp'),
+    /* Eden */
+    mkChar(['塔野真夜', '真夜'], 'eden/tayezhenye', '#edd091', 'h a s p u g t k nb hb ab sb pb ub gb kb tb', 0, ''),
+    mkChar(['浅井·f·拉维尼亚', '浅井·F·拉维尼亚', '浅井・ｆ・ラヴィニア', '浅井・f・ラヴィニア', '拉维尼亚', '拉维', 'ラヴィ'], 'eden/qianjing-f-laweiniya', '#cf5a6e', 'h a s p u g t k nb hb ab sb pb ub gb kb tb', 0, ''),
+    mkChar(['稻叶直人', '稻叶少校', '直人'], 'eden/daoyezhiren', '#cda384', 'h a s p u g t k nb hb ab sb pb ub gb kb tb', 0, ''),
+    mkChar(['艾莉卡', 'エリカ'], 'eden/ailika', '#a8d1dd', 'h a s p u g t k nb hb ab sb pb ub gb kb tb', 0, ''),
+    mkChar(['诗音', 'シオン', 'Sion', 'Ｓｉｏｎ'], 'eden/shiyin', '#bcc8dc', 'h a s p u g t k nb hb ab sb pb ub gb kb tb', 0, ''),
+    /* 罚抄_PLUS */
+    mkChar(['中津静流', '静流'], 'fachao/zhongjinjingliu', '#edd591', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['凤千早', '鳳千早', '千早'], 'fachao/fengqianzao', '#e7986d', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['凤咲夜', '鳳咲夜', '咲夜'], 'fachao/fengxiaoye', '#7084c4', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['千里朱音', '朱音'], 'fachao/qianlizhuyin', '#e4b998', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['吉野晴彦', '晴彦'], 'fachao/jiyeqingyan', '#919fc0', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['天王寺瑚太朗', '瑚太朗'], 'fachao/tianwangsihutailang', '#e5985f', '', 1, 'uniform.webp'),
+    mkChar(['此花露西娅', '旭春花', '露西娅'], 'fachao/cihualuxiya', '#a183c2', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['江坂宗源', '宗源'], 'fachao/jiangbanzongyuan', '#b9c5d0', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['神户小鸟', '神戶小鳥', '小鸟'], 'fachao/shenhuxiaoniao', '#d4a17d', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['篝', '键之少女篝', '篝小姐'], 'fachao/gou', '#dfa6af', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['西九条灯花', '灯花'], 'fachao/xijiutiaodenghua', '#8a8ac5', 'h a s p u g t k', 1, 'outfit1.webp'),
+    /* GINKA */
+    mkChar(['Ginka', 'ギンカ', 'ginka'], 'ginka/ginka', '#aeaad5', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['七守草二', '草二'], 'ginka/qishoucaoer', '#6d8fd0', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar('凉代凛', 'ginka/liangdailin', '#e2676c', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['四之宫花怜', '花怜'], 'ginka/sizhigonghualian', '#8491c3', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['四之宫银花', '银花'], 'ginka/sizhigongyinhua', '#acaad5', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['海野阳葵', '阳葵', 'ひまわり'], 'ginka/haiyeyangkui', '#bf8b7d', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['荒罗伎夏菜', '夏菜', '荒羅伎なずな'], 'ginka/huangluojixiacai', '#c384a4', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['青羽流星', '流星'], 'ginka/qingyuliuxing', '#7b8cb4', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['顷卷权太', '权太'], 'ginka/qingjuanquantai', '#a6b2c2', 'h a s p u g t k', 1, 'outfit1.webp'),
+    /* 星湘町观光科 */
+    mkChar(['御木岛明里', '御木嶋明里', '明里'], 'guanguangke/yumudaomingli', '#c38c84', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['御木岛明香', '御木嶋明香', '明香'], 'guanguangke/yumudaomingxiang', '#d5b0aa', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['支仓新菜', '支倉新菜', '新菜'], 'guanguangke/zhicangxincai', '#c4af94', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['支仓英瑠', '支倉英瑠', '英瑠'], 'guanguangke/zhicangyingliu', '#e8b271', 'h a s p u g t k', 1, 'outfit1.webp'),
+    /* 花咲workspring */
+    mkChar('不知火祈', 'huaxiao/buzhihuoqi', '#ee8ab0', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['山下久美', '久美'], 'huaxiao/shanxiajiumei', '#edbe8f', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['权田桥晋作', '晋作'], 'huaxiao/quantianqiaojinzuo', '#7d9478', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('柑南', 'huaxiao/gannan', '#a67acc', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['柚木真子', '柚木裘可'], 'huaxiao/youmuzhenzi', '#e8d45c', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['玖音彩乃', '彩乃'], 'huaxiao/jiuyincainai', '#d490f0', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('琴吹光', 'huaxiao/qinchuiguang', '#f0e699', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['空森若叶', '若叶'], 'huaxiao/kongsenruoye', '#eb6984', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['芥川翔太', '翔太'], 'huaxiao/jiechuanxiangtai', '#d8788c', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['花咲乃乃香', '乃乃香'], 'huaxiao/huaxiaonainaixiang', '#e7946b', 'h a s p u g t k', 1, 'uniform.webp'),
+    /* 秽翼的尤斯蒂娅 */
+    mkChar('凯伊姆', 'huiyi/kaiyimu', '#acb9d6', '', 1, 'outfit1.webp'),
+    mkChar(['吉克弗里德·古拉德', '吉克弗里德', '吉克'], 'huiyi/jikefulide-gulade', '#8a9cc5', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['尤斯蒂娅·阿斯托利亚', '尤斯蒂娅', '缇娅'], 'huiyi/yousidiya-asituoliya', '#f09292', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['拉菲莉亚', '拉菲'], 'huiyi/lafeiliya', '#e397a5', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['柯蕾特·阿纳斯塔西娅', '柯蕾特'], 'huiyi/keleite-anasitaxiya', '#b0bbd8', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['梅尔特·罗格缇耶', '梅尔特'], 'huiyi/meierte-luogetiye', '#edc691', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['艾莉丝·弗罗拉莉', '艾莉丝·芙罗拉莉娅', '艾莉丝', '艾莉斯'], 'huiyi/ailisi-fuluolali', '#d4a887', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['莉西亚', '莉西亚·德·诺瓦斯·尤利', '莉西亚王女'], 'huiyi/lixiya', '#e5c061', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['菲奥奈·希尔法莉亚', '菲奥奈'], 'huiyi/feiaonai-xierfaliya', '#e39e62', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['鲁基乌斯·迪斯·米雷耶', '鲁基乌斯', '阿伊姆·阿斯托利亚', '阿伊姆'], 'huiyi/lujiwusi-disi-mileiye', '#c89890', 'h a s p u g t k', 1, 'outfit1.webp'),
+    /* 君与彼女与彼女之恋 */
+    mkChar('向日葵', 'junbi/xiangrikui', '#edca91', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['春', '小春'], 'junbi/chun', '#d4a17c', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['曙雄太郎', '雄太郎'], 'junbi/shuxiongtailang', '#888894', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['曾根美雪', '美雪'], 'junbi/cenggenmeixue', '#c18f90', 'h a s p u g t k', 1, 'uniform.webp'),
+    /* 恋爱成双 */
+    mkChar(['信田真爱', '真爱'], 'lianaichengshuang/xintianzhenai', '#cca874', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['信田结爱', '结爱'], 'lianaichengshuang/xintianjieai', '#da789a', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('十色煌', 'lianaichengshuang/shisehuang', '#f0e099', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar('及川燿', 'lianaichengshuang/jichuanyao', '#858ec3', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['岸和美', '和美'], 'lianaichengshuang/anhemei', '#9be2dd', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['御子柴瑠衣', '瑠衣'], 'lianaichengshuang/yuzichailiuyi', '#ec738e', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['御子柴瑠那', '瑠那'], 'lianaichengshuang/yuzichailiuna', '#f1959c', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['星乃英志', '英志'], 'lianaichengshuang/xingnaiyingzhi', '#a89280', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['海野宫子', '海野'], 'lianaichengshuang/haiyegongzi', '#abb4d6', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['茨精华', '精华'], 'lianaichengshuang/cijinghua', '#c2d0e6', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar('蕾拉', 'lianaichengshuang/leila', '#da9577', 'h a s p u g t k', 1, 'outfit1.webp'),
+    /* 星之少女与六华的姐妹 */
+    mkChar(['九重纯玲', '纯玲', '小纯'], 'liuhua/jiuchongchunling', '#9883c2', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['合欢木合欢', '合欢'], 'liuhua/hehuanmuhehuan', '#b6a9d4', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['夕化妆彩女', '夕化粧彩女', '彩女'], 'liuhua/xihuazhuangcainv', '#d77286', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['山吹爱丽丝', '爱丽丝'], 'liuhua/shanchuiailisi', '#ad95f1', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['山吹雪', '山吹兔美', '兔美'], 'liuhua/shanchuixue', '#d8a6a2', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['月桂树月桂', '月桂'], 'liuhua/yueguishuyuegui', '#edc58e', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['栀子娜丽', '莲罗曼', '娜丽'], 'liuhua/zhizinali', '#e869c1', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['目镜百合香', '百合香'], 'liuhua/mujingbaihexiang', '#7995bd', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['茉莉花华恋', '华恋'], 'liuhua/molihuahualian', '#c2848a', 'h a s p u g t k', 1, 'uniform.webp'),
+    /* 和妈妈来一场秘而不宣的爱吧 */
+    mkChar(['北川亚季', '亚季'], 'mamademimi/beichuanyaji', '#e8ae72', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['北川千景', '千景'], 'mamademimi/beichuanqianjing', '#9d7cb0', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['川岛响子', '响子'], 'mamademimi/chuandaoxiangzi', '#edc6a5', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['川岛雪舞', '雪舞'], 'mamademimi/chuandaoxuewu', '#c29384', 'h a s p u g t k', 1, 'uniform.webp'),
+    /* Mama×Holic */
+    mkChar(['仙贺·莎莉', '莎莉'], 'mamaholic/xianhe-shali', '#cc8e5a', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['塞拉·阿德莱格·仙贺', '塞拉', '塞拉·阿多雷格·仙贺', '塞拉?阿德莱格?仙贺'], 'mamaholic/saila-adelaige-xianhe', '#d96983', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['白狛千桔梗', '桔梗'], 'mamaholic/baiboqianjiegeng', '#8d82c1', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['白狛千茜', '千茜'], 'mamaholic/baiboqianqian', '#b8a0ce', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['米梅·法弗纳', '米梅', '米梅·法夫纳', '米梅?法弗纳'], 'mamaholic/mimei-fafuna', '#cbbeb3', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['艾薇儿·巴克莱', '艾薇儿'], 'mamaholic/aiweier-bakelai', '#f0e799', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['苍江红音', '红音'], 'mamaholic/cangjianghongyin', '#ecb18d', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['苍江舞冻', '舞冻'], 'mamaholic/cangjiangwudong', '#8bcaef', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['鬼上夜叉', '夜叉'], 'mamaholic/guishangyecha', '#a083c2', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['鬼上铃鹿', '铃鹿'], 'mamaholic/guishanglinglu', '#c48892', 'h a s p u g t k', 1, 'uniform.webp'),
+    /* 素晴らしき日々～不連続存在～ */
+    mkChar('城山翼', 'meihaodeyitian/chengshanyi', '#e4a478', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['悠木皆守', '皆守'], 'meihaodeyitian/youmujieshou', '#7c8ca6', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['木村信胜', '信胜'], 'meihaodeyitian/mucunxinsheng', '#6ea87e', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['橘希实香', '希实香'], 'meihaodeyitian/juxishixiang', '#cda484', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['水上由岐', '由岐'], 'meihaodeyitian/shuishangyouqi', '#c5948a', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('若槻司', 'meihaodeyitian/ruoguisi', '#9a8ec2', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('若槻镜', 'meihaodeyitian/ruoguijing', '#b686bc', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('莉露露', 'meihaodeyitian/lilulu', '#d6ccc0', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar('赤坂惠', 'meihaodeyitian/chibanhui', '#e0c09b', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['间宫卓司', '卓司'], 'meihaodeyitian/jiangongzhuosi', '#9aa078', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['间宫羽咲', '羽咲'], 'meihaodeyitian/jiangongyuxiao', '#a88c82', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['音无彩名', '彩名'], 'meihaodeyitian/yinwucaiming', '#e49da5', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['高岛柘榴', '柘榴'], 'meihaodeyitian/gaodaozheliu', '#6f84ba', 'h a s p u g t k', 1, 'uniform.webp'),
+    /* 魔法少女の大切なこと */
+    mkChar(['克里斯蒂娜·卡夫卡', '克里斯蒂娜', '克里斯', 'クリス'], 'mofashaonv/kelisidina-kafuka', '#e9b176', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['帕特里夏·卡罗尔', '帕特里夏', '帕蒂', 'パティ'], 'mofashaonv/patelixia-kaluoer', '#ec7b74', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('式部光', 'mofashaonv/shibuguang', '#eb6f85', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['式部沙希', '沙希'], 'mofashaonv/shibushaxi', '#c67298', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['柳德米拉·托尔斯泰', '柳德米拉', '琉莎', '琉夏', 'リューシャ', 'リュドミーラ・トルストイ'], 'mofashaonv/liudemila-tuoersitai', '#edd691', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['近松瑠璃', '瑠璃'], 'mofashaonv/jinsongliuli', '#7dbfd1', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['鹤屋水望', '水望', '南美', 'ミナミ', '鶴屋水望'], 'mofashaonv/hewushuiwang', '#93c9f0', 'h a s p u g t k', 1, 'uniform.webp'),
+    /* 图书馆牧羊人 */
+    mkChar(['多岐川葵', '多岐川'], 'muyangren/duoqichuankui', '#7c97d9', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['娜奈', 'ナナイ', '黑山羊', '纳奈', '那奈'], 'muyangren/nanai', '#baa89f', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['嬉野纱弓实', '纱弓实', '嬉野紗弓実'], 'muyangren/xiyeshagongshi', '#add7ca', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('小太刀凪', 'muyangren/xiaotaidaozhi', '#ec8372', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['御园千莉', '千莉'], 'muyangren/yuyuanqianli', '#d6a7dc', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['望月真帆', '真帆'], 'muyangren/wangyuezhenfan', '#d7b1ad', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['桜庭玉藻', '樱庭玉藻', '玉藻'], 'muyangren/yingtingyuzao', '#ac7c74', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['白崎纱依', '纱依'], 'muyangren/baiqishayi', '#edcb91', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['白崎绪美', '绪美', '白崎つぐみ', '白崎鸫'], 'muyangren/baiqixumei', '#edbb8f', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['筧京太郎', '笕京太郎', '京太郎', '京子'], 'muyangren/jianjingtailang', '#8e92a6', '', 1, 'uniform.webp'),
+    mkChar(['芹泽水结', '水结', '芹沢水結'], 'muyangren/qinzeshuijie', '#f08fa1', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['铃木佳奈', '佳奈'], 'muyangren/lingmujianai', '#f0e499', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['高峰一景', '一景'], 'muyangren/gaofengyijing', '#dba877', 'h a s p u g t k', 1, 'uniform.webp'),
+    /* NEKOPARA 4 */
+    mkChar(['巧克力', 'ショコラ'], 'nekopara4/qiaokeli', '#ef84b1', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['枫', '楓', 'メイプル'], 'nekopara4/feng', '#e59d73', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['桂', 'シナモン'], 'nekopara4/gui', '#b19be0', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['椰子', 'ココナッツ'], 'nekopara4/yezi', '#dab7a4', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['水无月州滨', '州滨', '州濱'], 'nekopara4/shuiwuyuezhoubin', '#90a6c2', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['水无月时雨', '时雨'], 'nekopara4/shuiwuyueshiyu', '#8887c4', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['水无月淡雪', '淡雪'], 'nekopara4/shuiwuyuedanxue', '#adaed6', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['红豆', '紅豆', 'アズキ'], 'nekopara4/hongdou', '#c38e85', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar('草莓', 'nekopara4/caomei', '#e69b9d', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['贝涅', '貝涅'], 'nekopara4/beinie', '#d4a8ae', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['香草', 'バニラ'], 'nekopara4/xiangcao', '#d2c2dc', 'h a s p u g t k', 1, 'outfit1.webp'),
+    /* 永不落幕的前奏诗 */
+    mkChar(['佐仓井真响', '真响'], 'qianzoushi/zuocangjingzhenxiang', '#c2848a', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['大地苍太', '苍太'], 'qianzoushi/dadicangtai', '#e79376', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('天海静', 'qianzoushi/tianhaijing', '#d8a980', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['姬野永远', '永远'], 'qianzoushi/jiyeyongyuan', '#8c7eba', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['星河真希', '真希'], 'qianzoushi/xinghezhenxi', '#db83a2', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('都筑遥', 'qianzoushi/douzhuyao', '#c2a7dd', 'h a s p u g t k', 1, 'uniform.webp'),
+    /* 巧可甜恋2 */
+    mkChar(['天宫美久栗', '美久栗'], 'qiaoketianlian2/tiangongmeijiuli', '#e28d75', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['御园莓华', '莓华'], 'qiaoketianlian2/yuyuanmeihua', '#dabaa4', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['百濑美月', '美月'], 'qiaoketianlian2/bailaimeiyue', '#edd691', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['百濑辉夜', '辉夜'], 'qiaoketianlian2/bailaihuiye', '#95c2ed', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['舞羽娜娜', '娜娜'], 'qiaoketianlian2/wuyunana', '#aa82ac', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['雪村千绘莉', '千绘莉'], 'qiaoketianlian2/xuecunqianhuili', '#c3bad4', 'h a s p u g t k', 1, 'uniform.webp'),
+    /* relief 给挚爱的你 */
+    mkChar('伊砂真', 'relief/yishazhen', '#a4847a', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['优', '阿尔法', '优（阿尔法）', '优(阿尔法)'], 'relief/you', '#b4cce8', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['佐藤理人', '理人'], 'relief/zuotengliren', '#8494a8', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['大馆流花', '流花'], 'relief/daguanliuhua', '#8684cc', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['帚木日向子', '日向子'], 'relief/zhoumurixiangzi', '#a89c72', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['新田司', '新田'], 'relief/xintiansi', '#849c8e', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['海藏萌萌', '萌萌'], 'relief/haicangmengmeng', '#f0da99', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['爱', '幽灵少女爱', '小爱'], 'relief/ai', '#c8d6f0', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['米莉亚', '米莉亚·布兰可', '三国纱希'], 'relief/miliya', '#b0bca4', 'h a s p u g t k', 1, 'uniform.webp'),
+    /* 恋爱少女人格崩坏 */
+    mkChar(['一之濑美丽', '一之瀬美丽', '一ノ瀬美麗', '美丽'], 'rengebanghuai/yizhilaimeili', '#9e94ca', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['一之濑雪亚', '一之瀬雪亚', '一ノ瀬雪亜', '雪亚'], 'rengebanghuai/yizhilaixueya', '#daa2cc', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('伊吹六花', 'rengebanghuai/yichuiliuhua', '#d5b9b8', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['天凰院姬芽', '姬芽'], 'rengebanghuai/tianhuangyuanjiya', '#af7bd6', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['月之濑灯', '月之瀬灯'], 'rengebanghuai/yuezhilaideng', '#edc491', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['梦乃有珠', '有珠'], 'rengebanghuai/mengnaiyouzhu', '#f094b3', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('樱木灰', 'rengebanghuai/yingmuhui', '#96b9f1', 'h a s p u g t k', 1, 'uniform.webp'),
+    /* Riddle Joker */
+    mkChar(['三司绫濑', '三司绫瀬', '绫濑', '绚濑'], 'riddlejoker/sansilinglai', '#f091af', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['二条院羽月', '羽月'], 'riddlejoker/ertiaoyuanyuyue', '#b28270', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['伊势笃纪', '笃纪'], 'riddlejoker/yishiduji', '#d4aa7d', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['周防恭平', '恭平'], 'riddlejoker/zhoufanggongping', '#9bacdf', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('在原七海', 'riddlejoker/zaiyuanqihai', '#f0df99', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['在原隆之介', '隆之介'], 'riddlejoker/zaiyuanlongzhijie', '#be7c7c', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['壬生千咲', '千咲'], 'riddlejoker/renshengqianxiao', '#e5676d', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['式部茉优', '茉优'], 'riddlejoker/shibumoyou', '#90c3c8', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('柿本香里', 'riddlejoker/shibenxiangli', '#b4a67e', 'h a s p u g t k', 1, 'outfit1.webp'),
+    /* 少女骑士物语 */
+    mkChar(['东云', '東雲'], 'shaonvqishi/dongyun', '#b07e74', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['丽莎·埃奥斯托雷', '丽莎'], 'shaonvqishi/lisha-aiaosituolei', '#9e8ec7', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['凯尔·L·欧尔布莱特', '凯尔'], 'shaonvqishi/kaier-l-ouerbulaite', '#bca194', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['希咲美樱', '美樱'], 'shaonvqishi/xixiaomeiying', '#f093a3', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['柊木绫子', '绫子', '綾子'], 'shaonvqishi/zhongmulingzi', '#7c94b2', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['玲菜·F·艾华莉', '玲菜'], 'shaonvqishi/lingcai-f-aihuali', '#dc9674', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['米蕾优·穆利斯·阿斯科特', '米蕾优'], 'shaonvqishi/mileiyou-mulisi-asikete', '#edaf8f', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['苏利亚·库玛尼·安特里', '苏利亚'], 'shaonvqishi/suliya-kumani-anteli', '#f0df99', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['菲奥娜·贝克福德', '菲奥娜'], 'shaonvqishi/feiaona-beikefude', '#ce918d', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['詹姆斯·阿斯姆杉', '詹姆斯'], 'shaonvqishi/zhanmusi-asimushan', '#c0bca5', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['诺埃尔·穆利斯·阿斯科特', '诺埃尔'], 'shaonvqishi/nuoaier-mulisi-asikete', '#e58d5e', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['贝尔缇优·阿鲁奇赛尔', '贝尔缇优'], 'shaonvqishi/beiertiyou-aluqisaier', '#e9cb68', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('龙造寺茜', 'shaonvqishi/longzaosiqian', '#8877bc', 'h a s p u g t k', 1, 'uniform.webp'),
+    /* 沙耶之歌 */
+    mkChar(['丹保凉子', '凉子'], 'shayezhige/danbaoliangzi', '#84c7bf', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['匂坂郁纪', '郁纪'], 'shayezhige/xiongbanyuji', '#bf9e91', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['户尾耕司', '耕司'], 'shayezhige/huweigengsi', '#c0b4a7', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar('沙耶', 'shayezhige/shaye', '#add6cf', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['津久叶瑶', '津久叶'], 'shayezhige/jinjiuyeyao', '#c19478', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['铃见洋佑', '洋佑'], 'shayezhige/lingjianyangyou', '#d4a47d', '', 1, 'outfit1.webp'),
+    mkChar(['高畠青海', '青海'], 'shayezhige/gaotianqinghai', '#8989c5', 'h a s p u g t k', 1, 'outfit1.webp'),
+    /* 恋爱少女与守护之盾 */
+    mkChar(['如月修史', '山田妙子', '修史', 'Shield9', 'Ｓｈｉｅｌｄ９'], 'shouhuzhidun/ruyuexiushi', '#eb6d74', 'nb', 0, ''),
+    mkChar(['新城鞠奈', '鞠奈'], 'shouhuzhidun/xinchengjunai', '#eccb92', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('春日崎雪乃', 'shouhuzhidun/chunriqixuenai', '#e5c061', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('椿原莲', 'shouhuzhidun/chunyuanlian', '#74add9', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['樱庭优', '刘小燕'], 'shouhuzhidun/yingtingyou', '#8a98c5', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['真田设子', '设子'], 'shouhuzhidun/zhentianshezi', '#9e85c3', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['神崎恭一郎', '恭一郎'], 'shouhuzhidun/shenqigongyilang', '#8e9cb2', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['穂村有里', '穗村有里', '有里', 'Holy7', 'Ｈｏｌｙ７'], 'shouhuzhidun/suicunyouli', '#88c593', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['笹塚隆平', '隆平'], 'shouhuzhidun/tizhonglongping', '#d9b8a2', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['莉迪亚', '修女·莉迪亚', '莉迪亚修女'], 'shouhuzhidun/lidiya', '#eed290', 'h a s p u g t k nb hb ab sb pb ub gb kb tb', 0, 'outfit1.webp'),
+    /* 死に逝く君館に芽吹く憎悪 */
+    mkChar(['上位种族的男人', '公馆中的男人'], 'siguan/shangweizhongzudenanren', '#9096c8', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar('夏花', 'siguan/xiahua', '#c79386', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['女仆', '爱梦', '米亚'], 'siguan/nvpu', '#a483c2', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar('女性客人', 'siguan/nvxingkeren', '#7fc0bf', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar('心乃', 'siguan/xinnai', '#db757f', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar('永远生', 'siguan/yongyuansheng', '#bda9d5', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar('美亚', 'siguan/meiya', '#edac8d', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar('腐烂的男人', 'siguan/fulandenanren', '#d7b1ae', '', 1, 'outfit1.webp'),
+    /* 宿星的女朋友 */
+    mkChar(['上泉夕里', '夕里'], 'suxingnvyou/shangquanxili', '#f0ef99', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['与那岭芙慈子', '芙慈子'], 'suxingnvyou/yunalingfucizi', '#f091a0', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['佐竹鹿子', '鹿子'], 'suxingnvyou/zuozhuluzi', '#c4a4ea', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['佩特拉·格林恩', '佩特拉'], 'suxingnvyou/peitela-gelinen', '#edc991', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['玛亚·克利燕科', '玛亚', 'マーヤ'], 'suxingnvyou/maya-keliyanke', '#e2b2c2', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('魔神鹿子', 'suxingnvyou/moshenluzi', '#d45aa8', '', 1, 'outfit1.webp'),
+    /* 五彩斑斓三部曲 */
+    mkChar(['一之濑步', '一之瀬步', '一ノ瀬歩'], 'wucai/yizhilaibu', '#ddb174', '', 1, 'uniform.webp'),
+    mkChar(['东峰司', '東峰司'], 'wucai/dongfengsi', '#75d8c1', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['二阶堂真红', '二階堂真紅', '真红'], 'wucai/erjietangzhenhong', '#f2da58', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['二阶堂蓝', '二階堂藍'], 'wucai/erjietanglan', '#f2b868', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['二阶堂青空', '二階堂青空', '青空'], 'wucai/erjietangqingkong', '#f29e82', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['夏目铃', '夏目鈴'], 'wucai/xiamuling', '#cd7ac6', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('如月澪', 'wucai/ruyueling', '#6aa8a0', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['敷岛莓', '敷島苺'], 'wucai/fudaomei', '#9ea86e', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['敷岛镜', '敷島鏡'], 'wucai/fudaojing', '#92a0f0', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['白', '白小姐', '占卜师白'], 'wucai/bai', '#e8c8d8', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['神埼彻', '神崎彻'], 'wucai/shenqiche', '#9c8498', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['莲', '小狐狸莲', '莲小姐'], 'wucai/lian', '#d9a4c0', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['观波加奈', '加奈'], 'wucai/guanbojianai', '#e36978', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['雾岛时雨', '霧島時雨'], 'wucai/wudaoshiyu', '#9e705e', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['鹿野上悠马', '悠马'], 'wucai/luyeshangyouma', '#9e8270', '', 1, 'uniform.webp'),
+    /* 夏之雨 */
+    mkChar('伊东日向子', 'xiazhiyu/yidongrixiangzi', '#aa8a76', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('宁宁', 'xiazhiyu/ningning', '#aa9ec4', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar('宫泽翠', 'xiazhiyu/gongzecui', '#8a9ec2', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['村井耕介', '耕介'], 'xiazhiyu/cunjinggengjie', '#9ea882', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['桂木千惠', '千惠', '千恵'], 'xiazhiyu/guimuqianhui', '#d48a8d', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['樱井夏子', '奈月彰', '夏子'], 'xiazhiyu/yingjingxiazi', '#7288ac', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['樱井朋实', '朋实'], 'xiazhiyu/yingjingpengshi', '#afbbd5', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['武田一志', '一志'], 'xiazhiyu/wutianyizhi', '#86967a', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['濑川理香子', '理香子'], 'xiazhiyu/laichuanlixiangzi', '#7682bc', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['篠冈美沙', '篠岡美沙', '美沙'], 'xiazhiyu/xiaogangmeisha', '#b89cb4', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['西村香奈', '香奈'], 'xiazhiyu/xicunxiangnai', '#74aa88', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['须山流人', '须山', '須山', '流人'], 'xiazhiyu/xushanliuren', '#cfb689', 'h a s p u g t k', 1, 'outfit1.webp'),
+    /* 性转魔王敌不过勇者 */
+    mkChar(['特露露', '玛格纳斯', '玛格纳斯·埃特尔', '玛格纳斯・埃特尔', '小露露'], 'xingzhuanmowang/telulu', '#ba6688', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['蓝乃绘马', '绘马', '爱玛', '爱玛·爱琳', '爱玛=爱琳', '艾玛=爱琳', 'Emma'], 'xingzhuanmowang/aima', '#f4ca76', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['莉莉', '利欧斯', '利欧斯=瓦雷里哥德', '利欧斯·瓦雷里哥德', '里奥斯·瓦雷利戈德', '里奥斯・瓦雷利戈德', '最强魔王大人'], 'xingzhuanmowang/lili', '#eb9eb2', 'h a s p u g t k', 1, 'uniform.webp'),
+    /* 心跳~心跳~文学部！ */
+    mkChar(['优里', '優里'], 'xintiaowenxuebu/youli', '#ad85c3', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('夏树', 'xintiaowenxuebu/xiashu', '#f08f9b', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['纱世里', '紗世里'], 'xintiaowenxuebu/shashili', '#eb826d', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar('莫妮卡', 'xintiaowenxuebu/monika', '#eeb6a2', 'h a s p u g t k', 1, 'uniform.webp'),
+    /* 一夜之后 */
+    mkChar(['久保寺月子', '月子'], 'yiyezhihou/jiubaosiyuezi', '#9399ca', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['仓嶋兰', '仓岛兰'], 'yiyezhihou/cangdaolan', '#e96f9b', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar('冈田', 'yiyezhihou/gangtian', '#b87c62', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar('桂木梓', 'yiyezhihou/guimuzi', '#9d80c0', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['森重和友', '和友'], 'yiyezhihou/senzhongheyou', '#dc804e', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['深山奈奈', '奈奈'], 'yiyezhihou/shenshannainai', '#aa7c84', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['辻琢磨', '琢磨'], 'yiyezhihou/shizhuomo', '#edad91', 'h a s p u g t k', 1, 'outfit1.webp'),
+    /* ef - a fairy tale of the two */
+    mkChar(['久濑修一', '修一', '久瀬修一'], 'youjiuzhiyi/jiulaixiuyi', '#7a8eab', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['堤京介', '京介'], 'youjiuzhiyi/dijingjie', '#b4a288', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['宫村宫子', '宫子'], 'youjiuzhiyi/gongcungongzi', '#bd7c60', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['广野凪', '広野凪'], 'youjiuzhiyi/guangyezhi', '#a88674', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['广野纮', '广野紘', '広野纮', '広野紘', '新堂凪'], 'youjiuzhiyi/guangyehong', '#967c72', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['新藤千寻', '千寻', '新藤千尋'], 'youjiuzhiyi/xintengqianxun', '#aa82bc', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['新藤景', '新藤'], 'youjiuzhiyi/xintengjing', '#8c6aa8', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['未来', '美希'], 'youjiuzhiyi/weilai', '#bc8a54', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar('火村夕', 'youjiuzhiyi/huocunxi', '#b0bccb', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['羽山瑞希', '瑞希'], 'youjiuzhiyi/yushanruixi', '#cc9a5e', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['雨宫优子', '雨宮優子', '雨宮优子'], 'youjiuzhiyi/yugongyouzi', '#6d84c4', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['雨宫明良', '雨宮明良', '明良'], 'youjiuzhiyi/yugongmingliang', '#a27ca2', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['麻生堇', '麻生'], 'youjiuzhiyi/mashengjin', '#64a28e', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['麻生莲治', '莲治', '麻生蓮治'], 'youjiuzhiyi/mashenglianzhi', '#d29483', 'h a s p u g t k', 1, 'uniform.webp'),
+    /* 染成红色的真爱百合 */
+    mkChar('优子', 'zhenaibaihe/youzi', '#f2b0bc', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['吉泽武志', '武志'], 'zhenaibaihe/jizewuzhi', '#a88464', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['本庄真奈美', '真奈美'], 'zhenaibaihe/benzhuangzhennaimei', '#c8b2e4', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['神崎爱实', '爱实'], 'zhenaibaihe/shenqiaishi', '#a87ec4', 'h a s p u g t k nb hb ab sb pb ub gb kb tb', 1, 'uniform.webp'),
   );
 
   /* =========================================================================
@@ -4787,28 +5152,33 @@ div.custom-nvn-dialogue[data-char="草薙直绪"] .custom-nvn-avatar-img:not(#nv
     return String(s || '').replace(/\\/g, '\\\\').replace(/"/g, '\\"');
   }
 
-  function effectiveCastIs() {
-    const extra = [];
-    for (const c of NEW_CHARACTERS) {
-      if (!c || !Array.isArray(c.chars)) continue;
-      for (const n of c.chars) {
-        if (n) extra.push('[data-char="' + escCssStr(n) + '"]');
-      }
-    }
-    if (!extra.length) return CAST_IS;
-    return CAST_IS ? (CAST_IS + ', ' + extra.join(', ')) : extra.join(', ');
+  const DYNAMIC_CHAR_STYLE_ID = 'nvn-dialogue-chars-dynamic';
+  const NEW_CHAR_MAP = new Map();
+  for (const c of NEW_CHARACTERS) {
+    if (!c || !Array.isArray(c.chars)) continue;
+    for (const n of c.chars) { if (n) NEW_CHAR_MAP.set(n, c); }
   }
+  const mountedNewChars = new Set();
+  const checkedCharNames = new Set();
+  let lastCharSyncAt = 0;
 
-  function buildNewCharacterCss() {
-    if (!NEW_CHARACTERS.length) return '';
+  function buildOneCharCss(c) {
+    if (!c || !Array.isArray(c.chars) || !c.chars.length) return '';
     const B = '.mes_text div.custom-nvn-dialogue:is(';
     const BOOST = '):not(#nvn-char-color-override)';
-    let out = '\n\n/* ================= 新增角色（由 NEW_CHARACTERS 自动生成） ================= */\n';
-    for (const c of NEW_CHARACTERS) {
-      if (!c || !Array.isArray(c.chars) || !c.chars.length) continue;
+    let out = '';
+    {
       const sel = c.chars.map(function (n) {
         const e = escCssStr(n);
-        return '[data-char="' + e + '"], [data-char^="' + e + '·"]';
+        const conflicts = [];
+        for (const [other, owner] of NEW_CHAR_MAP) {
+          if (owner !== c && other.indexOf(n + '·') === 0) conflicts.push(other);
+        }
+        const nots = conflicts.map(function (o) {
+          const oe = escCssStr(o);
+          return ':not([data-char="' + oe + '"]):not([data-char^="' + oe + '·"])';
+        }).join('');
+        return '[data-char="' + e + '"], [data-char^="' + e + '·"]' + nots;
       }).join(', ');
       const head = B + sel + BOOST;
       const actions = (c.actions && typeof c.actions === 'object') ? c.actions : null;
@@ -4839,7 +5209,8 @@ div.custom-nvn-dialogue[data-char="草薙直绪"] .custom-nvn-avatar-img:not(#nv
       if (baseAvatar || c.blush) {
         out += head + ' .custom-nvn-avatar-img {\n';
         if (baseAvatar) {
-          out += '  background-image: url("' + escCssStr(baseAvatar) + '") !important;\n';
+          out += '  background-image: url("' + escCssStr(baseAvatar) + '") !important;\n'
+               + '  background-color: transparent !important;\n';
         }
         if (c.blush) {
           out += '  --nvn-blush: url("' + escCssStr(c.blush) + '");\n'
@@ -4852,12 +5223,13 @@ div.custom-nvn-dialogue[data-char="草薙直绪"] .custom-nvn-avatar-img:not(#nv
           }
         }
         out += '  border: 1.5px solid rgba(var(--rgb), 0.78) !important;\n'
-             + '  box-shadow: 0 8px 22px var(--halo), inset 0 0 14px rgba(var(--rgb), 0.12) !important;\n'
+             + '  box-shadow:  inset 0 0 14px rgba(var(--rgb), 0.12) !important;\n'
              + ((c.big || hasPortrait) ? '  cursor: pointer !important;\n' : '  cursor: default !important;\n')
              + '}\n';
         out += head + ' .custom-nvn-avatar-img::after { display: none !important; }\n';
         if (baseAvatar) {
-          out += head + ' .custom-nvn-avatar-fallback-box { display: none !important; }\n';
+          out += head + ' .custom-nvn-avatar-fallback-box { display: none !important; }\n'
+               + head + ' .custom-nvn-avatar-popover:not([open]) .custom-nvn-avatar-img::before { content: none !important; display: none !important; }\n';
         }
       } else if (c.big || hasPortrait) {
         out += head + ' .custom-nvn-avatar-img { cursor: pointer !important; }\n';
@@ -4902,7 +5274,7 @@ div.custom-nvn-dialogue[data-char="草薙直绪"] .custom-nvn-avatar-img:not(#nv
 
       out += head + '::before, ' + head + '::after { display: none !important; }\n';
       if (hasPortrait) {
-        out += head + ' .custom-nvn-portrait-full {\n  content: url("' + escCssStr(c.portrait) + '") !important;\n}\n';
+        out += head + ' .custom-nvn-avatar-popover[open] .custom-nvn-portrait-full {\n  content: url("' + escCssStr(c.portrait) + '") !important;\n}\n';
         out += head + ' .custom-nvn-avatar-popover { pointer-events: auto !important; }\n';
       } else {
         out += head + ' .custom-nvn-avatar-popover { pointer-events: none !important; }\n';
@@ -4913,10 +5285,49 @@ div.custom-nvn-dialogue[data-char="草薙直绪"] .custom-nvn-avatar-img:not(#nv
       if (c.rose) {
         out += head + ' .custom-nvn-rose-crest {\n  display: flex !important;\n  align-items: center;\n'
              + '  justify-content: center;\n  width: 20px;\n  height: 20px;\n  color: var(--main);\n'
-             + '  filter: drop-shadow(0 0 4px rgba(var(--rgb), 0.6));\n  flex-shrink: 0;\n}\n';
+             + '  flex-shrink: 0;\n}\n';
       }
     }
     return out;
+  }
+
+  function syncDynamicChars(force) {
+    try {
+      const now = Date.now();
+      const fastOnly = !force && now - lastCharSyncAt < 150;
+      if (!fastOnly) lastCharSyncAt = now;
+      let dynEl = HD.getElementById ? HD.getElementById(DYNAMIC_CHAR_STYLE_ID) : null;
+      if (!dynEl) {
+        mountedNewChars.clear();
+        checkedCharNames.clear();
+      }
+      const nodes = fastOnly
+        ? HD.querySelectorAll('#chat .mes:last-child .custom-nvn-dialogue[data-char], #chat .mes:last-child .custom-chat-row[data-char]')
+        : HD.querySelectorAll('#chat .custom-nvn-dialogue[data-char], #chat .custom-chat-row[data-char]');
+      let chunk = '';
+      for (const el of nodes) {
+        const dc = el.getAttribute('data-char');
+        if (!dc || checkedCharNames.has(dc)) continue;
+        checkedCharNames.add(dc);
+        let c = NEW_CHAR_MAP.get(dc);
+        if (!c) {
+          const dot = dc.indexOf('·');
+          if (dot > 0) c = NEW_CHAR_MAP.get(dc.slice(0, dot));
+        }
+        if (c && !mountedNewChars.has(c)) {
+          mountedNewChars.add(c);
+          chunk += buildOneCharCss(c);
+        }
+      }
+      if (chunk) {
+        if (!dynEl) {
+          dynEl = HD.createElement('style');
+          dynEl.id = DYNAMIC_CHAR_STYLE_ID;
+          (HD.head || HD.documentElement).appendChild(dynEl);
+        }
+        dynEl.textContent += chunk;
+      }
+    } catch (_) {}
   }
 
   /* 由 SAKURA_TOKI_OVERRIDES 生成十年后覆盖 CSS：
@@ -4947,7 +5358,7 @@ div.custom-nvn-dialogue[data-char="草薙直绪"] .custom-nvn-avatar-img:not(#nv
 
       if (baseAvatar || c.blush) {
         out += head + ' .custom-nvn-avatar-img {\n';
-        if (baseAvatar) out += '  background-image: url("' + escCssStr(baseAvatar) + '") !important;\n';
+        if (baseAvatar) out += '  background-image: url("' + escCssStr(baseAvatar) + '") !important;\n  background-color: transparent !important;\n';
         if (c.blush) {
           out += '  --nvn-blush: url("' + escCssStr(c.blush) + '") !important;\n'
                + '  --nvn-blush-display: block !important;\n';
@@ -4955,7 +5366,7 @@ div.custom-nvn-dialogue[data-char="草薙直绪"] .custom-nvn-avatar-img:not(#nv
           out += '  --nvn-blush-display: none !important;\n';
         }
         out += '  border: 1.5px solid rgba(var(--rgb), 0.78) !important;\n'
-             + '  box-shadow: 0 8px 22px var(--halo), inset 0 0 14px rgba(var(--rgb), 0.12) !important;\n'
+             + '  box-shadow:  inset 0 0 14px rgba(var(--rgb), 0.12) !important;\n'
              + ((c.big || hasPortrait) ? '  cursor: pointer !important;\n' : '  cursor: default !important;\n')
              + '}\n';
         out += head + ' .custom-nvn-avatar-fallback-box { display: none !important; }\n';
@@ -4972,7 +5383,7 @@ div.custom-nvn-dialogue[data-char="草薙直绪"] .custom-nvn-avatar-img:not(#nv
       }
 
       if (hasPortrait) {
-        out += head + ' .custom-nvn-portrait-full {\n  content: url("' + escCssStr(c.portrait) + '") !important;\n}\n';
+        out += head + ' .custom-nvn-avatar-popover[open] .custom-nvn-portrait-full {\n  content: url("' + escCssStr(c.portrait) + '") !important;\n}\n';
         out += head + ' .custom-nvn-avatar-popover { pointer-events: auto !important; }\n';
       } else {
         out += head + ' .custom-nvn-avatar-popover { pointer-events: none !important; }\n';
@@ -5000,8 +5411,6 @@ div.custom-nvn-dialogue[data-char="草薙直绪"] .custom-nvn-avatar-img:not(#nv
  * ========================================================================= */
 
 /* ====== 消除原生气泡样式 ====== */
-.mes_text:has(.custom-nvn-dialogue) blockquote:not(#nvn-modern-boost),
-.mes_text:has(.custom-nvn-dialogue) > p:has(> .custom-nvn-dialogue):not(#nvn-modern-boost),
 .custom-nvn-dialogue:not(#nvn-modern-boost) {
   background: transparent !important;
   border: 0 !important;
@@ -5081,7 +5490,7 @@ div.custom-nvn-dialogue[data-char="草薙直绪"] .custom-nvn-avatar-img:not(#nv
   background-size: cover !important;
   background-position: center top !important;
   background-repeat: no-repeat !important;
-  box-shadow: 0 8px 22px var(--halo), inset 0 0 14px rgba(var(--rgb), 0.12) !important;
+  box-shadow:  inset 0 0 14px rgba(var(--rgb), 0.12) !important;
   overflow: hidden !important;
   position: relative !important;
   display: flex !important;
@@ -5089,26 +5498,23 @@ div.custom-nvn-dialogue[data-char="草薙直绪"] .custom-nvn-avatar-img:not(#nv
   justify-content: center !important;}
 /* 有头像的角色：描边跟着角色主题色走（暗色主题里 --halo2 是黑的，
    整圈看上去就是「黑框」；这里用 --rgb 画角色色细边 + 内发光，和旧版观感一致） */
-div.custom-nvn-dialogue:is(__CAST_IS__) .custom-nvn-avatar-img:not(#nvn-modern-boost) {
-  border: 1.5px solid rgba(var(--rgb), 0.78) !important;
-  box-shadow: 0 8px 22px var(--halo), inset 0 0 14px rgba(var(--rgb), 0.12) !important;}
+
 
 /* 没有头像的普通 NPC：磨砂玻璃名片 + 侧边主题色竖条
    ⚠ 「有没有头像」不能只看名字：玩家头像脚本 / 正则 / 别家美化都可能给
    非克蕾雅的角色塞图。所以这里三重守卫：脚本打的 data-nvn-has-avatar、
    行内 style 里的 background-image、以及玩家头像脚本的 data-wn-ua-applied。
    任一命中就当「有头像」，不走下面这套 NPC 外观。 */
-div.custom-nvn-dialogue:not(:is(__CAST_IS__)) .custom-nvn-avatar-img:not(#nvn-modern-boost):not([data-nvn-has-avatar="1"]):not([style*="background-image"]):not([data-wn-ua-applied="1"]) {
+.custom-nvn-avatar-img:where(:not([data-nvn-has-avatar="1"]):not([style*="background-image"]):not([data-wn-ua-applied="1"])) {
   background-color: rgba(var(--rgb), 0.14) !important;
   background-image: linear-gradient(rgba(255, 255, 255, 0.76), rgba(255, 255, 255, 0.76)) !important;
   border: 1px solid rgba(255, 255, 255, 0.80) !important;
   border-left: 3px solid rgba(var(--rgb), 0.95) !important;
   border-radius: 16px !important;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.95), 0 12px 28px rgba(30, 40, 60, 0.18) !important;
-  -webkit-backdrop-filter: blur(14px) saturate(1.35);
-  backdrop-filter: blur(14px) saturate(1.35);}
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.95) !important;
+  }
 /* 顶部主题色小圆点 */
-div.custom-nvn-dialogue:not(:is(__CAST_IS__)) .custom-nvn-avatar-img:not(#nvn-modern-boost):not([data-nvn-has-avatar="1"]):not([style*="background-image"]):not([data-wn-ua-applied="1"])::before {
+.custom-nvn-avatar-img:where(:not([data-nvn-has-avatar="1"]):not([style*="background-image"]):not([data-wn-ua-applied="1"]))::before {
   content: "" !important;
   display: block !important;
   position: absolute !important;
@@ -5122,18 +5528,16 @@ div.custom-nvn-dialogue:not(:is(__CAST_IS__)) .custom-nvn-avatar-img:not(#nvn-mo
   box-shadow: 0 0 8px rgba(var(--rgb), 0.85) !important;
   pointer-events: none !important;}
 /* 旧的内框不要了 */
-div.custom-nvn-dialogue:not(:is(__CAST_IS__)) .custom-nvn-avatar-img:not(#nvn-modern-boost):not([data-nvn-has-avatar="1"]):not([style*="background-image"]):not([data-wn-ua-applied="1"])::after {
+.custom-nvn-avatar-img:where(:not([data-nvn-has-avatar="1"]):not([style*="background-image"]):not([data-wn-ua-applied="1"]))::after {
   content: none !important;
   display: none !important;}
 /* 玩家行（user）没有头像时：竖条换到右侧，与角色行左右对称 */
-[is_user="true"] div.custom-nvn-dialogue:not(:is(__CAST_IS__)) .custom-nvn-avatar-img:not(#nvn-modern-boost):not([data-nvn-has-avatar="1"]):not([style*="background-image"]):not([data-wn-ua-applied="1"]),
-div.custom-nvn-dialogue:is([data-player^="user"], [data-player="true"]):not(:is(__CAST_IS__)) .custom-nvn-avatar-img:not(#nvn-modern-boost):not([data-nvn-has-avatar="1"]):not([style*="background-image"]):not([data-wn-ua-applied="1"]) {
+[is_user="true"] .custom-nvn-avatar-img:where(:not([data-nvn-has-avatar="1"]):not([style*="background-image"]):not([data-wn-ua-applied="1"])),
+.custom-nvn-dialogue:where([data-player^="user"], [data-player="true"]) .custom-nvn-avatar-img:where(:not([data-nvn-has-avatar="1"]):not([style*="background-image"]):not([data-wn-ua-applied="1"])) {
   border-left: 1px solid rgba(255, 255, 255, 0.80) !important;
   border-right: 3px solid rgba(var(--rgb), 0.95) !important;}
 /* 有立绘的角色：手型指针（玛丽·安 只有小头像，不放开弹层） */
-div.custom-nvn-dialogue:is(__CAST_IS__) .custom-nvn-avatar-img:not(#nvn-modern-boost) {
-  cursor: pointer !important;}
-div.custom-nvn-dialogue:not(:is(__CAST_IS__)) .custom-nvn-avatar-popover:not(#nvn-modern-boost) {
+.custom-nvn-avatar-popover:where(:not(#x)) {
   pointer-events: none !important;}
 
 /* 立绘弹层：本身不占位、不显示默认小三角 */
@@ -5180,8 +5584,7 @@ div.custom-nvn-dialogue:not(:is(__CAST_IS__)) .custom-nvn-avatar-popover:not(#nv
   color: var(--fb) !important;
   text-shadow: 0 2px 8px rgba(0, 0, 0, 0.25) !important;}
 /* 有图的角色不再显示兜底字 */
-div.custom-nvn-dialogue:is(__CAST_IS__) .custom-nvn-avatar-fallback-box:not(#nvn-modern-boost) {
-  display: none !important;}
+
 
 /* ====== 内容栏 ====== */
 .custom-nvn-content:not(#nvn-modern-boost) {
@@ -5255,8 +5658,7 @@ div.custom-nvn-dialogue:is(__CAST_IS__) .custom-nvn-avatar-fallback-box:not(#nvn
   border: 1px solid rgba(var(--rgb), 0.72) !important;
   border-radius: 999px !important;
   text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8) !important;   /* 与正文（.custom-nvn-primary）一致 */
-  -webkit-backdrop-filter: blur(14px) saturate(1.35);
-  backdrop-filter: blur(14px) saturate(1.35);}
+  }
 .custom-nvn-action:empty:not(#nvn-modern-boost) { display: none !important;}
 .custom-nvn-telepathy-tag:not(#nvn-modern-boost) { display: none !important;}
 
@@ -5318,8 +5720,7 @@ div.custom-nvn-dialogue:is(__CAST_IS__) .custom-nvn-avatar-fallback-box:not(#nvn
   border-radius: 3px 9px 9px 3px !important;
   text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8) !important;   /* 与正文（.custom-nvn-primary）一致 */
   word-break: break-word !important;
-  -webkit-backdrop-filter: blur(14px) saturate(1.35);
-  backdrop-filter: blur(14px) saturate(1.35);}
+  }
 .custom-nvn-motion:empty:not(#nvn-modern-boost) {
   display: none !important;
   background: none !important;}
@@ -5330,10 +5731,7 @@ div.custom-nvn-dialogue:is(__CAST_IS__) .custom-nvn-avatar-fallback-box:not(#nvn
    这里两条：结构上先用 :has() 藏；再靠脚本 sweepEmptyTails() 兜底（:has() 老内核不支持时）。 */
 .custom-nvn-text-tail:not(#nvn-modern-boost) {
   display: block !important;}
-.custom-nvn-text-tail:has(.custom-nvn-primary:empty):not(:has(.custom-nvn-primary:not(:empty))):not(:has(.custom-nvn-ja-fallback:not(:empty))):not(#nvn-modern-boost),
-.custom-nvn-text-tail:has(.custom-nvn-quote-val:empty):not(:has(.custom-nvn-primary:not(:empty))):not(:has(.custom-nvn-ja-fallback:not(:empty))):not(#nvn-modern-boost),
-.custom-nvn-text-tail:has(.custom-nvn-quote-val:empty):not(:has(.custom-nvn-quote-val:not(:empty))):not(:has(.custom-nvn-ja-fallback:not(:empty))):not(#nvn-modern-boost) {
-  display: none !important;}
+
 
 /* ====== 玩家行：整行镜像 ====== */
 [is_user="true"] .custom-nvn-dialogue:not(#nvn-modern-boost),
@@ -5542,13 +5940,7 @@ div.custom-nvn-dialogue:is([data-char*="克蕾雅"], [data-char*="卢克蕾齐�
      所以只有 user 行会露出一个空引号加竖线的尾巴。这里加 div.custom-nvn-dialogue
      前缀把权重提到 (0,4,1)，稳压 user 行那条。
    — 再排除「纯中文」模板里日文兜底有内容的尾段，避免把该显示的回退台词藏掉。 */
-div.custom-nvn-dialogue .custom-nvn-text-tail:has(.custom-nvn-primary:empty):not(:has(.custom-nvn-primary:not(:empty))):not(:has(.custom-nvn-ja-fallback:not(:empty))),
-div.custom-nvn-dialogue .custom-nvn-text-tail:has(.custom-nvn-quote-val:empty):not(:has(.custom-nvn-primary:not(:empty))):not(:has(.custom-nvn-ja-fallback:not(:empty))) {
-  display: none !important;
-}
-div.custom-nvn-dialogue[data-mode^="bilingual"] .custom-nvn-text-tail:not(:has(.custom-nvn-primary:not(:empty))):not(:has(.custom-nvn-quote-val:not(:empty))):not(:has(.custom-nvn-ja-fallback:not(:empty))) {
-  display: none !important;
-}
+
 
 /* ⭐ 纯中文版：日文兜底默认隐藏，仅当对应中文为空时才显示原文 */
 div.custom-nvn-dialogue[data-mode^="bilingual"] .custom-nvn-ja-fallback {
@@ -5658,8 +6050,6 @@ div.custom-nvn-dialogue[data-mode^="bilingual"] .custom-nvn-motion {
  * ========================================================================= */
 
 /* ====== 消除原生气泡样式 ====== */
-.mes_text:has(.custom-nvn-dialogue) blockquote:not(#nvn-modern-boost),
-.mes_text:has(.custom-nvn-dialogue) > p:has(> .custom-nvn-dialogue):not(#nvn-modern-boost),
 .custom-nvn-dialogue:not(#nvn-modern-boost) {
   background: transparent !important;
   border: 0 !important;
@@ -5739,7 +6129,7 @@ div.custom-nvn-dialogue[data-mode^="bilingual"] .custom-nvn-motion {
   background-size: cover !important;
   background-position: center top !important;
   background-repeat: no-repeat !important;
-  box-shadow: 0 8px 22px var(--halo), inset 0 0 14px rgba(var(--rgb), 0.12) !important;
+  box-shadow:  inset 0 0 14px rgba(var(--rgb), 0.12) !important;
   overflow: hidden !important;
   position: relative !important;
   display: flex !important;
@@ -5747,26 +6137,23 @@ div.custom-nvn-dialogue[data-mode^="bilingual"] .custom-nvn-motion {
   justify-content: center !important;}
 /* 有头像的角色：描边跟着角色主题色走（暗色主题里 --halo2 是黑的，
    整圈看上去就是「黑框」；这里用 --rgb 画角色色细边 + 内发光，和旧版观感一致） */
-div.custom-nvn-dialogue:is(__CAST_IS__) .custom-nvn-avatar-img:not(#nvn-modern-boost) {
-  border: 1.5px solid rgba(var(--rgb), 0.78) !important;
-  box-shadow: 0 8px 22px var(--halo), inset 0 0 14px rgba(var(--rgb), 0.12) !important;}
+
 
 /* 没有头像的普通 NPC：磨砂玻璃名片 + 侧边主题色竖条
    ⚠ 「有没有头像」不能只看名字：玩家头像脚本 / 正则 / 别家美化都可能给
    非克蕾雅的角色塞图。所以这里三重守卫：脚本打的 data-nvn-has-avatar、
    行内 style 里的 background-image、以及玩家头像脚本的 data-wn-ua-applied。
    任一命中就当「有头像」，不走下面这套 NPC 外观。 */
-div.custom-nvn-dialogue:not(:is(__CAST_IS__)) .custom-nvn-avatar-img:not(#nvn-modern-boost):not([data-nvn-has-avatar="1"]):not([style*="background-image"]):not([data-wn-ua-applied="1"]) {
+.custom-nvn-avatar-img:where(:not([data-nvn-has-avatar="1"]):not([style*="background-image"]):not([data-wn-ua-applied="1"])) {
   background-color: rgba(var(--rgb), 0.24) !important;
   background-image: linear-gradient(rgba(9, 11, 15, 0.56), rgba(9, 11, 15, 0.56)) !important;
   border: 1px solid rgba(255, 255, 255, 0.22) !important;
   border-left: 3px solid rgba(var(--rgb), 0.95) !important;
   border-radius: 16px !important;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.28), 0 12px 28px rgba(0, 0, 0, 0.30) !important;
-  -webkit-backdrop-filter: blur(14px) saturate(1.35);
-  backdrop-filter: blur(14px) saturate(1.35);}
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.28) !important;
+  }
 /* 顶部主题色小圆点 */
-div.custom-nvn-dialogue:not(:is(__CAST_IS__)) .custom-nvn-avatar-img:not(#nvn-modern-boost):not([data-nvn-has-avatar="1"]):not([style*="background-image"]):not([data-wn-ua-applied="1"])::before {
+.custom-nvn-avatar-img:where(:not([data-nvn-has-avatar="1"]):not([style*="background-image"]):not([data-wn-ua-applied="1"]))::before {
   content: "" !important;
   display: block !important;
   position: absolute !important;
@@ -5780,18 +6167,16 @@ div.custom-nvn-dialogue:not(:is(__CAST_IS__)) .custom-nvn-avatar-img:not(#nvn-mo
   box-shadow: 0 0 8px rgba(var(--rgb), 0.85) !important;
   pointer-events: none !important;}
 /* 旧的内框不要了 */
-div.custom-nvn-dialogue:not(:is(__CAST_IS__)) .custom-nvn-avatar-img:not(#nvn-modern-boost):not([data-nvn-has-avatar="1"]):not([style*="background-image"]):not([data-wn-ua-applied="1"])::after {
+.custom-nvn-avatar-img:where(:not([data-nvn-has-avatar="1"]):not([style*="background-image"]):not([data-wn-ua-applied="1"]))::after {
   content: none !important;
   display: none !important;}
 /* 玩家行（user）没有头像时：竖条换到右侧，与角色行左右对称 */
-[is_user="true"] div.custom-nvn-dialogue:not(:is(__CAST_IS__)) .custom-nvn-avatar-img:not(#nvn-modern-boost):not([data-nvn-has-avatar="1"]):not([style*="background-image"]):not([data-wn-ua-applied="1"]),
-div.custom-nvn-dialogue:is([data-player^="user"], [data-player="true"]):not(:is(__CAST_IS__)) .custom-nvn-avatar-img:not(#nvn-modern-boost):not([data-nvn-has-avatar="1"]):not([style*="background-image"]):not([data-wn-ua-applied="1"]) {
+[is_user="true"] .custom-nvn-avatar-img:where(:not([data-nvn-has-avatar="1"]):not([style*="background-image"]):not([data-wn-ua-applied="1"])),
+.custom-nvn-dialogue:where([data-player^="user"], [data-player="true"]) .custom-nvn-avatar-img:where(:not([data-nvn-has-avatar="1"]):not([style*="background-image"]):not([data-wn-ua-applied="1"])) {
   border-left: 1px solid rgba(255, 255, 255, 0.22) !important;
   border-right: 3px solid rgba(var(--rgb), 0.95) !important;}
 /* 有立绘的角色：手型指针（玛丽·安 只有小头像，不放开弹层） */
-div.custom-nvn-dialogue:is(__CAST_IS__) .custom-nvn-avatar-img:not(#nvn-modern-boost) {
-  cursor: pointer !important;}
-div.custom-nvn-dialogue:not(:is(__CAST_IS__)) .custom-nvn-avatar-popover:not(#nvn-modern-boost) {
+.custom-nvn-avatar-popover:where(:not(#x)) {
   pointer-events: none !important;}
 
 /* 立绘弹层：本身不占位、不显示默认小三角 */
@@ -5838,8 +6223,7 @@ div.custom-nvn-dialogue:not(:is(__CAST_IS__)) .custom-nvn-avatar-popover:not(#nv
   color: var(--fb) !important;
   text-shadow: 0 2px 8px rgba(0, 0, 0, 0.25) !important;}
 /* 有图的角色不再显示兜底字 */
-div.custom-nvn-dialogue:is(__CAST_IS__) .custom-nvn-avatar-fallback-box:not(#nvn-modern-boost) {
-  display: none !important;}
+
 
 /* ====== 内容栏 ====== */
 .custom-nvn-content:not(#nvn-modern-boost) {
@@ -5913,8 +6297,7 @@ div.custom-nvn-dialogue:is(__CAST_IS__) .custom-nvn-avatar-fallback-box:not(#nvn
   border: 1px solid rgba(var(--rgb), 0.72) !important;
   border-radius: 999px !important;
   text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8) !important;   /* 与正文（.custom-nvn-primary）一致 */
-  -webkit-backdrop-filter: blur(14px) saturate(1.35);
-  backdrop-filter: blur(14px) saturate(1.35);}
+  }
 .custom-nvn-action:empty:not(#nvn-modern-boost) { display: none !important;}
 .custom-nvn-telepathy-tag:not(#nvn-modern-boost) { display: none !important;}
 
@@ -5976,8 +6359,7 @@ div.custom-nvn-dialogue:is(__CAST_IS__) .custom-nvn-avatar-fallback-box:not(#nvn
   border-radius: 3px 9px 9px 3px !important;
   text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8) !important;   /* 与正文（.custom-nvn-primary）一致 */
   word-break: break-word !important;
-  -webkit-backdrop-filter: blur(14px) saturate(1.35);
-  backdrop-filter: blur(14px) saturate(1.35);}
+  }
 .custom-nvn-motion:empty:not(#nvn-modern-boost) {
   display: none !important;
   background: none !important;}
@@ -5988,10 +6370,7 @@ div.custom-nvn-dialogue:is(__CAST_IS__) .custom-nvn-avatar-fallback-box:not(#nvn
    这里两条：结构上先用 :has() 藏；再靠脚本 sweepEmptyTails() 兜底（:has() 老内核不支持时）。 */
 .custom-nvn-text-tail:not(#nvn-modern-boost) {
   display: block !important;}
-.custom-nvn-text-tail:has(.custom-nvn-primary:empty):not(:has(.custom-nvn-primary:not(:empty))):not(:has(.custom-nvn-ja-fallback:not(:empty))):not(#nvn-modern-boost),
-.custom-nvn-text-tail:has(.custom-nvn-quote-val:empty):not(:has(.custom-nvn-primary:not(:empty))):not(:has(.custom-nvn-ja-fallback:not(:empty))):not(#nvn-modern-boost),
-.custom-nvn-text-tail:has(.custom-nvn-quote-val:empty):not(:has(.custom-nvn-quote-val:not(:empty))):not(:has(.custom-nvn-ja-fallback:not(:empty))):not(#nvn-modern-boost) {
-  display: none !important;}
+
 
 /* ====== 玩家行：整行镜像 ====== */
 [is_user="true"] .custom-nvn-dialogue:not(#nvn-modern-boost),
@@ -6197,13 +6576,7 @@ div.custom-nvn-dialogue:is([data-char*="克蕾雅"], [data-char*="卢克蕾齐�
      所以只有 user 行会露出一个空引号加竖线的尾巴。这里加 div.custom-nvn-dialogue
      前缀把权重提到 (0,4,1)，稳压 user 行那条。
    — 再排除「纯中文」模板里日文兜底有内容的尾段，避免把该显示的回退台词藏掉。 */
-div.custom-nvn-dialogue .custom-nvn-text-tail:has(.custom-nvn-primary:empty):not(:has(.custom-nvn-primary:not(:empty))):not(:has(.custom-nvn-ja-fallback:not(:empty))),
-div.custom-nvn-dialogue .custom-nvn-text-tail:has(.custom-nvn-quote-val:empty):not(:has(.custom-nvn-primary:not(:empty))):not(:has(.custom-nvn-ja-fallback:not(:empty))) {
-  display: none !important;
-}
-div.custom-nvn-dialogue[data-mode^="bilingual"] .custom-nvn-text-tail:not(:has(.custom-nvn-primary:not(:empty))):not(:has(.custom-nvn-quote-val:not(:empty))):not(:has(.custom-nvn-ja-fallback:not(:empty))) {
-  display: none !important;
-}
+
 
 /* ⭐ 纯中文版：日文兜底默认隐藏，仅当对应中文为空时才显示原文 */
 div.custom-nvn-dialogue[data-mode^="bilingual"] .custom-nvn-ja-fallback {
@@ -6422,7 +6795,7 @@ div.custom-nvn-dialogue[data-mode^="bilingual"] .custom-nvn-motion {
   width: 112px !important; height: 140px !important; min-height: 140px !important;
   border-radius: 12px !important; border: 1.5px solid rgba(var(--rgb), .78) !important;
   background-size: cover !important; background-position: center top !important; background-repeat: no-repeat !important;
-  box-shadow: 0 8px 22px var(--halo), inset 0 0 14px rgba(var(--rgb), .12) !important;
+  box-shadow:  inset 0 0 14px rgba(var(--rgb), .12) !important;
   image-rendering: -webkit-optimize-contrast !important;
   overflow: hidden !important;
 }#chat .custom-nvn-vline{
@@ -6455,19 +6828,19 @@ div.custom-nvn-dialogue[data-mode^="bilingual"] .custom-nvn-motion {
   content: "" !important; display: block !important; flex: 0 0 6px !important;
   width: 6px !important; height: 6px !important; margin-right: 9px !important; border: 1px solid var(--main) !important;
   background: transparent !important; transform: rotate(45deg) !important; opacity: .9 !important;
-}#chat .custom-nvn-dialogue:has(.custom-nvn-avatar-img[data-nvn-has-avatar="1"]) .custom-nvn-name-plate::before{ display: none !important; }#chat .custom-nvn-dialogue:is(__CAST_IS__) .custom-nvn-name-plate::before{ display: none !important; }#chat .custom-nvn-rose-crest{
+}#chat .custom-nvn-rose-crest{
   display: none !important;
   flex: 0 0 13px !important; width: 13px !important; height: 13px !important; margin-right: 9px !important;
   align-items: center !important; justify-content: center !important;
   background: none !important; border: 0 !important; box-shadow: none !important;
   position: relative !important;
-}#chat .custom-nvn-dialogue:has(.custom-nvn-avatar-img[data-nvn-has-avatar="1"]) .custom-nvn-rose-crest, #chat .custom-nvn-dialogue:is(__CAST_IS__) .custom-nvn-rose-crest{ display: inline-flex !important; }#chat .custom-nvn-dialogue:not([data-nvn-user="1"]):not([data-player^="user"]):not([data-player="true"]) .custom-nvn-rose-crest{ display: inline-flex !important; }#chat .custom-nvn-dialogue:not([data-nvn-user="1"]):not([data-player^="user"]):not([data-player="true"]) .custom-nvn-name-plate::before{ display: none !important; }#chat .custom-nvn-dialogue[data-nvn-main="1"] .custom-nvn-rose-crest{ display: inline-flex !important; }#chat .custom-nvn-dialogue[data-nvn-main="1"] .custom-nvn-name-plate::before{ display: none !important; }#chat .custom-nvn-dialogue[data-nvn-main="1"] .custom-nvn-name-plate, #chat .custom-nvn-dialogue[data-nvn-user="1"] .custom-nvn-name-plate{ width: 100% !important; align-self: stretch !important; }#chat .custom-nvn-rose-crest svg{ display: none !important; }#chat .custom-nvn-rose-crest::before{
+}#chat .custom-nvn-dialogue:not([data-nvn-user="1"]):not([data-player^="user"]):not([data-player="true"]) .custom-nvn-rose-crest{ display: inline-flex !important; }#chat .custom-nvn-dialogue:not([data-nvn-user="1"]):not([data-player^="user"]):not([data-player="true"]) .custom-nvn-name-plate::before{ display: none !important; }#chat .custom-nvn-dialogue[data-nvn-main="1"] .custom-nvn-rose-crest{ display: inline-flex !important; }#chat .custom-nvn-dialogue[data-nvn-main="1"] .custom-nvn-name-plate::before{ display: none !important; }#chat .custom-nvn-dialogue[data-nvn-main="1"] .custom-nvn-name-plate, #chat .custom-nvn-dialogue[data-nvn-user="1"] .custom-nvn-name-plate{ width: 100% !important; align-self: stretch !important; }#chat .custom-nvn-rose-crest svg{ display: none !important; }#chat .custom-nvn-rose-crest::before{
   content: "" !important; display: block !important;
   width: 11px !important; height: 11px !important;
   background: var(--main) !important;
   -webkit-mask: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 1.6c.95 6.5 3.95 9.5 10.4 10.4-6.45.9-9.45 3.9-10.4 10.4-.95-6.5-3.95-9.5-10.4-10.4C8.05 11.1 11.05 8.1 12 1.6z'/%3E%3C/svg%3E") center / contain no-repeat !important;
   mask: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 1.6c.95 6.5 3.95 9.5 10.4 10.4-6.45.9-9.45 3.9-10.4 10.4-.95-6.5-3.95-9.5-10.4-10.4C8.05 11.1 11.05 8.1 12 1.6z'/%3E%3C/svg%3E") center / contain no-repeat !important;
-  filter: drop-shadow(0 0 4px rgba(var(--rgb), .55)) !important;
+  
 }#chat .custom-nvn-name-box{
   display: inline-flex !important; align-items: baseline !important;
   font-family: "Inter", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif !important;
@@ -6544,9 +6917,7 @@ div.custom-nvn-dialogue[data-mode^="bilingual"] .custom-nvn-motion {
   background: none !important; background-color: transparent !important; background-image: none !important;
   border: 0 !important; border-radius: 0 !important; box-shadow: none !important;
   padding: 0 !important; text-shadow: none !important;
-}#chat [data-nvn-user="1"] .custom-nvn-rose-crest{ display: none !important; }@media (max-width: 560px){#chat .custom-nvn-dialogue{ grid-template-columns: 75px minmax(0,1fr) !important; column-gap: 12px !important; margin: 12px 0 !important; }#chat .custom-nvn-avatar-side{ width: 75px !important; min-width: 75px !important; }#chat .custom-nvn-avatar-img{ width: 75px !important; height: 95px !important; min-height: 95px !important; border-radius: 10px !important; }#chat .custom-nvn-content{ padding-left: 12px !important; }#chat .custom-nvn-primary{ font-size: 15px !important; }#chat .custom-nvn-rose-crest{ flex-basis: 16px !important; width: 16px !important; height: 16px !important; border-radius: 5px !important; }#chat .custom-nvn-theme-toggle{ width: 15px !important; height: 15px !important; }}#chat .custom-nvn-text-tail:has(.custom-nvn-primary:empty):not(:has(.custom-nvn-primary:not(:empty))):not(:has(.custom-nvn-ja-fallback:not(:empty))), #chat .custom-nvn-text-tail:has(.custom-nvn-quote-val:empty):not(:has(.custom-nvn-primary:not(:empty))):not(:has(.custom-nvn-ja-fallback:not(:empty))){
-  display: none !important;
-}#chat body.nvn-streaming .custom-nvn-rule, #chat body.nvn-streaming .custom-nvn-vline, #chat body.nvn-streaming .custom-nvn-theme-toggle{ visibility: hidden !important; }`,
+}#chat [data-nvn-user="1"] .custom-nvn-rose-crest{ display: none !important; }@media (max-width: 560px){#chat .custom-nvn-dialogue{ grid-template-columns: 75px minmax(0,1fr) !important; column-gap: 0px !important; margin: 12px 0 !important; }#chat .custom-nvn-avatar-side{ width: 75px !important; min-width: 75px !important; }#chat .custom-nvn-avatar-img{ width: 75px !important; height: 95px !important; min-height: 95px !important; border-radius: 10px !important; }#chat .custom-nvn-content{ padding-left: 12px !important; }#chat .custom-nvn-primary{ font-size: 15px !important; }#chat .custom-nvn-rose-crest{ flex-basis: 16px !important; width: 16px !important; height: 16px !important; border-radius: 5px !important; }#chat .custom-nvn-theme-toggle{ width: 15px !important; height: 15px !important; }}#chat .custom-nvn-dialogue:not([data-nvn-ready="1"]) .custom-nvn-text-tail{ display: none !important; }#chat body.nvn-streaming .custom-nvn-rule, #chat body.nvn-streaming .custom-nvn-vline, #chat body.nvn-streaming .custom-nvn-theme-toggle{ visibility: hidden !important; }`,
     dark: `#chat .custom-nvn-dialogue{
   --nvn-ink: #eef2f7;
   --nvn-ink-soft: rgba(238,242,247,.92);
@@ -6562,7 +6933,7 @@ div.custom-nvn-dialogue[data-mode^="bilingual"] .custom-nvn-motion {
   width: 112px !important; height: 140px !important; min-height: 140px !important;
   border-radius: 12px !important; border: 1.5px solid rgba(var(--rgb), .78) !important;
   background-size: cover !important; background-position: center top !important; background-repeat: no-repeat !important;
-  box-shadow: 0 8px 22px var(--halo), inset 0 0 14px rgba(var(--rgb), .12) !important;
+  box-shadow:  inset 0 0 14px rgba(var(--rgb), .12) !important;
   image-rendering: -webkit-optimize-contrast !important;
   overflow: hidden !important;
 }#chat .custom-nvn-vline{
@@ -6595,19 +6966,19 @@ div.custom-nvn-dialogue[data-mode^="bilingual"] .custom-nvn-motion {
   content: "" !important; display: block !important; flex: 0 0 6px !important;
   width: 6px !important; height: 6px !important; margin-right: 9px !important; border: 1px solid var(--main) !important;
   background: transparent !important; transform: rotate(45deg) !important; opacity: .9 !important;
-}#chat .custom-nvn-dialogue:has(.custom-nvn-avatar-img[data-nvn-has-avatar="1"]) .custom-nvn-name-plate::before{ display: none !important; }#chat .custom-nvn-dialogue:is(__CAST_IS__) .custom-nvn-name-plate::before{ display: none !important; }#chat .custom-nvn-rose-crest{
+}#chat .custom-nvn-rose-crest{
   display: none !important;
   flex: 0 0 13px !important; width: 13px !important; height: 13px !important; margin-right: 9px !important;
   align-items: center !important; justify-content: center !important;
   background: none !important; border: 0 !important; box-shadow: none !important;
   position: relative !important;
-}#chat .custom-nvn-dialogue:has(.custom-nvn-avatar-img[data-nvn-has-avatar="1"]) .custom-nvn-rose-crest, #chat .custom-nvn-dialogue:is(__CAST_IS__) .custom-nvn-rose-crest{ display: inline-flex !important; }#chat .custom-nvn-dialogue:not([data-nvn-user="1"]):not([data-player^="user"]):not([data-player="true"]) .custom-nvn-rose-crest{ display: inline-flex !important; }#chat .custom-nvn-dialogue:not([data-nvn-user="1"]):not([data-player^="user"]):not([data-player="true"]) .custom-nvn-name-plate::before{ display: none !important; }#chat .custom-nvn-dialogue[data-nvn-main="1"] .custom-nvn-rose-crest{ display: inline-flex !important; }#chat .custom-nvn-dialogue[data-nvn-main="1"] .custom-nvn-name-plate::before{ display: none !important; }#chat .custom-nvn-dialogue[data-nvn-main="1"] .custom-nvn-name-plate, #chat .custom-nvn-dialogue[data-nvn-user="1"] .custom-nvn-name-plate{ width: 100% !important; align-self: stretch !important; }#chat .custom-nvn-rose-crest svg{ display: none !important; }#chat .custom-nvn-rose-crest::before{
+}#chat .custom-nvn-dialogue:not([data-nvn-user="1"]):not([data-player^="user"]):not([data-player="true"]) .custom-nvn-rose-crest{ display: inline-flex !important; }#chat .custom-nvn-dialogue:not([data-nvn-user="1"]):not([data-player^="user"]):not([data-player="true"]) .custom-nvn-name-plate::before{ display: none !important; }#chat .custom-nvn-dialogue[data-nvn-main="1"] .custom-nvn-rose-crest{ display: inline-flex !important; }#chat .custom-nvn-dialogue[data-nvn-main="1"] .custom-nvn-name-plate::before{ display: none !important; }#chat .custom-nvn-dialogue[data-nvn-main="1"] .custom-nvn-name-plate, #chat .custom-nvn-dialogue[data-nvn-user="1"] .custom-nvn-name-plate{ width: 100% !important; align-self: stretch !important; }#chat .custom-nvn-rose-crest svg{ display: none !important; }#chat .custom-nvn-rose-crest::before{
   content: "" !important; display: block !important;
   width: 11px !important; height: 11px !important;
   background: var(--main) !important;
   -webkit-mask: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 1.6c.95 6.5 3.95 9.5 10.4 10.4-6.45.9-9.45 3.9-10.4 10.4-.95-6.5-3.95-9.5-10.4-10.4C8.05 11.1 11.05 8.1 12 1.6z'/%3E%3C/svg%3E") center / contain no-repeat !important;
   mask: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 1.6c.95 6.5 3.95 9.5 10.4 10.4-6.45.9-9.45 3.9-10.4 10.4-.95-6.5-3.95-9.5-10.4-10.4C8.05 11.1 11.05 8.1 12 1.6z'/%3E%3C/svg%3E") center / contain no-repeat !important;
-  filter: drop-shadow(0 0 4px rgba(var(--rgb), .55)) !important;
+  
 }#chat .custom-nvn-name-box{
   display: inline-flex !important; align-items: baseline !important;
   font-family: "Inter", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif !important;
@@ -6684,18 +7055,24 @@ div.custom-nvn-dialogue[data-mode^="bilingual"] .custom-nvn-motion {
   background: none !important; background-color: transparent !important; background-image: none !important;
   border: 0 !important; border-radius: 0 !important; box-shadow: none !important;
   padding: 0 !important; text-shadow: none !important;
-}#chat [data-nvn-user="1"] .custom-nvn-rose-crest{ display: none !important; }@media (max-width: 560px){#chat .custom-nvn-dialogue{ grid-template-columns: 75px minmax(0,1fr) !important; column-gap: 12px !important; margin: 12px 0 !important; }#chat .custom-nvn-avatar-side{ width: 75px !important; min-width: 75px !important; }#chat .custom-nvn-avatar-img{ width: 75px !important; height: 95px !important; min-height: 95px !important; border-radius: 10px !important; }#chat .custom-nvn-content{ padding-left: 12px !important; }#chat .custom-nvn-primary{ font-size: 15px !important; }#chat .custom-nvn-rose-crest{ flex-basis: 16px !important; width: 16px !important; height: 16px !important; border-radius: 5px !important; }#chat .custom-nvn-theme-toggle{ width: 15px !important; height: 15px !important; }}#chat .custom-nvn-text-tail:has(.custom-nvn-primary:empty):not(:has(.custom-nvn-primary:not(:empty))):not(:has(.custom-nvn-ja-fallback:not(:empty))), #chat .custom-nvn-text-tail:has(.custom-nvn-quote-val:empty):not(:has(.custom-nvn-primary:not(:empty))):not(:has(.custom-nvn-ja-fallback:not(:empty))){
-  display: none !important;
-}#chat body.nvn-streaming .custom-nvn-rule, #chat body.nvn-streaming .custom-nvn-vline, #chat body.nvn-streaming .custom-nvn-theme-toggle{ visibility: hidden !important; }`
+}#chat [data-nvn-user="1"] .custom-nvn-rose-crest{ display: none !important; }@media (max-width: 560px){#chat .custom-nvn-dialogue{ grid-template-columns: 75px minmax(0,1fr) !important; column-gap: 0px !important; margin: 12px 0 !important; }#chat .custom-nvn-avatar-side{ width: 75px !important; min-width: 75px !important; }#chat .custom-nvn-avatar-img{ width: 75px !important; height: 95px !important; min-height: 95px !important; border-radius: 10px !important; }#chat .custom-nvn-content{ padding-left: 12px !important; }#chat .custom-nvn-primary{ font-size: 15px !important; }#chat .custom-nvn-rose-crest{ flex-basis: 16px !important; width: 16px !important; height: 16px !important; border-radius: 5px !important; }#chat .custom-nvn-theme-toggle{ width: 15px !important; height: 15px !important; }}#chat .custom-nvn-dialogue:not([data-nvn-ready="1"]) .custom-nvn-text-tail{ display: none !important; }#chat body.nvn-streaming .custom-nvn-rule, #chat body.nvn-streaming .custom-nvn-vline, #chat body.nvn-streaming .custom-nvn-theme-toggle{ visibility: hidden !important; }`
   };
 
   function fullCss(theme) {
     if (!cache) cache = {};
     if (!cache[theme]) {
-      const castIs = effectiveCastIs();
-      cache[theme] = CSS[theme].split('__CAST_IS__').join(castIs)
-        + CAST_CSS
-        + buildNewCharacterCss()
+      const castCss = CAST_CSS
+        .replace(/(\.custom-nvn-avatar-img\s*\{)\s*(background-image:)/g, '$1 background-color: transparent !important; $2')
+        .replace(/ \.custom-nvn-avatar-img::after/g, ' .custom-nvn-avatar-fallback-box:not(#nvn-modern-boost)')
+        .replace(/ \.custom-nvn-portrait-full \{/g, ' .custom-nvn-avatar-popover[open] .custom-nvn-portrait-full {');
+      const baseCss = CSS[theme].replace(
+        /(\[data-char\*="(?:克蕾雅|玛丽·安)"\]\s*\.custom-nvn-avatar-img\s*\{)/g,
+        '$1 background-color: transparent !important;'
+      );
+      const hideDotCss = '\n.custom-nvn-dialogue:is(' + CAST_IS + ', [data-char*="克蕾雅"], [data-char*="玛丽·安"]) .custom-nvn-avatar-popover:not([open]) .custom-nvn-avatar-img::before { content: none !important; display: none !important; }\n';
+      cache[theme] = baseCss
+        + castCss
+        + hideDotCss
         + buildSakuraTokiCss();
     }
     return cache[theme];
@@ -6766,37 +7143,17 @@ div.custom-nvn-dialogue[data-mode^="bilingual"] .custom-nvn-motion {
 #chat .custom-nvn-name-box .nvn-ch:last-child {
   margin-right: 0 !important;
 }
-/* 流式期间（尚未拆字时）的纯 CSS 奇偶字渐变色，防闪烁 */
+/* 流式期间（尚未拆字时）直接用实色，避免手机端 WebView 把 transparent 渐变字渲染成黑色 */
 #chat .custom-nvn-name-rest:not(#nvn-modern-boost) {
   font-family: "Noto Sans SC", "Source Han Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif !important;
   font-size: 16.5px !important;
   font-weight: 700 !important;
   letter-spacing: 0.06em !important;
-  line-height: 1.25 !important;
-  padding-bottom: 2px !important;
-  margin: 0 0 -2px 0 !important;
+  line-height: 1.1 !important;
   opacity: 0.96 !important;
-  background-image: linear-gradient(
-    90deg,
-    var(--nvn-ink) 0,
-    var(--nvn-ink) 1.03em,
-    var(--main) 1.03em,
-    var(--main) 2.09em,
-    var(--nvn-ink) 2.09em,
-    var(--nvn-ink) 3.15em,
-    var(--main) 3.15em,
-    var(--main) 4.21em,
-    var(--nvn-ink) 4.21em,
-    var(--nvn-ink) 5.27em,
-    var(--main) 5.27em,
-    var(--main) 6.33em,
-    var(--nvn-ink) 6.33em,
-    var(--nvn-ink) 100%
-  ) !important;
-  -webkit-background-clip: text !important;
-  background-clip: text !important;
-  -webkit-text-fill-color: transparent !important;
-  color: transparent !important;
+  color: var(--nvn-ink) !important;
+  -webkit-text-fill-color: var(--nvn-ink) !important;
+  background: none !important;
 }
 
 /* ====== 3. 动作描写与神态标签换字体 ====== */
@@ -6817,7 +7174,10 @@ div.custom-nvn-dialogue[data-mode^="bilingual"] .custom-nvn-motion {
 }
 
 /* ====== 4. 普通角色行：纯 CSS 星标 + 太阳图标 + 横线 ====== */
-#chat .custom-nvn-dialogue:not([data-nvn-user="1"]):not([data-player^="user"]):not([data-player="玩家"]):not([data-player="true"]) .custom-nvn-name-plate:not(:has(.custom-nvn-rose-crest))::before {
+#chat .custom-nvn-dialogue:not([data-nvn-ready="1"]):not(#nvn-modern-boost) .custom-nvn-rose-crest {
+  display: none !important;
+}
+#chat .custom-nvn-dialogue:not([data-nvn-ready="1"]):not([data-nvn-user="1"]):not([data-player^="user"]):not([data-player="玩家"]):not([data-player="true"]) .custom-nvn-name-plate::before {
   content: "" !important;
   display: inline-block !important;
   flex: 0 0 13px !important;
@@ -6829,11 +7189,11 @@ div.custom-nvn-dialogue[data-mode^="bilingual"] .custom-nvn-motion {
   background: var(--main) !important;
   -webkit-mask: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 1.6c.95 6.5 3.95 9.5 10.4 10.4-6.45.9-9.45 3.9-10.4 10.4-.95-6.5-3.95-9.5-10.4-10.4C8.05 11.1 11.05 8.1 12 1.6z'/%3E%3C/svg%3E") center / 11px 11px no-repeat !important;
   mask: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 1.6c.95 6.5 3.95 9.5 10.4 10.4-6.45.9-9.45 3.9-10.4 10.4-.95-6.5-3.95-9.5-10.4-10.4C8.05 11.1 11.05 8.1 12 1.6z'/%3E%3C/svg%3E") center / 11px 11px no-repeat !important;
-  filter: drop-shadow(0 0 4px rgba(var(--rgb), .55)) !important;
+  
   opacity: 1 !important;
 }
 
-#chat .custom-nvn-dialogue:not([data-nvn-user="1"]):not([data-player^="user"]):not([data-player="玩家"]):not([data-player="true"]) .custom-nvn-name-plate:not(:has(.custom-nvn-rule))::after {
+#chat .custom-nvn-dialogue:not([data-nvn-ready="1"]):not([data-nvn-user="1"]):not([data-player^="user"]):not([data-player="玩家"]):not([data-player="true"]) .custom-nvn-name-plate::after {
   content: "" !important;
   display: block !important;
   flex: 1 1 auto !important;
@@ -6923,7 +7283,7 @@ __USER_ROW__ .custom-nvn-name-plate::before {
   display: none !important;
   content: none !important;
 }
-__USER_ROW__ .custom-nvn-name-plate:not(:has(.custom-nvn-rule))::after {
+__USER_ROW__:not([data-nvn-ready="1"]) .custom-nvn-name-plate::after {
   content: "" !important;
   display: block !important;
   flex: 1 1 auto !important;
@@ -6988,18 +7348,19 @@ __USER_ROW__ .custom-nvn-motion:not(:empty)::after {
   #chat .custom-nvn-name-box .nvn-ch:not(:first-child) { font-size: 14.5px !important; }
 }
 
-/* ====== 纯中文：字体跟随酒馆默认 + 字号同步《克蕾雅》 ====== */
-#chat .custom-nvn-dialogue:not(:has(.custom-nvn-bilingual-ruby)):not(#nvn-modern-boost) {
+/* ====== 纯中文：字体跟随酒馆默认 + 字号同步《克蕾雅》（去 :has 且不污染双语模式） ====== */
+#chat .custom-nvn-dialogue:not([data-mode^="bilingual"]):not(#nvn-modern-boost) {
   font-family: inherit !important;
 }
-#chat .custom-nvn-dialogue:not(:has(.custom-nvn-bilingual-ruby)):not(#nvn-modern-boost) :is(
+#chat .custom-nvn-dialogue:not([data-mode^="bilingual"]):not(#nvn-modern-boost) :is(
   .custom-nvn-text, .custom-nvn-primary, .custom-nvn-zh-only,
   .custom-nvn-name-box, .custom-nvn-name-initial, .custom-nvn-name-rest, .nvn-ch,
   .custom-nvn-action, .custom-nvn-motion
 ) {
   font-family: inherit !important;
 }
-#chat .custom-nvn-dialogue:not(:has(.custom-nvn-bilingual-ruby)) :is(.custom-nvn-primary, .custom-nvn-zh-only) {
+#chat .custom-nvn-dialogue:not([data-mode^="bilingual"]) .custom-nvn-primary,
+#chat .custom-nvn-dialogue .custom-nvn-zh-only {
   font-size: 1.05em !important;
   line-height: 1.8 !important;
   letter-spacing: 0.05em !important;
@@ -7064,7 +7425,7 @@ __USER_ROW__ .custom-nvn-motion:not(:empty)::after {
     const d = D_LAYOUT_CSS[theme] || D_LAYOUT_CSS.dark;
     return fullCss(theme)
       + LAYOUT_PATCH_CSS
-      + d.split('__CAST_IS__').join(effectiveCastIs())
+      + d
       + STREAM_FIX_CSS.split('__USER_ROW__').join(userRowSel());
   }
 
@@ -7101,15 +7462,19 @@ __USER_ROW__ .custom-nvn-motion:not(:empty)::after {
   let schedTimer = null;
   let isMutating = false;
   let lastMutationAt = 0;
+  let isGenerating = false;
 
   function isActivelyStreaming() {
     try {
       const stopBtn = HD.getElementById && HD.getElementById('mes_stop');
       if (stopBtn) {
         const cs = (HW.getComputedStyle || window.getComputedStyle)(stopBtn);
-        if (cs && cs.display !== 'none' && cs.visibility !== 'hidden' && cs.opacity !== '0') return true;
+        if (cs && cs.display !== 'none' && cs.visibility !== 'hidden' && parseFloat(cs.opacity || '1') > 0.05) return true;
       }
-      if (HW.is_send_press === true) return true;
+      const ctx = HW.SillyTavern && HW.SillyTavern.getContext && HW.SillyTavern.getContext();
+      if (ctx && ctx.streamingProcessor) return true;
+      if (isGenerating && lastMutationAt && Date.now() - lastMutationAt < 5000) return true;
+      if (lastMutationAt && Date.now() - lastMutationAt < 600) return true;
     } catch (_) {}
     return false;
   }
@@ -7136,7 +7501,8 @@ __USER_ROW__ .custom-nvn-motion:not(:empty)::after {
     try { if (!HD.querySelector('.custom-nvn-dialogue')) return; } catch (_) {}
 
     if (isActivelyStreaming()) {
-      ensureStyleOnly();
+      syncDynamicChars(false);
+      if (!styleEl || !styleEl.isConnected) ensureStyleOnly();
       return;
     }
 
@@ -7145,6 +7511,7 @@ __USER_ROW__ .custom-nvn-motion:not(:empty)::after {
       const t = userTheme || current || 'dark';
       apply(t, playerName() !== lastPlayerName);
       if (!styleEl || !styleEl.isConnected) apply(t, true);
+      syncDynamicChars(true);
       injectToggles();
       syncSakuraToki(false);
     } catch (_) {} finally {
@@ -7154,7 +7521,8 @@ __USER_ROW__ .custom-nvn-motion:not(:empty)::after {
 
   function schedule(delay) {
     if (!alive) return;
-    ensureStyleOnly();
+    if (!styleEl || !styleEl.isConnected) ensureStyleOnly();
+    syncDynamicChars(false);
     if (schedTimer) clearTimeout(schedTimer);
     const wait = typeof delay === 'number' ? delay : 320;
     schedTimer = setTimeout(function () {
@@ -7165,14 +7533,15 @@ __USER_ROW__ .custom-nvn-motion:not(:empty)::after {
 
   function wireObserver() {
     const MO = HW.MutationObserver || window.MutationObserver;
-    if (!MO || !HD.body) return;
+    const target = (HD.getElementById && HD.getElementById('chat')) || HD.body;
+    if (!MO || !target) return;
     try {
       const mo = new MO(function () {
         if (isMutating) return;
         lastMutationAt = Date.now();
         schedule(320);
       });
-      mo.observe(HD.body, { childList: true, subtree: true });
+      mo.observe(target, { childList: true, subtree: true });
       disposers.push(function () { try { mo.disconnect(); } catch (_) {} });
     } catch (_) {}
   }
@@ -7182,11 +7551,15 @@ __USER_ROW__ .custom-nvn-motion:not(:empty)::after {
     if (typeof on === 'function') {
       let ET = null;
       try { if (typeof event_types !== 'undefined' && event_types) ET = event_types; } catch (_) {}
-      const endName  = (ET && ET.GENERATION_ENDED)   || 'generation_ended';
-      const stopName = (ET && ET.GENERATION_STOPPED) || 'generation_stopped';
+      const startName = (ET && ET.GENERATION_STARTED)    || 'generation_started';
+      const tokName   = (ET && ET.STREAM_TOKEN_RECEIVED) || 'stream_token_received';
+      const endName   = (ET && ET.GENERATION_ENDED)      || 'generation_ended';
+      const stopName  = (ET && ET.GENERATION_STOPPED)    || 'generation_stopped';
       try {
-        on(endName,  function () { lastMutationAt = 0; schedule(20); });
-        on(stopName, function () { lastMutationAt = 0; schedule(20); });
+        on(startName, function () { isGenerating = true; lastMutationAt = Date.now(); });
+        on(tokName,   function () { isGenerating = true; lastMutationAt = Date.now(); syncDynamicChars(false); });
+        on(endName,   function () { isGenerating = false; lastMutationAt = 0; schedule(20); });
+        on(stopName,  function () { isGenerating = false; lastMutationAt = 0; schedule(20); });
       } catch (_) {}
 
       const pairs = [
@@ -7333,7 +7706,9 @@ __USER_ROW__ .custom-nvn-motion:not(:empty)::after {
 
   function suspend() {
     try {
-      for (const el of HD.querySelectorAll('#' + STYLE_ID)) { try { el.remove(); } catch (_) {} }
+      for (const el of HD.querySelectorAll('#' + STYLE_ID + ', #' + DYNAMIC_CHAR_STYLE_ID)) { try { el.remove(); } catch (_) {} }
+      mountedNewChars.clear();
+      checkedCharNames.clear();
     } catch (_) {}
     try {
       for (const b of HD.querySelectorAll('.custom-nvn-theme-toggle')) { try { b.remove(); } catch (_) {} }
@@ -7636,16 +8011,15 @@ __USER_ROW__ .custom-nvn-motion:not(:empty)::after {
   function markAvatars(rows) {
     try {
       const gs = HW.getComputedStyle || window.getComputedStyle;
+      const reads = [];
       for (const row of rows) {
         for (const av of row.querySelectorAll('.custom-nvn-avatar-img')) {
-          let has = false;
-          let cssUrl = '';
-          let blushUrl = '';
+          let has = false, cssUrl = '', blushUrl = '';
           try {
             const st = av.getAttribute('style');
-            if (st && /background-image/i.test(st)) has = true;
-            else if (av.getAttribute('data-wn-ua-applied')) has = true;
-            else {
+            if ((st && /background-image/i.test(st)) || av.getAttribute('data-wn-ua-applied')) {
+              has = true;
+            } else {
               const cs = gs(av);
               const bi = String(cs.backgroundImage || '');
               has = bi.indexOf('url(') !== -1;
@@ -7655,19 +8029,22 @@ __USER_ROW__ .custom-nvn-motion:not(:empty)::after {
               }
             }
           } catch (_) {}
-          if (has) {
-            av.setAttribute('data-nvn-has-avatar', '1');
-            if (cssUrl) {
-              av.setAttribute('data-nvn-src', cssUrl);
-              guardAvatarUrl(cssUrl, false);
-            }
-            if (blushUrl) {
-              av.setAttribute('data-nvn-blush-src', blushUrl);
-              guardAvatarUrl(blushUrl, true);
-            }
-          } else {
-            av.removeAttribute('data-nvn-has-avatar');
+          reads.push({ av: av, has: has, cssUrl: cssUrl, blushUrl: blushUrl });
+        }
+      }
+      for (const item of reads) {
+        if (item.has) {
+          item.av.setAttribute('data-nvn-has-avatar', '1');
+          if (item.cssUrl) {
+            item.av.setAttribute('data-nvn-src', item.cssUrl);
+            guardAvatarUrl(item.cssUrl, false);
           }
+          if (item.blushUrl) {
+            item.av.setAttribute('data-nvn-blush-src', item.blushUrl);
+            guardAvatarUrl(item.blushUrl, true);
+          }
+        } else {
+          item.av.removeAttribute('data-nvn-has-avatar');
         }
       }
       for (const av of HD.querySelectorAll('.custom-nvn-avatar-img:not([data-nvn-has-avatar="1"])')) {
@@ -7795,7 +8172,7 @@ __USER_ROW__ .custom-nvn-motion:not(:empty)::after {
 
   function applyLayoutFixes(rows) {
     try {
-      const _small = (HW.innerWidth || window.innerWidth || 1280) <= 560;
+      const _small = (HD.defaultView && HD.defaultView.matchMedia) ? HD.defaultView.matchMedia('(max-width: 560px)').matches : ((HW.innerWidth || window.innerWidth || 1280) <= 560);
       const _aw = _small ? 75 : 112;
       const _ah = _small ? 95 : 140;
       for (const row of rows) {
@@ -7972,6 +8349,9 @@ __USER_ROW__ .custom-nvn-motion:not(:empty)::after {
     schedTimer = null;
     for (const d of disposers.splice(0)) { try { d(); } catch (_) {} }
     try { if (styleEl && styleEl.isConnected) styleEl.remove(); } catch (_) {}
+    try { const dyn = HD.getElementById && HD.getElementById(DYNAMIC_CHAR_STYLE_ID); if (dyn) dyn.remove(); } catch (_) {}
+    mountedNewChars.clear();
+    checkedCharNames.clear();
     try { const fb = HD.getElementById && HD.getElementById('nvn-avatar-fb-style'); if (fb) fb.remove(); } catch (_) {}
     try { if (HW[SLOT] && HW[SLOT].destroy === destroy) delete HW[SLOT]; } catch (_) {}
     try { if (HW.__NVN_DLG_VERSION__ === VERSION) delete HW.__NVN_DLG_VERSION__; } catch (_) {}
@@ -8001,6 +8381,7 @@ __USER_ROW__ .custom-nvn-motion:not(:empty)::after {
     } catch (_) {}
 
     apply(userTheme || 'dark', true);
+    syncDynamicChars(true);
     injectToggles();
     syncSakuraToki(true);
     wireObserver();
