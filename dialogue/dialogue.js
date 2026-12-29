@@ -1,7 +1,7 @@
 (async function () {
   'use strict';
 
-  const VERSION  = '2.8.10';
+  const VERSION  = '2.8.50';
   /* 【2.4.23】图全部改为 GitHub 图库绝对链接；新增 10 部作品 81 人；脸红改为独立叠加层。 */
   /* ⚠ 卡里还挂着「对白美化·CSS注入器 v2.4.0」时，它也用 nvn-dialogue-theme-css 这个 id，
    两边会互相删掉对方的 <style>（谁后跑谁赢，两秒一换）。所以这里改名，互不干扰。 */
@@ -2106,6 +2106,44 @@
   /* =========================================================================
    * 樱之刻 · 同名角色十年后覆盖表（仅当世界书启用 [樱之刻][角色]🌸xxx 时自动切换）
    * ========================================================================= */
+
+  /* ============================== 四作扩展新角色（11eyesRF/虚空镜界 21 人 + 缘之空/悠之空 10 人 · v2.9.0） ============================== */
+  NEW_CHARACTERS.push(
+    /* 11eyes -Resona Forma- / 虚空镜界（新增 21 人） */
+    mkChar(['莉泽罗忒', '莉泽洛特', '莉泽罗忒·威尔克迈斯特', '莉泽罗忒・威尔克迈斯特', '巴比伦的魔女'], '11eyes/lizeruote', '#c2bdd2', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['莉洁特', '莉洁特·威尔托尔', '莉洁特・威尔托尔'], '11eyes/lijiete', '#c6d0de', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['田岛惠麻', '惠麻'], '11eyes/tiandaohuima', '#b4a8a4', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['奈月香央里', '香央里'], '11eyes/naiyuexiangyangli', '#ebb5a8', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['草壁操', '操'], '11eyes/caobicao', '#6a6870', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['田岛佳弥乃', '佳弥乃'], '11eyes/tiandaojiaminai', '#b0a6a4', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['索菲亚·米兹礼', '索菲亚・米兹礼', '索菲亚'], '11eyes/suofeiya', '#e3ca78', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['约翰娜', '圣约翰娜'], '11eyes/yuehanna', '#6b625a', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['琪娅拉', '琪娅拉·圣乔治', '琪娅拉・圣乔治'], '11eyes/qiyala', '#e5a0c8', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['照屋匡', '阿匡'], '11eyes/zhaowukuang', '#df8d56', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['维拉德', '黑骑士维拉德', '韦拉德'], '11eyes/weilade', '#6c727e', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['乔治', '圣乔治'], '11eyes/qiaozhi', '#c4c6c8', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['红野澪', '澪'], '11eyes/hongyeling', '#c94676', '', 1, 'uniform.webp'),
+    mkChar(['吾妻汐音', '汐音'], '11eyes/wuqixiyin', '#eba8b6', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['黑芝香苗', '香苗'], '11eyes/heizhixiangmiao', '#5e6874', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['伊雷妮', '依蕾妮'], '11eyes/yileini', '#b8b2dc', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['参孙', '桑松'], '11eyes/cansun', '#a8aaac', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar('塞巴斯蒂安', '11eyes/saibasidian', '#8e394a', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar('斯科拉斯蒂卡', '11eyes/sikela', '#e6c882', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar('佩雷', '11eyes/peilei', '#bab9b8', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar('瓦斯特尔吉', '11eyes/wasiteerji', '#5e8682', '', 1, 'outfit1.webp'),
+    /* 缘之空 / 悠之空（10 人） */
+    mkChar(['春日野穹', '穹'], 'yosuganosora/chunriyeqiong', '#cbcdd6', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['天女目瑛', '瑛'], 'yosuganosora/tiannvmuoying', '#b89078', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['依媛奈绪', '奈绪'], 'yosuganosora/yiyuannaixu', '#6a8078', 'h a s p u g t k nb hb ab sb pb ub gb kb tb', 0, 'uniform.webp'),
+    mkChar(['渚一叶', '一叶'], 'yosuganosora/zhuyiye', '#626a88', 'h a s p u g t k nb hb ab sb pb ub gb kb tb', 0, 'uniform.webp'),
+    mkChar(['乃木坂初佳', '初佳'], 'yosuganosora/naimubanchujia', '#bca092', 'h a s p u g t k nb hb ab sb pb ub gb kb tb', 0, 'outfit1.webp'),
+    mkChar(['中里亮平', '亮平'], 'yosuganosora/zhongliliangping', '#7b6e64', 'h a s p u g t k nb hb ab sb pb ub gb kb tb', 0, 'uniform.webp'),
+    mkChar(['伊福部八寻', '八寻'], 'yosuganosora/yifububaxun', '#a47478', 'h a s p u g t k', 1, 'outfit1.webp'),
+    mkChar(['仓永梢', '梢', '班长'], 'yosuganosora/cangyongshao', '#72767e', 'h a s p u g t k', 1, 'uniform.webp'),
+    mkChar(['一叶之父', '渚一叶之父'], 'yosuganosora/yiyezhifu', '#686c72', '', 1, 'outfit1.webp'),
+    mkChar('月见山', 'yosuganosora/yuejianshan', '#74767c', '', 1, 'outfit1.webp'),
+  );
+
   const SAKURA_TOKI_OVERRIDES = [
     mkChar('冰川里奈', 'yingzhike/bingchuanlinai', '#a8c8ec', 'h a s p u t', 1, 'outfit1.webp'),
     mkChar(['冰川露莉莴', '冰川琉璃绪'], 'yingzhike/bingchuanluliwo', '#f4a0c4', 'h a s p u g t', 1, 'uniform.webp'),
