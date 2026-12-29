@@ -3,7 +3,7 @@
   "abi": 1,
   "version": "2.8.10",
   "script": "dialogue.js",
-  "sha256": "77a694b0c5dcb4d7a6dfb50c16610197974c78c9f92678c81bcd3aa7d5305df0",
-  "updatedAt": "2026-12-27T11:56:17Z",
+  "sha256": "0d7062c524c958de1a5be19438147b570ec697303fe66f5f62e2f9142e8553ee",
+  "updatedAt": "2026-12-29T07:06:32Z",
   "engine": "2.8.10"
 }
