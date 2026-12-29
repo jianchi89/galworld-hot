@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "abi": 1,
-  "version": "2.8.10",
+  "version": "2.8.50",
   "script": "dialogue.js",
   "sha256": "0d7062c524c958de1a5be19438147b570ec697303fe66f5f62e2f9142e8553ee",
   "updatedAt": "2026-12-29T07:06:32Z",
-  "engine": "2.8.10"
+  "engine": "2.8.50"
 }
